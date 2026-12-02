@@ -231,7 +231,7 @@ def build_game_resources_zip(
     assert replaced_ls and replaced_upng and replaced_utxt, "Missing core asset replacement in game-resources.zip"
     unmatched = set(tex_map.keys()) - replaced_tex
     assert not unmatched, f"Silent texture skip detected! Unmatched: {sorted(unmatched)}"
-    assert len(replaced_tex) == 53, f"Expected 53 textures replaced, got {len(replaced_tex)}"
+    assert len(replaced_tex) == 61, f"Expected 61 textures replaced, got {len(replaced_tex)}"
 
     # Grind a 4-byte ZIP end-of-central-directory comment so SHA-256 starts with '3'..'7'
     # (keeps DEX string_ids strictly sorted between '2026.10.30-repeater-sun-debt' and '8-bit'!)
@@ -244,7 +244,7 @@ def build_game_resources_zip(
         cand = prefix + struct.pack("<H", len(comment)) + comment
         h = hashlib.sha256(cand).hexdigest()
         if h[0] in "34567":
-            print(f"game-resources.zip: {len(cand):,} bytes, SHA-256={h} (nonce={nonce}, replaced 51/51 textures)")
+            print(f"game-resources.zip: {len(cand):,} bytes, SHA-256={h} (nonce={nonce}, replaced 61/61 textures)")
             return cand, h
     raise RuntimeError("Failed to find valid DEX-sorted SHA-256 prefix")
 

@@ -40,10 +40,10 @@ All original mod gameplay mechanics, custom Shenren plants & zombies (Jiahao Pea
 ## 2. English & Vietnamese Localization and Android Packaging
 
 - **Localization, Bitmap Font Engineering, Texture Reconstruction, DEX Cache Invalidation & Release Packaging:** **Heagon** (<https://github.com/Heagon>)
-- Scope (`v2026.10.30`, `B.0.1`):
+- Scope (`v2026.10.30`, `B.0.2`):
   - **English (`EN`) & Vietnamese (`VI`):** 100% translation across all `1,003` `LawnStrings.txt` keys (`0` missing keys, `0` tag/placeholder mismatches, `0` CJK leaks) plus safe in-place `.rodata` string patching in `libmain.so`.
   - **Typography (`VI` & `EN`):** Extended `font/Unicode.png` (`4096×4096`, `LA`) and `font/Unicode.txt` with `161` proportional Vietnamese & Latin-Extended glyphs (`0` uncovered codepoints), and cleaned opaque black ASCII boxes in `data/HouseofTerror28.png`.
-  - **Localized UI Textures (`53` assets each for `EN` and `VI`):** Rebuilt Play Notice (preserving clickable `灵风-_-`), Title Logo, Main Menu wooden signs & carved tombstone mode buttons, bottom icons, Options header, Crazy Dave's Shop sign, Almanac Index legend, Flag Meter, battle banners (`READY/SET/PLANT`, `FINAL WAVE`, `ZombiesWon`), and all 7 Zombie Notes with crisp dark ink.
+  - **Localized UI Textures (`61` assets each for `EN` and `VI`):** Rebuilt Play Notice (preserving clickable `灵风-_-`), Title Logo, Main Menu wooden signs & carved tombstone mode buttons, bottom icons, Options header, Crazy Dave's Shop sign, Almanac Index legend, Flag Meter, battle banners (`READY/SET/PLANT`, `FINAL WAVE`, `ZombiesWon`), and all 7 Zombie Notes with crisp dark ink.
   - **Chinese Raw (`CN-Raw`):** Preserves the exact official `assets/game-resources.zip`, `libmain.so`, and `classes.dex` byte-for-byte, signed with Heagon's unified release keystore so players can switch `CN-Raw` ↔ `EN` ↔ `VI` in-place while preserving saves.
   - **Automatic Cache Invalidation (`classes.dex`):** Updates both `archive_sha256` constants in `classes.dex` (keeping DEX `string_ids` strictly sorted + recomputing SHA-1 & Adler-32) so switching editions automatically re-extracts `game-resources.zip` without wiping `userdata/`.
 

@@ -20,15 +20,15 @@
 
 ---
 
-## 下载 APK (`v2026.10.30-B.0.1`)
+## 下载 APK (`v2026.10.30-B.0.2`)
 
 三个版本共享相同的包名（`io.github.wszqkzqk.pvzportable.shenren`）、版本号（`2026103001`）与统一发布签名，支持 **保留存档直接覆盖切换语言（`CN-Raw` ↔ `EN` ↔ `VI`）**。
 
 | 版本 | 语言 | 文件名 | 大小 | 下载 |
 | :--- | :--- | :--- | :---: | :---: |
-| **原版中文** · `B.0.1` | 简体中文 (`CN-Raw`) | `PvZ-Shenren-2026.10.30-CN-Raw-B.0.1.apk` | `58.05 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.1/PvZ-Shenren-2026.10.30-CN-Raw-B.0.1.apk) |
-| **英语版** · `B.0.1` | English (`EN`) | `PvZ-Shenren-2026.10.30-EN-B.0.1.apk` | `56.98 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.1/PvZ-Shenren-2026.10.30-EN-B.0.1.apk) |
-| **越南语版** · `B.0.1` | Tiếng Việt (`VI`) | `PvZ-Shenren-2026.10.30-VI-B.0.1.apk` | `57.01 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.1/PvZ-Shenren-2026.10.30-VI-B.0.1.apk) |
+| **原版中文** · `B.0.2` | 简体中文 (`CN-Raw`) | `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `58.05 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk) |
+| **英语版** · `B.0.2` | English (`EN`) | `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `56.97 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-EN-B.0.2.apk) |
+| **越南语版** · `B.0.2` | Tiếng Việt (`VI`) | `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `57.00 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-VI-B.0.2.apk) |
 
 ---
 

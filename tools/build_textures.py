@@ -509,8 +509,33 @@ def build_all(lang: str):
         # 13. Clean opaque black boxes around ASCII row in data/HouseofTerror28.png
         save_img("data/HouseofTerror28.png", clean_houseofterror28(load("data/HouseofTerror28.png")))
 
+        # 14. Zen Garden Shop Key Button (109x57 RGBA)
+        for p_zsb, is_hi in [("images/zenshopbutton.png", False), ("images/zenshopbutton_highlight.png", True)]:
+            im = build_rotated_label(
+                load(p_zsb), (46, 6, 102, 46), (52, 10),
+                "SHOP" if lang == "en" else "TIỆM",
+                (75, 25), 52, 18,
+                (255, 220, 60, 255) if is_hi else (40, 28, 22, 255),
+                (240, 232, 210, 220), 1, 0.0, FONT_CARTOON, feather=2
+            )
+            save_img(p_zsb, im)
+
+        # 15. Crazy Dave's Shop Prev/Next Tail-Light Buttons (96x75 & 136x83 RGBA)
+        for p_btn, label, cbox, spt, ctr, mw, is_hi, is_dis in [
+            ("images/Store_PrevButton.png", "PREV" if lang == "en" else "TRƯỚC", (8, 4, 88, 34), (48, 38), (48, 20), 76, False, False),
+            ("images/Store_PrevButtonHighlight.png", "PREV" if lang == "en" else "TRƯỚC", (8, 4, 88, 34), (48, 38), (48, 20), 76, True, False),
+            ("images/Store_PrevButtonDisabled.png", "PREV" if lang == "en" else "TRƯỚC", (8, 4, 88, 34), (48, 38), (48, 20), 76, False, True),
+            ("images/Store_NextButton.png", "NEXT" if lang == "en" else "SAU", (20, 6, 118, 38), (68, 42), (68, 22), 92, False, False),
+            ("images/Store_NextButtonHighlight.png", "NEXT" if lang == "en" else "SAU", (20, 6, 118, 38), (68, 42), (68, 22), 92, True, False),
+            ("images/Store_NextButtonDisabled.png", "NEXT" if lang == "en" else "SAU", (20, 6, 118, 38), (68, 42), (68, 22), 92, False, True),
+        ]:
+            fill = (165, 130, 120, 220) if is_dis else ((255, 245, 150, 255) if is_hi else (245, 200, 145, 255))
+            stroke = (80, 12, 10, 255)
+            im = build_rotated_label(load(p_btn), cbox, spt, label, ctr, mw, 20, fill, stroke, 2, 0.0, FONT_CARTOON, feather=2)
+            save_img(p_btn, im)
+
     print(f"build_textures[{lang}]: generated {saved} localized textures in {out_root}")
-    assert saved == 53, f"Expected 53 textures, got {saved}"
+    assert saved == 61, f"Expected 61 textures, got {saved}"
 
 
 if __name__ == "__main__":

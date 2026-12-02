@@ -1,5 +1,19 @@
 # Changelog / Lịch Sử Phát Hành
 
+## `v2026.10.30-B.0.2` (2026-12-03)
+
+- **UI Localization Polish (`61` textures per language, up from `53`):**
+  - Localized Zen Garden Shop key button (`images/zenshopbutton.png` & `zenshopbutton_highlight.png` -> `SHOP` / `TIỆM`).
+  - Localized Crazy Dave's Shop tail-light navigation buttons (`images/Store_PrevButton*.png` & `Store_NextButton*.png` -> `PREV` / `NEXT` and `TRƯỚC` / `SAU`).
+- **2-Pass Real-Device Verification (`TECNO LG8n`, `arm64-v8a`):**
+  - Verified 2 full independent passes across `EN`, `VI`, and `CN-Raw` covering Title, Play Notice, Main Menu, Options, Help, Almanac (Plants + Shenren Repeater + Zombies), Shop, Zen Garden, Adventure, Mini-Games, Puzzle, Survival, and in-place `B.0.1 → B.0.2` & `CN-Raw ↔ EN ↔ VI` switching with `0` fatal crashes.
+
+### Release Artifacts (`SHA-256`)
+
+- `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` (`59,735,408` B) — `3beee00045ac08372c146141c9e23c99887a0cda45c9ad9933f45f5c7c056fcc`
+- `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` (`59,764,083` B) — `dc336b855d0f1ecc50637464b1d7c44ef238cee4207670d5346e55f3add8c7f0`
+- `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` (`60,865,905` B) — `13b6b044e628e88acdf34be9175220321c5fbbb0b8d0a87e36307934d958f92e`
+
 ## `v2026.10.30-B.0.1` (2026-12-03)
 
 - **Upstream Base:** `植物大战僵尸神人版-手机版-arm64-2026.10.30-手机版.apk.1` by **灵风-_-** ([Bilibili](https://space.bilibili.com/1790214341) · [Official Quark](https://pan.quark.cn/s/5179317f2d73)), SHA-256 `e47376eead7842a9f9630c7516ce384f08503e6c109599defda8eb17634780de`.
