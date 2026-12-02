@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132a13"/>
+      <stop offset="55%" stop-color="#1f4d1e"/>
+      <stop offset="100%" stop-color="#2d6a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <rect x="10" y="10" width="1180" height="200" rx="14" fill="none" stroke="#95d5b2" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="600" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#fefae0">植物大战僵尸：神人版 Android</text>
+  <text x="600" y="152" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" fill="#b7e4c7">英语 · 越南语 · 原版简体中文 · 统一签名无缝切换 · v2026.10.30</text>
+</svg>

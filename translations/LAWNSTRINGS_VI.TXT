@@ -1,0 +1,3934 @@
+﻿[PEASHOOTER]
+Đậu Bắn
+
+[PEASHOOTER_TOOLTIP]
+Bắn đậu vào kẻ địch.
+
+[SUNFLOWER]
+Hướng Dương
+
+[SUNFLOWER_TOOLTIP]
+Tạo thêm nắng cho bạn.
+
+[CHERRY_BOMB]
+Bom Anh Đào
+
+[CHERRY_BOMB_TOOLTIP]
+Cho nổ tung mọi zombie trong tầm bom.
+
+[WALL_NUT]
+Hạt Óc Chó
+
+[WALL_NUT_TOOLTIP]
+Cản chân zombie để cây khác khỏi thành bữa trưa.
+
+[REPEATER]
+Đậu Bắn Đôi 
+
+[REPEATER_TOOLTIP]
+Vừa trồng đã trừ 500 nắng, nợ nắng cũng được, rồi bật nhạc riêng. Không đánh zombie.
+
+[POTATO_MINE]
+Mìn Khoai Tây 
+
+[POTATO_MINE_TOOLTIP]
+Cần thời gian gài mìn. Gài xong, địch chạm là nổ.
+
+[SNOW_PEA]
+Đậu Băng
+
+[SNOW_PEA_TOOLTIP]
+Bắn từng loạt đậu băng, vừa gây sát thương vừa làm chậm zombie.
+
+[CHOMPER]
+Hoa Ăn Thịt
+
+[CHOMPER_TOOLTIP]
+Nuốt chửng một zombie. Lúc nhai thì dễ bị đánh.
+
+[PUFF_SHROOM]
+Nấm Bào Tử Chó Hoang
+
+[PUFF_SHROOM_TOOLTIP]
+Không chủ động tấn công. Đá bóng với Hướng Dương và zombie thường.
+
+[SUN_SHROOM]
+Nấm Nắng
+
+[SUN_SHROOM_TOOLTIP]
+Lúc bé cho nắng nhỏ, lớn lên mới cho nắng cỡ chuẩn.
+
+[FUME_SHROOM]
+Nấm Phun Khói
+
+[FUME_SHROOM_TOOLTIP]
+Phun khói xuyên qua cửa lưới.
+
+[GRAVE_BUSTER]
+Cây Gặm Bia Mộ
+
+[GRAVE_BUSTER_TOOLTIP]
+Trồng ngay trên bia mộ, nó sẽ gặm sạch.
+
+[HYPNO_SHROOM]
+Nấm Thôi Miên
+
+[HYPNO_SHROOM_TOOLTIP]
+Dụ một zombie đổi phe, đánh giúp bạn.
+
+[SCAREDY_SHROOM]
+Nấm Nhát Gan
+
+[SCAREDY_SHROOM_TOOLTIP]
+Bắn từ xa. Địch tới gần là co rúm lại, tịt ngòi.
+
+[ICE_SHROOM]
+Nấm Băng
+
+[ICE_SHROOM_TOOLTIP]
+Đóng băng mọi kẻ địch trên màn hình trong chốc lát.
+
+[DOOM_SHROOM]
+Nấm Hủy Diệt
+
+[DOOM_SHROOM_TOOLTIP]
+Gây sát thương cực lớn và để lại hố bom không trồng cây được.
+
+[LILY_PAD]
+Lá Súng
+
+[LILY_PAD_TOOLTIP]
+Làm bè để bạn trồng cây trên cạn ngay giữa hồ.
+
+[SQUASH]
+Bí Đè
+
+[SQUASH_TOOLTIP]
+Đè bẹp zombie nào mon men tới gần.
+
+[THREEPEATER]
+Đậu Bắn Ba Hàng
+
+[THREEPEATER_TOOLTIP]
+Bắn đậu ra cả ba hàng cùng lúc.
+
+[TANGLE_KELP]
+Rong Quấn
+
+[TANGLE_KELP_TOOLTIP]
+Sống dưới nước và kéo zombie chìm nghỉm.
+
+[JALAPENO]
+Ớt Cay
+
+[JALAPENO_TOOLTIP]
+Nướng sạch kẻ địch trên cả hàng.
+
+[SPIKEWEED]
+Cỏ Gai
+
+[SPIKEWEED_TOOLTIP]
+Chọc thủng lốp xe, đâm luôn zombie giẫm lên.
+
+[TORCHWOOD]
+Gốc Đuốc
+
+[TORCHWOOD_TOOLTIP]
+Đậu bay qua gốc đuốc sẽ hóa thành cầu lửa.
+
+[TALL_NUT]
+Hạt Cao
+
+[TALL_NUT_TOOLTIP]
+Bức tường cứng cáp, zombie nhảy cỡ nào cũng không qua.
+
+[SEA_SHROOM]
+Nấm Biển
+
+[SEA_SHROOM_TOOLTIP]
+Sống dưới nước, bắn bào tử tầm gần.
+
+[PLANTERN]
+Hoa Đèn
+
+[PLANTERN_TOOLTIP]
+Soi sáng một vùng để bạn nhìn xuyên sương mù.
+
+[CACTUS]
+Xương Rồng
+
+[CACTUS_TOOLTIP]
+Bắn gai chọc nổ bóng bay.
+
+[BLOVER]
+Cỏ Ba Lá
+
+[BLOVER_TOOLTIP]
+Thổi bay hết bóng bay lẫn sương mù.
+
+[SPLIT_PEA]
+Đậu Hai Đầu
+
+[SPLIT_PEA_TOOLTIP]
+Bắn đậu cả ra trước lẫn ra sau.
+
+[STARFRUIT]
+Khế
+
+[STARFRUIT_TOOLTIP]
+Bắn sao nhỏ theo năm hướng.
+
+[PUMPKIN]
+Bí Ngô
+
+[PUMPKIN_TOOLTIP]
+Bọc giáp bí ngô cho cây bên trong.
+
+[MAGNET_SHROOM]
+Nấm Nam Châm
+
+[MAGNET_SHROOM_TOOLTIP]
+Giật xô sắt và các món đồ kim loại khỏi người zombie.
+
+[CABBAGE_PULT]
+Máy Ném Bắp Cải
+
+[CABBAGE_PULT_TOOLTIP]
+Ném bắp cải vào kẻ địch.
+
+[FLOWER_POT]
+Chậu Hoa
+
+[FLOWER_POT_TOOLTIP]
+Giúp bạn trồng cây trên mái nhà.
+
+[KERNEL_PULT]
+Ngô Ném Hạt
+
+[KERNEL_PULT_TOOLTIP]
+Ném hạt ngô hoặc miếng bơ vào kẻ địch.
+
+[GARLIC]
+Tỏi
+
+[GARLIC_TOOLTIP]
+Cắn một miếng là zombie phải đổi hàng.
+
+[UMBRELLA_LEAF]
+Lá Dù
+
+[UMBRELLA_LEAF_TOOLTIP]
+Che chở cây lân cận khỏi Zombie Đu Dây và Zombie Xe Ném Bóng.
+
+[MARIGOLD]
+Cúc Vạn Thọ
+
+[MARIGOLD_TOOLTIP]
+Đẻ xu vàng lẫn xu bạc.
+
+[MELON_PULT]
+Dưa Hấu
+
+[MELON_PULT_TOOLTIP]
+Ném dưa gây sát thương lớn lên cả đám zombie.
+
+[GATLING_PEA]
+Đậu Súng Máy
+
+[GATLING_PEA_TOOLTIP]
+Bắn bốn viên đậu cùng lúc.
+(Cần Đậu Bắn Đôi)
+
+[TWIN_SUNFLOWER]
+Hướng Dương Đôi
+
+[TWIN_SUNFLOWER_TOOLTIP]
+Mỗi lần cho lượng nắng gấp đôi Hướng Dương.
+(Cần Hướng Dương)
+
+[GLOOM_SHROOM]
+Nấm U Sầu
+
+[GLOOM_SHROOM_TOOLTIP]
+Phì khói mù mịt khắp xung quanh.
+(Cần Nấm Phun Khói)
+
+[CATTAIL]
+Đuôi Mèo
+
+[CATTAIL_TOOLTIP]
+Bắn zombie ở bất kỳ hàng nào, kể cả Zombie Bóng Bay.
+(Cần Lá Súng)
+
+[WINTER_MELON]
+Dưa Hấu Băng
+
+[WINTER_MELON_TOOLTIP]
+Gây sát thương lan cực mạnh và làm chậm zombie.
+(Cần Dưa Hấu)
+
+[GOLD_MAGNET]
+Nam Châm Hút Vàng
+
+[GOLD_MAGNET_TOOLTIP]
+Gom xu và kim cương hộ bạn.
+(Cần Nấm Nam Châm)
+
+[SPIKEROCK]
+Đá Gai
+
+[SPIKEROCK_TOOLTIP]
+Chọc thủng nhiều lốp xe và đâm zombie giẫm lên. (Cần Cỏ Gai)
+
+[COB_CANNON]
+Pháo Ngô
+
+[COB_CANNON_TOOLTIP]
+Bấm để bắn một bắp ngô chết người.
+(Cần 2 cây Ngô Ném Hạt)
+
+[IMITATER]
+Khoai Tây Bắt Chước
+
+[IMITATER_TOOLTIP]
+Mang hai gói hạt của cùng một loại cây, mỗi gói hồi riêng. 
+
+[COFFEE_BEAN]
+Hạt Cà Phê
+
+[COFFEE_BEAN_TOOLTIP]
+Đánh thức nấm đang ngủ ban ngày.
+
+[EXPLODE_O_NUT]
+Hạt Óc Chó Nổ
+
+[EXPLODE_O_NUT_TOOLTIP]
+Hạt nổ ngay khi zombie tới gần.
+
+[GIANT_WALLNUT]
+Hạt Óc Chó Khổng Lồ
+
+[SPROUT]
+Mầm Cây
+
+[MARIGOLD_SPROUT]
+Mầm Cúc Vạn Thọ
+
+[ZOMBIE]
+Zombie
+
+[FLAG_ZOMBIE]
+Zombie Cầm Cờ
+
+[CONEHEAD_ZOMBIE]
+Zombie Đội Cọc Tiêu
+
+[BUCKETHEAD_ZOMBIE]
+Zombie Đội Xô
+
+[POLE_VAULTING_ZOMBIE]
+Zombie Nhảy Sào
+
+[NEWSPAPER_ZOMBIE]
+Zombie Đọc Báo
+
+[SCREEN_DOOR_ZOMBIE]
+Zombie Cầm Cửa Lưới
+
+[FOOTBALL_ZOMBIE]
+Zombie Bóng Bầu Dục
+
+[DANCING_ZOMBIE]
+Zombie Vua Nhảy
+
+[BACKUP_DANCER]
+Vũ Công Phụ Họa
+
+[DUCKY_TUBE_ZOMBIE]
+Zombie Phao Vịt
+
+[SNORKEL_ZOMBIE]
+Zombie Lặn
+
+[ZOMBONI]
+Zombie Xe Cán Băng
+
+[ZOMBIE_BOBSLED_TEAM]
+Đội Xe Trượt Tuyết Zombie
+
+[DOLPHIN_RIDER_ZOMBIE]
+Zombie Cưỡi Cá Heo
+
+[JACK_IN_THE_BOX_ZOMBIE]
+Zombie Hộp Hề
+
+[BALLOON_ZOMBIE]
+Zombie Bóng Bay
+
+[DIGGER_ZOMBIE]
+Zombie Thợ Mỏ
+
+[POGO_ZOMBIE]
+Zombie Gậy Nhún
+
+[ZOMBIE_YETI]
+Zombie Người Tuyết
+
+[BUNGEE_ZOMBIE]
+Zombie Nhảy Bungee
+
+[LADDER_ZOMBIE]
+Zombie Vác Thang
+
+[CATAPULT_ZOMBIE]
+Zombie Xe Ném Bóng
+
+[GARGANTUAR]
+Zombie Khổng Lồ
+
+[REDEYED_GARGANTUAR]
+Zombie Khổng Lồ Cuồng Nộ
+
+[IMP]
+Zombie Tí Hon
+
+[BOSS]
+Tiến Sĩ Zomboss
+
+[DOG_WALKING_ZOMBIE]
+Zombie Dắt Chó
+
+[DOG_ZOMBIE]
+Chó Zombie
+
+[PROPELLER_ZOMBIE]
+Zombie Cánh Quạt
+
+[PEASHOOTER_DESCRIPTION]
+Đậu Bắn là tuyến phòng thủ đầu tiên của bạn.
+Cậu ấy bắn đậu vào lũ zombie.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Cả hàng phía trước
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}Sao một cây vừa lớn nhanh vừa bắn lắm đậu thế?
+Đậu Bắn đáp: “Chăm chỉ, hết mình, thêm bữa sáng
+cân bằng đủ nắng, chất xơ và khí cacbonic.”
+
+[SUNFLOWER_DESCRIPTION]
+Hướng Dương là cây hái ra nắng của bạn.
+Cứ trồng càng nhiều càng tốt!
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}Tạo 25 nắng mỗi 24s
+{SHORTLINE}
+{FLAVOR}
+Hướng Dương cứ nghe thấy nhịp là nhún nhảy.
+Nhịp gì á? Nhạc jazz Trái Đất tự bật cho tỉnh
+ngủ ấy mà. Chỉ mình cô ấy bắt được sóng.
+
+[WALL_NUT_DESCRIPTION]
+Hạt Óc Chó có vỏ cứng để che chắn cho cây khác.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}4000
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}“Ai cũng hỏi bị zombie gặm suốt thì thấy sao,”
+Hạt Óc Chó kể. “Tôi ít nhạy lắm, chỉ thấy tê tê.
+Cứ như được mát-xa lưng miễn phí ấy.”
+
+[CHERRY_BOMB_DESCRIPTION]
+Bom Anh Đào cho nổ tung zombie trong một vùng.
+Vừa trồng là nổ, nên cứ trồng sát lũ zombie.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}1800
+{KEYWORD}Tầm: {STAT}Bán kính 1.5 ô quanh cây
+{KEYWORD}Đặc điểm: {STAT}Nổ ngay
+{SHORTLINE}
+{FLAVOR}“Em sắp nổ rồi!” Anh Đào Số Một nói.
+“Phải gọi là sắp bùng!” ông anh Số Hai cãi.
+Tranh luận nảy lửa xong, cả hai chốt “nổ bùng.”
+
+[POTATO_MINE_DESCRIPTION]
+Mìn Khoai Tây nổ rất mạnh, nhưng phải chờ gài xong.
+Trồng trên đường zombie đi. Chúng chạm là nổ.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}1800
+{KEYWORD}Tầm: {STAT}Ô đang trồng
+{KEYWORD}Đặc điểm: {STAT}Dùng một lần. Gài mìn mất 15s.
+{SHORTLINE}
+{FLAVOR}Có người bảo Mìn Khoai Tây lười, việc gì cũng
+để sát nút mới làm. Cậu ấy chẳng rảnh đôi co.
+Còn bận tính chiến lược đầu tư cơ mà.
+
+[REPEATER_DESCRIPTION]
+Thẻ Đậu Bắn Đôi ghi giá 0 nắng. Vừa trồng là
+bị trừ ngay 500 nắng, nợ nắng cũng được, rồi
+nhạc riêng của cây bật lên.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}Không tấn công zombie
+{KEYWORD}Đặc điểm: {STAT}Trừ ngay 500 nắng khi trồng.
+Số dư nắng có thể âm.
+{SHORTLINE}
+{FLAVOR}Đậu Bắn Đôi giải nghệ bắn đậu rồi. Vừa trồng
+xuống là cậu ấy mở liveshow.
+
+[SNOW_PEA_DESCRIPTION]
+Đậu Băng bắn ba viên mỗi loạt, mỗi viên gây
+25 sát thương. Loạt đầu bắn như thường. Sang
+loạt hai, động tác và nhịp bắn chậm còn một nửa.
+Hai loạt cứ thế luân phiên.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}25 × 3
+{KEYWORD}Tầm: {STAT}Cả hàng phía trước
+{KEYWORD}Đặc điểm: {STAT}Giảm tốc một mục tiêu xuống
+còn 1/2 trong 15s
+{SHORTLINE}
+{FLAVOR}
+Người ta bảo Đậu Băng lạnh lùng, rồi lại nhắc
+cậu ấy hạ hỏa, giữ cái đầu lạnh. Cậu chỉ đảo
+mắt. Mấy câu ấy nghe mòn tai rồi.
+
+[CHOMPER_DESCRIPTION]
+Hoa Ăn Thịt nuốt chửng cả con zombie trong
+một cú đớp. Lúc đang tiêu hóa thì dễ bị đánh.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}40 với Zombie Khổng Lồ.
+Zombie nào nuốt được thì chết ngay.
+{KEYWORD}Tầm: {STAT}1.5 ô phía trước
+{KEYWORD}Đặc điểm: {STAT}Tiêu hóa mất 42s
+{SHORTLINE}
+{FLAVOR}Hoa Ăn Thịt suýt có vai trong Tiệm Kinh Dị,
+nhưng tay quản lý đòi chia chác quá tay nên
+vụ đó bể kèo. Cậu chỉ nhún vai. “Nghề diễn mà.”
+
+[PUFF_SHROOM_DESCRIPTION]
+Nấm Bào Tử Chó Hoang không chủ động đánh zombie.
+{SHORTLINE}
+{KEYWORD}Đặc điểm: {STAT}Trồng trước Hướng Dương 1 hoặc
+2 ô trên cùng hàng để mở kèo đá bóng.
+{KEYWORD}Khoảng cách: {STAT}3 ô. Chỉ zombie thường.
+{KEYWORD}Trận đấu: {STAT}Zombie thường thứ hai nhập cuộc,
+cả hai đổi đầu cho nhau rồi đá bay Hướng Dương.
+Đá đủ 45 giây thì giải tán.
+{KEYWORD}Bảo vệ: {STAT}Trong trận, zombie không chịu
+sát thương từ các cây tấn công khác.
+
+[SUN_SHROOM_DESCRIPTION]
+Nấm Nắng lúc bé cho nắng nhỏ, lớn lên mới
+cho nắng cỡ chuẩn.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}Tạo 15 nắng mỗi 24s. Lớn sau
+120s, rồi tạo 25 nắng mỗi 24s.
+{SHORTLINE}
+{FLAVOR}Nấm Nắng ghét nắng. Vừa tạo được chút nào là
+nhổ ra ngay chút ấy. Cậu chịu không nổi cái
+thứ đó. Kinh gì đâu!
+
+[FUME_SHROOM_DESCRIPTION]
+Nấm Phun Khói phun xuyên qua cả cửa lưới.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Mọi zombie trong 4 ô phía trước
+{KEYWORD}Đặc điểm: {STAT}Đòn đánh xuyên mục tiêu
+{SHORTLINE}
+{FLAVOR}“Hồi trước tôi làm bào tử men cho lò bánh mì,
+chẳng có tương lai gì,” Nấm Phun Khói kể. “May
+có Nấm Bào Tử chỉ mối phun zombie kiếm sống.
+Giờ tôi thấy mình như một cây nấm khác hẳn.”
+
+[GRAVE_BUSTER_DESCRIPTION]
+Cây Gặm Bia Mộ gặm sạch bia mộ.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}Phải trồng trên bia mộ
+{SHORTLINE}
+{FLAVOR}Cây Gặm Bia Mộ trông dữ dằn, nhưng mê mèo con
+và hay làm tình nguyện ở trung tâm phục hồi
+cho zombie. “Tôi chỉ làm việc nên làm thôi.”
+
+[HYPNO_SHROOM_DESCRIPTION]
+Zombie ăn Nấm Thôi Miên sẽ quay đầu đánh
+cho phe bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}Một zombie
+{KEYWORD}Đặc điểm: {STAT}Thôi miên zombie ăn mình,
+khiến nó quay sang chiến đấu cho bạn.
+{SHORTLINE}
+{FLAVOR}“Zombie là bạn của chúng ta,” Nấm Thôi Miên nói.
+“Họ bị hiểu lầm ghê gớm và rất quan trọng với
+hệ sinh thái. Ta nên cố thêm chút nữa để họ
+học cách suy nghĩ giống chúng ta.”
+
+[SCAREDY_SHROOM_DESCRIPTION]
+Nấm Nhát Gan bắn từ xa. Địch tới gần là co rúm.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Cả hàng phía trước
+{KEYWORD}Đặc điểm: {STAT}Có zombie trong bán kính
+khoảng 1.5 ô thì núp và ngừng bắn.
+{SHORTLINE}
+{FLAVOR}“Ai đấy?” Nấm Nhát Gan lí nhí, bé đến mức
+chẳng ai nghe rõ. “Đi đi! Tôi không tiếp ai
+hết. Trừ khi... cậu bên đoàn xiếc à?”
+
+[ICE_SHROOM_DESCRIPTION]
+Nấm Băng đóng băng zombie khắp màn hình
+trong chốc lát.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20
+{KEYWORD}Tầm: {STAT}Mọi zombie trên màn hình
+{KEYWORD}Đặc điểm: {STAT}Đóng băng mục tiêu có thể bị
+đóng băng trong 4s và làm chậm chúng trong 15s.
+{SHORTLINE}
+{FLAVOR}Nấm Băng cau có vì bị liệt mặt sau một chấn
+thương hồi bé. Chứ hôm nay cậu vui phết.
+
+[DOOM_SHROOM_DESCRIPTION]
+Nấm Hủy Diệt quét sạch zombie trên một vùng
+lớn, để lại hố bom không trồng cây được.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}1800
+{KEYWORD}Tầm: {STAT}Bán kính khoảng 3.5 ô quanh cây
+{KEYWORD}Đặc điểm: {STAT}Nổ xong để lại hố ngay ô đó,
+không trồng được cây trong 180s.
+{SHORTLINE}
+{FLAVOR}“May cho cậu là tôi cùng phe,” Nấm Hủy Diệt
+nói. “Cậu sợ thứ gì, tôi cho thứ đó nổ tung.
+Dễ như ăn bánh.”
+
+[LILY_PAD_DESCRIPTION]
+Lá Súng làm bè cho cây trên cạn mọc giữa hồ.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}Trồng trên mặt nước và có
+thể trồng cây khác lên trên.
+{SHORTLINE}
+{FLAVOR}Lá Súng chẳng than thở, cũng chẳng hỏi han.
+Trồng cây lên lưng cậu ấy cũng im thin thít.
+Đang ấp ủ ý tưởng thiên tài hay giấu bí mật
+kinh hoàng? Ai mà biết. Cậu ấy giữ kín lắm.
+
+[SQUASH_DESCRIPTION]
+Bí Đè đè bẹp con zombie đầu tiên tới gần.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}1800
+{KEYWORD}Tầm: {STAT}Sát phía sau và khoảng 1.5 ô
+thẳng phía trước
+{KEYWORD}Đặc điểm: {STAT}
+{SHORTLINE}
+{FLAVOR}“Sẵn sàng rồi!” Bí Đè gầm lên. “Cho tôi vào!
+Kèo này tôi cân! Cậu cần đúng người rồi đấy!
+Nào! Còn chờ gì nữa? Tới luôn!”
+
+[THREEPEATER_DESCRIPTION]
+Đậu Bắn Ba Hàng bắn đậu vào ba hàng cùng lúc.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}3 hàng: hàng đang trồng và hai
+hàng ngay trên, ngay dưới
+{KEYWORD}Đặc điểm: {STAT}
+{SHORTLINE}
+{FLAVOR}Đậu Bắn Ba Hàng thích đọc sách, đánh cờ, ngồi
+ngẩn ở công viên và đi xem diễn, nhất là jazz
+hiện đại. “Tôi đang tìm một nửa đời mình.”
+Số cậu ấy thích nhất là 5.
+
+[TANGLE_KELP_DESCRIPTION]
+Rong Quấn là cây thủy sinh kéo zombie tới gần
+xuống nước.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}Hạ gục ngay
+{KEYWORD}Tầm: {STAT}Một khoảng ngắn về hai phía
+{KEYWORD}Đặc điểm: {STAT}Kéo 1 zombie xuống nước
+{SHORTLINE}
+{FLAVOR}“Mình tàng hình tuyệt đối,” Rong Quấn nghĩ.
+“Nấp dưới mặt nước thế này ai mà thấy.” Bạn bè
+bảo thấy cậu rõ mồn một. Rong Quấn vẫn giữ
+nguyên lập trường.
+
+[JALAPENO_DESCRIPTION]
+Ớt Cay thiêu rụi kẻ địch trên cả một hàng.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}1800
+{KEYWORD}Tầm: {STAT}Cả hàng đang trồng
+{KEYWORD}Đặc điểm: {STAT}Xóa đường băng và hiệu ứng
+làm chậm do băng.
+{SHORTLINE}
+{FLAVOR}“Khà khà khà!” Ớt Cay cười. “Giờ chưa nổ đâu.
+Chưa tới lúc.” Nhưng sắp rồi. Ôi, sắp lắm rồi!
+Cậu biết. Cậu cảm thấy rõ mồn một. Cả đời cậu
+chỉ chờ đúng giây phút này!
+
+[SPIKEWEED_DESCRIPTION]
+Cỏ Gai chọc thủng lốp xe và gây sát thương
+cho zombie giẫm lên.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1s
+{KEYWORD}Tầm: {STAT}Ô đang trồng
+{KEYWORD}Đặc điểm: {STAT}Chọc thủng lốp xe
+{SHORTLINE}
+{FLAVOR}Cỏ Gai mê khúc côn cầu trên băng. Cậu mua vé
+cả mùa ở khu ghế riêng, theo dõi cầu thủ mình
+mê và dọn sân sau mỗi trận. Khổ một nỗi, cậu
+sợ cái đĩa puck.
+
+[TORCHWOOD_DESCRIPTION]
+Gốc Đuốc biến đậu bay qua thành cầu lửa,
+gây sát thương gấp đôi.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}Đốt đậu bay qua thành cầu lửa.
+Cầu lửa gây 40 sát thương, xóa hiệu ứng chậm do
+băng và gây 13 sát thương lan lên zombie phía sau.
+{KEYWORD}Đặc điểm: {STAT}Vén sương trong vùng nhỏ
+hình chữ thập, lấy cây làm tâm.
+{SHORTLINE}
+{FLAVOR}Ai cũng quý Gốc Đuốc vì cậu thật thà, chơi
+đẹp với bạn và làm đậu bắn đau hơn. Nhưng cậu
+có một bí mật giấu kín: cậu không biết đọc!
+
+[TALL_NUT_DESCRIPTION]
+Hạt Cao là hàng rào hạng nặng, zombie không
+nhảy qua được.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}8000
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}Ai cũng hỏi Hạt Óc Chó với Hạt Cao có ganh
+đua không. Hạt Cao bật cười bằng giọng trầm ồm.
+“Ganh đua gì? Anh em cả. Biết Hạt Óc Chó từng
+làm gì cho tôi không?” Cậu bỏ lửng, cười láu lỉnh.
+
+[SEA_SHROOM_DESCRIPTION]
+Nấm Biển là cây thủy sinh bắn bào tử tầm gần.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}3 ô thẳng phía trước
+{KEYWORD}Đặc điểm: {STAT}Cây thủy sinh
+{SHORTLINE}
+{FLAVOR}Nấm Biển chưa từng thấy biển. Biển chỉ có
+trong tên cậu và trong chuyện người ta kể.
+Cậu chưa thu xếp được. Rồi một ngày, chắc chắn
+cậu sẽ tận mắt nhìn thấy biển.
+
+[PLANTERN_DESCRIPTION]
+Hoa Đèn soi sáng một vùng để bạn nhìn xuyên sương.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}Vùng 7 × 5 ô, lấy cây làm tâm
+{KEYWORD}Đặc điểm: {STAT}Vén sương
+{SHORTLINE}
+{FLAVOR}Hoa Đèn chẳng ưa khoa học, cứ cắm đầu làm.
+Cây khác ăn ánh sáng, nhả oxy. Cậu ăn bóng
+tối, nhả ánh sáng. Hỏi làm kiểu gì, cậu ấp úng.
+“Tôi đâu gọi đó là phù phép. Sức mạnh hắc ám
+cũng không nhé. Tôi chỉ... Tôi nói đủ rồi.”
+
+[CACTUS_DESCRIPTION]
+Xương Rồng bắn gai xuyên mục tiêu dưới đất
+lẫn trên không.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Hàng đang trồng
+{KEYWORD}Đặc điểm: {STAT}Ưu tiên bắn rơi bóng bay
+{SHORTLINE}
+{FLAVOR}Xương Rồng hơi gai góc, nhưng dưới lớp gai là
+một trái tim ấm áp. Cô chỉ muốn ôm ai đó rồi
+được ôm lại. Ít ai chịu nổi, cô cũng chẳng
+trách. Cô ngắm một chú tatu hồi lâu. Có khi
+lần này ôm được thật.
+
+[BLOVER_DESCRIPTION]
+Cỏ Ba Lá thổi bay tất cả Zombie Bóng Bay và
+thổi tan sương mù.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}Toàn màn hình
+{KEYWORD}Đặc điểm: {STAT}Thổi bay mọi bóng bay và
+dẹp sương trong 24s.
+{SHORTLINE}
+{FLAVOR}Sinh nhật lên năm, Cỏ Ba Lá có chiếc bánh
+lấp lánh. Cậu ước, hít một hơi thật sâu, rồi
+chỉ thổi tắt được 60% số nến. Từ đó tới giờ
+cậu vẫn miệt mài luyện thổi.
+
+[SPLIT_PEA_DESCRIPTION]
+Đậu Hai Đầu bắn đậu cả trước lẫn sau.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}Trước: 20 × 1 mỗi 1.4s
+         Sau: 20 × 2 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Hàng đang trồng
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}“Ừ, tôi cung Song Tử. Bất ngờ ghê chưa? Có
+hai cái đầu thủ hàng dễ lắm. À mà thật ra là
+một cái đầu với cái cục giống đầu sau lưng.”
+
+[STARFRUIT_DESCRIPTION]
+Khế bắn khế con về năm hướng.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}20 × 1 mỗi 1.4s
+{KEYWORD}Tầm: {STAT}Năm hướng
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}“Này ông, bữa nọ nha sĩ bảo tôi có bốn lỗ
+sâu răng. Đếm đi đếm lại có đúng một cái răng!
+Một răng bốn lỗ? Kiểu gì hay vậy?”
+
+[PUMPKIN_DESCRIPTION]
+Bí Ngô bọc cây khác trong lớp vỏ bảo vệ.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}4000
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}---
+{KEYWORD}Đặc điểm: {STAT}---
+{SHORTLINE}
+{FLAVOR}Lâu rồi Bí Ngô chẳng nghe tin ông anh họ
+Renfield. Anh ấy là ngôi sao thể thao. Môn gì
+ấy nhỉ? Cao thủ Peggle à? Toàn bóng nảy với
+chốt, Bí Ngô chả hiểu. Cậu cứ lo làm tốt việc
+của mình thôi.
+
+[MAGNET_SHROOM_DESCRIPTION]
+Nấm Nam Châm hút mũ và các đồ kim loại khác
+khỏi người zombie.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}---
+{KEYWORD}Tầm: {STAT}Bán kính 3 ô quanh cây
+{KEYWORD}Đặc điểm: {STAT}Tước đồ kim loại của zombie
+{SHORTLINE}
+{FLAVOR}Từ lực mạnh lắm. Mạnh đến mức đôi khi chính
+Nấm Nam Châm cũng rén. Sức mạnh càng lớn,
+trách nhiệm càng cao. Cậu vẫn đang tính xem
+mình có gánh nổi không.
+
+[CABBAGE_PULT_DESCRIPTION]
+Máy Ném Bắp Cải ném bắp cải vào zombie.
+{SHORTLINE}
+{KEYWORD}Độ bền: {STAT}300
+{KEYWORD}Sát thương: {STAT}40 × 1 mỗi 2.9s
+{KEYWORD}Tầm: {STAT}Cả hàng thẳng phía trước
+{KEYWORD}Đặc điểm: {STAT}Ném qua được dốc mái nhà
+{SHORTLINE}
+{FLAVOR}Máy Ném Bắp Cải kiếm sống bằng nghề ném bắp
+cải vào đầu zombie. Tay nghề cậu cao mà. Chỉ
+có một chuyện cậu nghĩ mãi không ra: lũ zombie
+trèo lên mái bằng cách nào?
+
+[FLOWER_POT_DESCRIPTION]
+Chậu Hoa cho phép bạn trồng cây trên mái nhà.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Cho phép trồng cây trên mái nhà.
+{SHORTLINE}
+{FLAVOR}"Tôi là chiếc chậu để trồng cây, nhưng tôi cũng là một cái cây. Bất ngờ chưa?"
+
+[KERNEL_PULT_DESCRIPTION]
+Ngô Pháo Thủ có thể ném hạt ngô và bơ vào thây ma.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} Bơ: 40x1/2.9s (khóa chân 4s)
+Hạt ngô: 20x1/2.9s
+{KEYWORD}Phạm vi:{STAT} Cả hàng phía trước
+{KEYWORD}Đặc điểm:{STAT} Đạn cầu vồng bỏ qua độ dốc mái nhà
+{SHORTLINE}
+{FLAVOR}Ngô Pháo Thủ là anh cả trong ba anh em nhà Pháo Thủ; cậu là người duy nhất nhớ sinh nhật của các em, chỉ có điều lúc nào cũng nhớ nhầm ngày.
+
+[COFFEE_BEAN_DESCRIPTION]
+Hạt Cà Phê giúp đánh thức các loài nấm đang ngủ.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Trồng lên nấm đang ngủ để đánh thức nó
+{SHORTLINE}
+{FLAVOR}Hạt Cà Phê: "Này các bạn! Này, có chuyện gì thế? Ai đấy? Này! Thấy cái kia chưa? Cái gì? Ôi, SƯ TỬ!" Đúng vậy, Hạt Cà Phê tin chắc điều đó giúp mình tỉnh táo.
+
+[GARLIC_DESCRIPTION]
+Tỏi buộc thây ma phải đổi sang làn đường khác.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 400
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Ép thây ma cắn phải nó chuyển sang làn liền kề
+{SHORTLINE}
+{FLAVOR}Điều hướng làn đường không chỉ là nghề mà còn là đam mê của Tỏi. Cậu có bằng Tiến sĩ Chuyển Hướng tại Đại học Brussels, có thể thao thao bất tuyệt cả ngày về vectơ chuyển làn. Không hiểu sao vợ cậu vẫn chịu được!
+
+[UMBRELLA_LEAF_DESCRIPTION]
+Lá Dù bảo vệ các cây xung quanh khỏi Thây Ma Nhảy Dây và Xe Bắn Đá.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} Bản thân và 8 ô xung quanh
+{KEYWORD}Đặc điểm:{STAT} Chặn Thây Ma Nhảy Dây và đạn Xe Bắn Đá cho cây lân cận.
+{SHORTLINE}
+{FLAVOR}Lá Dù: "BỤP! Thích không, tôi làm lại cho xem nhé. BỤP! Oa! Tôi bật lá lên cực nhanh để che chở hàng xóm. Chuẩn luôn, tin tôi đi!"
+
+[MARIGOLD_DESCRIPTION]
+Cúc Vạn Thọ sản xuất xu bạc và xu vàng cho bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Cứ 24s tạo ra 1 xu bạc hoặc xu vàng
+{SHORTLINE}
+{FLAVOR}Cúc Vạn Thọ tốn rất nhiều thời gian để cân nhắc xem nên nhả xu vàng hay xu bạc. Cô cân đo mọi góc độ, nghiên cứu kỹ lưỡng và cập nhật tài liệu thường xuyên. Đó là bí quyết của người thành công.
+
+[MELON_PULT_DESCRIPTION]
+Dưa Hấu Pháo Thủ gây sát thương cực lớn lên nhóm thây ma.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 80x1/2.9s, kèm 26 sát thương lan cho thây ma xung quanh
+{KEYWORD}Phạm vi:{STAT} Cả hàng phía trước
+{KEYWORD}Đặc điểm:{STAT} Đạn cầu vồng bỏ qua độ dốc mái nhà
+{SHORTLINE}
+{FLAVOR}Khiêm tốn chưa bao giờ là phong cách của Dưa Hấu Pháo Thủ. "Tôi là tay đấm mạnh nhất bãi cỏ này," cậu nói, "không khoe đâu, cứ xem bảng chỉ số thì biết."
+
+[GATLING_PEA_DESCRIPTION]
+Đậu Súng Máy bắn ra bốn hạt đậu mỗi loạt.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 20x4/1.4s
+{KEYWORD}Phạm vi:{STAT} Cả hàng phía trước
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Đậu Bắn Đôi
+{SHORTLINE}
+{FLAVOR}Khi Đậu Súng Máy tuyên bố nhập ngũ, bố mẹ cậu rất lo lắng: "Con yêu, nguy hiểm lắm!" Cậu không hề nao núng: "Cuộc sống vốn dĩ đã nguy hiểm rồi," đôi mắt ánh lên quyết tâm thép.
+
+[TWIN_SUNFLOWER_DESCRIPTION]
+Hoa Hướng Dương Đôi tạo ra lượng mặt trời gấp đôi bình thường.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Cứ 24s tạo 50 mặt trời
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Hoa Hướng Dương
+{SHORTLINE}
+{FLAVOR}Một đêm điên rồ với công nghệ cấm đã khai sinh ra Hoa Hướng Dương Đôi. Sấm chớp đùng đoàng, cuồng phong gầm thét như phản đối sự tồn tại của nó. Nhưng vô ích, nó vẫn sống hiên ngang!
+
+[GLOOM_SHROOM_DESCRIPTION]
+Nấm U Sầu phun khói dày đặc ra xung quanh bản thân.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 20x4/1.9s
+{KEYWORD}Phạm vi:{STAT} 8 ô xung quanh bản thân
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Nấm Phun Khói
+{SHORTLINE}
+{FLAVOR}"Tôi luôn thích phun thật nhiều khói," Nấm U Sầu nói. "Nhiều người chê hôi và thô lỗ. Nhưng tôi chỉ hỏi một câu thôi: các người muốn bị thây ma ăn não hơn à?"
+
+[CATTAIL_DESCRIPTION]
+Cỏ Đuôi Mèo tấn công mọi làn đường và bắn hạ Thây Ma Bóng Bay.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 20x2/1.4s
+{KEYWORD}Phạm vi:{STAT} Toàn màn hình
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Lá Sen
+Mỗi đòn bắn 2 gai tự tìm mục tiêu (có thể bắn 2 mục tiêu khác nhau)
+Ưu tiên mục tiêu gần nhất; ưu tiên cao nhất bắn bóng bay
+{SHORTLINE}
+{FLAVOR}"Gâu!" Cỏ Đuôi Mèo sủa. "Gâu gâu gâu! Bất ngờ lắm à? Đừng nghĩ tên tôi có chữ Mèo và trông giống mèo là tôi phải kêu meo meo. Tôi không thích bị đóng khung đâu!"
+
+[WINTER_MELON_DESCRIPTION]
+Dưa Hấu Băng gây sát thương lan và làm chậm bầy thây ma.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 80x1/2.9s
+{KEYWORD}Phạm vi:{STAT} Cả hàng phía trước
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Dưa Hấu Pháo Thủ
+Gây 26 sát thương lan và làm chậm bầy thây ma.
+{SHORTLINE}
+{FLAVOR}Dưa Hấu Băng cố giữ cho tinh thần thật bình tĩnh khi nghe tiếng thây ma tiến lại gần. Liệu cậu có trụ nổi không? Có ai trụ nổi không?
+
+[GOLD_MAGNET_DESCRIPTION]
+Nam Châm Vàng tự động hút xu và kim cương cho bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} Toàn màn hình
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Nấm Nam Châm
+{SHORTLINE}
+{FLAVOR}"Sao tôi lại ra nông nỗi này?" Nam Châm Vàng than thở. "Xưa tôi làm văn phòng, cổ phiếu đầy mình, suýt lên Phó Giám đốc! Giờ lại ngồi xó cỏ lo bị thây ma nhai! Ồ, khoan... có xu kìa!"
+
+[COB_CANNON_DESCRIPTION]
+Chạm vào Đại Bác Ngô để bắn tên lửa ngô hủy diệt.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} 1800
+{KEYWORD}Phạm vi:{STAT} Bắn thủ công, quét sạch thây ma tại vùng chọn
+{KEYWORD}Vùng nổ:{STAT} Hình tròn bán kính 1.5 ô quanh tâm ngắm.
+{KEYWORD}Đặc điểm:{STAT} Phải trồng trên 2 Ngô Pháo Thủ liền kề
+Thời gian nạp đạn: 35s
+{SHORTLINE}
+{FLAVOR}Đại Bác Ngô thực chất là ai? Cậu từng học ở Harvard và làm luật sư tại New York. Ai cũng biết một phát đạn của cậu đủ thổi bay cả vùng thây ma, nhưng điều gì đã thôi thúc cậu ra trận?
+
+[IMITATER_DESCRIPTION]
+Kẻ Bắt Chước cho phép bạn mang theo hai bản sao của cùng một loại cây!
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300
+{KEYWORD}Sức mạnh:{STAT} ---
+{KEYWORD}Phạm vi:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Cần 3.2s để biến hình
+Sao chép toàn bộ đặc tính của cây được chọn
+{FLAVOR}"Ta vẫn nhớ cuộc chiến thây ma năm 76," Kẻ Bắt Chước khàn giọng kể. "Hồi đó làm gì có Đậu Bắn Tỉa hay Ớt Hỏa Ngục. Chúng ta chỉ có lòng dũng cảm và chiếc xẻng nhỏ trong tay!"
+
+[SPIKEROCK_DESCRIPTION]
+Gai Đá đâm thủng nhiều lốp xe và gây sát thương lớn cho thây ma dẫm lên.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 450
+{KEYWORD}Sức mạnh:{STAT} 20x2/1s
+{KEYWORD}Phạm vi:{STAT} Ô nó đứng
+{KEYWORD}Đặc điểm:{STAT} Chống đòn nghiền chết ngay
+{KEYWORD}Đặc điểm:{STAT} Chỉ dùng để nâng cấp Cỏ Gai
+Không bị đè bẹp ngay lập tức
+{FLAVOR}Gai Đá vừa đi du lịch châu Âu về, quen được bao nhiêu người thú vị và mở mang tầm mắt. Cậu không ngờ bảo tàng ở đó lại to và nhiều tác phẩm nghệ thuật đến vậy.
+
+[ZOMBIE_DESCRIPTION]
+Thây Ma Thường
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 270
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{SHORTLINE}
+{FLAVOR}Loại thây ma này cực kỳ mê não, tham lam không đáy. Não, não và não suốt ngày đêm. Não hôi thối? Não ôi thiu? Chẳng sao cả, thây ma không kén chọn đâu.
+
+[FLAG_ZOMBIE_DESCRIPTION]
+Thây Ma Cầm Cờ báo hiệu một đợt tấn công lớn của bầy thây ma.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 270
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 3.7s/ô
+{SHORTLINE}
+{FLAVOR}Không nghi ngờ gì nữa, Thây Ma Cầm Cờ rất thích não, nhưng bí mật thì hắn cũng mê cờ không kém. Có lẽ vì trên cờ cũng vẽ hình bộ não chăng?
+
+[CONEHEAD_ZOMBIE_DESCRIPTION]
+Chiếc nón giao thông giúp hắn chịu đòn tốt hơn thây ma thường.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 370+270
+{KEYWORD}Giáp:{STAT} Nón giao thông (Loại I)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{SHORTLINE}
+{FLAVOR}Như bao thây ma khác, hắn lững thững bước tới. Nhưng bỗng nhiên hắn dừng lại, nhặt chiếc nón giao thông đội lên đầu. Đúng rồi, hắn rất thích tiệc tùng.
+
+[BUCKETHEAD_ZOMBIE_DESCRIPTION]
+Chiếc xô sắt trên đầu giúp hắn chống chịu sát thương cực tốt.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 1100+270
+{KEYWORD}Giáp:{STAT} Xô sắt (Loại I)
+{KEYMETAL}Điểm yếu:{METAL} Nấm Nam Châm
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{SHORTLINE}
+{FLAVOR}Thây Ma Xô Sắt luôn đội xô để khẳng định cá tính giữa thế giới lạnh lẽo. Thực ra phần lớn là do hắn quên khuấy cái xô vẫn đang ở trên đầu mình.
+
+[POLE_VAULTING_ZOMBIE_DESCRIPTION]
+Thây Ma Nhảy Sào dùng sào nhảy vượt qua chướng ngại vật.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 500
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Trước khi nhảy ~2.5s/ô, sau khi nhảy ~4-7s/ô
+{KEYWORD}Đặc điểm:{STAT} Nhảy qua cây đầu tiên hắn gặp
+{SHORTLINE}
+{FLAVOR}Một số thây ma khao khát đi xa hơn, vươn tới đỉnh cao phi thường. Đó chính là Thây Ma Nhảy Sào.
+
+[NEWSPAPER_ZOMBIE_DESCRIPTION]
+Tờ báo của hắn chỉ che chắn được một lượng sát thương nhỏ.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 150+270
+{KEYWORD}Giáp:{STAT} Tờ báo (Loại II)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} ~4-7s/ô, mất báo chạy 1.8s/ô
+{SHORTLINE}
+{FLAVOR}Thây Ma Đọc Báo chỉ còn thiếu đúng một ô nữa là giải xong câu đố Sudoku. Bảo sao hắn nổi điên lên thế!
+
+[SCREEN_DOOR_ZOMBIE_DESCRIPTION]
+Cánh cửa lưới sắt là tấm khiên phòng thủ cực kỳ hiệu quả.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 1100+270
+{KEYWORD}Giáp:{STAT} Cửa lưới sắt (Loại II)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{KEYWORD}Điểm yếu:{STAT} Nấm Phun Khói{METAL} và Nấm Nam Châm{KEYWORD}
+{SHORTLINE}
+{FLAVOR}Hắn lấy cánh cửa này từ ngôi nhà phòng thủ sơ sài lần trước, ngay sau khi chén sạch não của chủ nhà.
+
+[FOOTBALL_ZOMBIE_DESCRIPTION]
+Thây Ma Bóng Bầu Dục luôn sẵn sàng cho những pha bứt tốc.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 1400+270
+{KEYWORD}Giáp:{STAT} Mũ bảo hộ (Loại I)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 2.5s/ô
+{KEYMETAL}Điểm yếu:{METAL} Nấm Thôi Miên, Nấm Nam Châm
+{SHORTLINE}
+{SHORTLINE}
+{FLAVOR}Trên sân cỏ, hắn thi đấu với 120% nhiệt huyết, công thủ toàn diện. Dù thực tế hắn chẳng biết quả bóng bầu dục là cái gì.
+
+[DANCING_ZOMBIE_DESCRIPTION]
+Mọi sự giống nhau giữa Thây Ma Vũ Công và người thật (còn sống hay đã khuất) chỉ là trùng hợp.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 500
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Trượt vào ~1.2s/ô, sau triệu hồi ~5.5s/ô
+{KEYWORD}Đặc điểm:{STAT} Triệu hồi Thây Ma Vũ Công Phụ
+{SHORTLINE}
+{FLAVOR}Album mới nhất của Thây Ma Vũ Công đang làm mưa làm gió trên mọi bảng xếp hạng giới xác sống.
+
+[BACKUP_DANCER_DESCRIPTION]
+Khi Thây Ma Vũ Công tỏa sáng, 4 tên này lập tức xuất hiện nhảy phụ họa.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 270
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 5.5s/ô
+{SHORTLINE}
+{FLAVOR}Thây Ma Vũ Công Phụ từng tu nghiệp 6 năm tại Học viện Nghệ thuật Biểu diễn Nhai Răng ở thành phố New York Thây Ma.
+
+[DUCKY_TUBE_ZOMBIE_DESCRIPTION]
+Phao vịt giúp thây ma nổi được trên mặt nước.
+{KEYWORD}Độ bền:{STAT} 270
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{AQUATIC}Chỉ xuất hiện ở màn Hồ Bơi
+{FLAVOR}Chỉ những thây ma đặc biệt mới đảm nhận được vai trò Phao Vịt. Một vài chiếc phao bị xì hơi mà chúng chẳng hay biết, thế là đành bỏ cuộc và từ bỏ giấc mơ ăn não.
+
+[SNORKEL_ZOMBIE_DESCRIPTION]
+Thây Ma Thợ Lặn có thể bơi lặn dưới nước.
+{KEYWORD}Độ bền:{STAT} 270
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Khoảng 4s/ô
+{KEYWORD}Đặc điểm:{STAT} Lặn dưới nước để né đạn
+{AQUATIC}Chỉ xuất hiện ở màn Hồ Bơi
+{FLAVOR}Thây ma đâu có thở, chúng đâu cần không khí, vậy sao Thây Ma Thợ Lặn vẫn đeo ống thở?{KEYWORD}
+{FLAVOR}Đáp án: Áp lực đồng trang lứa.
+
+[ZOMBONI_DESCRIPTION]
+Xe Ủi Băng nghiền nát cây trồng của bạn và để lại vệt đường băng.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 1350
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Cán nát cây và tạo đường băng
+{KEYWORD}Sát thương cán:{STAT} 50 (chết ngay)
+{KEYWORD}Tốc độ:{STAT} Khoảng 3-8s/ô
+{SHORTLINE}
+{FLAVOR}Nhiều người lầm tưởng đây là thây ma lái xe ủi băng, nhưng thực chất Zomboni là sinh vật hoàn toàn khác, gần gũi với quái vật không gian hơn là thây ma.
+
+[ZOMBIE_BOBSLED_TEAM_DESCRIPTION]
+Nhóm thây ma này xuất hiện theo đội bốn người.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 300+270x4
+{KEYWORD}Giáp:{STAT} Xe trượt băng (Loại I)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Trượt ~1.2s/ô, đi bộ ~4-7s/ô
+{KEYWORD}Đặc điểm:{STAT} Chỉ xuất hiện trên đường băng
+{SHORTLINE}
+{FLAVOR}Đội Trượt Băng Thây Ma luôn sát cánh bên nhau, cùng chia sẻ não và rèn luyện để trở thành một tập thể ăn ý.
+
+[DOLPHIN_RIDER_ZOMBIE_DESCRIPTION]
+Thây Ma Cưỡi Cá Heo khai thác điểm yếu phòng thủ dưới hồ bơi của bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 500
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Cưỡi ~0.8s/ô, sau nhảy ~4-7s/ô
+{KEYWORD}Đặc điểm:{STAT} Nhảy qua cây đầu tiên gặp phải
+{KEYMETAL}Điểm yếu:{METAL} Óc Chó Cao
+{AQUATIC}Chỉ xuất hiện ở màn Hồ Bơi
+{SHORTLINE}
+{FLAVOR}Con cá heo đó thực ra cũng là thây ma.
+
+[ZOMBIE_YETI_DESCRIPTION]
+Một sinh vật hiếm gặp và kỳ quái.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 1350
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Vào sân ~5s/ô, bỏ chạy ~2.1s/ô
+{KEYWORD}Đặc điểm:{STAT} Sẽ quay đầu bỏ chạy sau một lúc
+{SHORTLINE}
+{FLAVOR}Người ta biết rất ít về Người Tuyết Thây Ma, ngoại trừ tên, ngày sinh, số bảo hiểm, học vấn, kinh nghiệm làm việc và món bánh mì kẹp yêu thích của hắn.
+
+[JACK_IN_THE_BOX_ZOMBIE_DESCRIPTION]
+Tên thây ma này mang theo một chiếc hộp nhạc phát nổ.
+{KEYWORD}Độ bền:{STAT} 500
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Đặc điểm:{STAT} Mở hộp hề sẽ phát nổ
+{KEYWORD}Sát thương:{STAT} 1800 (chết ngay)
+{KEYWORD}Phạm vi:{STAT} Bán kính 1.5 ô xung quanh
+{KEYWORD}Tốc độ:{STAT} Khoảng 2.2s/ô
+{FLAVOR}Hắn run bần bật không phải vì lạnh, mà vì hắn điên thật sự.
+
+[BALLOON_ZOMBIE_DESCRIPTION]
+Thây Ma Bóng Bay bay lơ lửng trên không, né tránh hầu hết đòn đánh.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 20+270
+{KEYWORD}Giáp:{STAT} Bóng bay (Loại I)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Đặc điểm:{STAT} Bay trên không
+{KEYWORD}Tốc độ:{STAT} Bay ~2.5s/ô, rơi xuống ~4-7s/ô
+{KEYWORD}Điểm yếu:{STAT} Xương Rồng, Cỏ Ba Lá, Cỏ Đuôi Mèo
+{SHORTLINE}
+{FLAVOR}Thây Ma Bóng Bay thật may mắn. Quả bóng này cực kỳ hữu dụng mà lũ thây ma khác chưa từng nghĩ tới.
+
+[DIGGER_ZOMBIE_DESCRIPTION]
+Tên thây ma này đào hầm xuyên qua tuyến phòng thủ của bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 100+270
+{KEYWORD}Giáp:{STAT} Mũ thợ mỏ (Loại I)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Đào đất ~1.2s/ô, trồi lên ~7s/ô
+{KEYWORD}Đặc điểm:{STAT} Đào hầm xuất hiện ở phía bên trái bãi cỏ
+{KEYWORD}Điểm yếu:{STAT} Đậu Hai Đầu{METAL} và Nấm Nam Châm{KEYWORD}
+{SHORTLINE}
+{FLAVOR}Thây Ma Thợ Mỏ dành hẳn ba ngày mỗi tuần chỉ để xin giấy phép đào hầm.
+
+[POGO_ZOMBIE_DESCRIPTION]
+Thây Ma Nhảy Cà Kheo bật nhảy vượt qua hàng thủ của bạn.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 500
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Nhảy ~1.9s/ô, đi bộ ~3.8s/ô
+{KEYWORD}Đặc điểm:{STAT} Nhảy qua cây
+{KEYMETAL}Điểm yếu:{METAL} Nấm Nam Châm, Óc Chó Cao
+{SHORTLINE}
+{FLAVOR}Boing! Boing! Boing! Đó là âm thanh đầy uy lực của Thây Ma Nhảy Cà Kheo.
+
+[BUNGEE_ZOMBIE_DESCRIPTION]
+Thây Ma Nhảy Dây tấn công bất ngờ từ trên trời.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 450
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Rơi từ trên cao xuống và cướp cây của bạn
+{SHORTLINE}
+{FLAVOR}Thây Ma Nhảy Dây cực mê mạo hiểm. Suy cho cùng, đã chết rồi thì trải nghiệm cảm giác mạnh thêm lần nữa có sao đâu?
+
+[LADDER_ZOMBIE_DESCRIPTION]
+Thây Ma Mang Thang có thể bắc thang leo qua vật cản.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 500+500
+{KEYWORD}Giáp:{STAT} Thang sắt (Loại II)
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} Vác thang ~2s/ô, mất thang ~4-7s/ô
+{KEYWORD}Điểm yếu:{STAT} Nấm Phun Khói{METAL} và Nấm Nam Châm{KEYWORD}
+{SHORTLINE}
+{FLAVOR}Chiếc thang đó tốn của hắn $8.99 đấy.
+
+[CATAPULT_ZOMBIE_DESCRIPTION]
+Thây Ma Xe Bắn Đá điều khiển cỗ máy hạng nặng.
+{KEYWORD}Độ bền:{STAT} 850
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Đặc điểm:{STAT} Bắn bóng rổ vào cây của bạn
+{KEYWORD}Tốc độ:{STAT} Khoảng 2.5s/ô
+{KEYWORD}Sát thương cán:{STAT} 50 (chết ngay)
+{KEYWORD}Sát thương bóng rổ:{STAT} 75
+{KEYWORD}Mục tiêu:{STAT} Cây ngoài cùng bên trái trong hàng (trừ cây gai)
+{SHORTLINE}
+{FLAVOR}Hắn có thể bắn bất cứ thứ gì bằng máy bắn đá, nhưng bóng rổ có vẻ là lựa chọn tuyệt vời nhất.
+
+[GARGANTUAR_DESCRIPTION]
+Khổng Lồ Gargantuar là một thây ma siêu to khổng lồ.
+{KEYWORD}Độ bền:{STAT} 3000
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương đập:{STAT} 50 (chết ngay)
+{KEYWORD}Tốc độ:{STAT} Khoảng 4-7s/ô
+{KEYWORD}Đặc điểm:{STAT} Ném Thây Ma Nhí khi máu tụt xuống dưới một nửa
+{FLAVOR}Mỗi bước chân của hắn khiến mặt đất rung chuyển. Tiếng gầm của hắn làm cả bầy thây ma im bặt. Hắn là thần tượng của mọi thây ma, chỉ tiếc vẫn chưa có bạn gái.
+
+[IMP_DESCRIPTION]
+Thây Ma Nhí là những tên nhỏ con bị Khổng Lồ ném thẳng vào sâu trong đội hình bạn.
+{KEYWORD}Độ bền:{STAT} 270 (70 trong chế độ Ta Là Thây Ma)
+{KEYWORD}Giáp:{STAT} ---
+{KEYWORD}Sát thương cắn:{STAT} 100/s
+{KEYWORD}Tốc độ:{STAT} ~4-7s/ô (Ta Là Thây Ma ~1.9s/ô)
+{KEYWORD}Tầm ném:{STAT} Mặt đất: cột 2, 3, 4 từ trái sang
+Mái nhà: cột 2, 3, 4, 5 từ trái sang
+{FLAVOR}Tuy nhỏ con nhưng nó rất tinh ranh, thông thạo Kungfu, Karate và Taekwondo thây ma. Ngoài ra nó còn biết thổi kèn harmonica.
+
+[BOSS_DESCRIPTION]
+Tiến Sĩ Zomboss thống lĩnh toàn bộ binh đoàn thây ma.
+{SHORTLINE}
+{KEYWORD}Độ bền:{STAT} 40000 (60000 trong Sự Trả Thù của Tiến Sĩ Zomboss)
+{KEYWORD}Đòn đánh:{STAT} Thả thây ma,
+Cầu Băng/Lửa (cả hàng, chết ngay) - hóa giải bằng Ớt/Nấm Băng
+Ném xe (vùng 2x3, chết ngay) - không thể cản, đè nát tuyến đầu
+{SHORTLINE}
+{FLAVOR}Edgar George Zomboss chỉ mất hai năm để lấy bằng Tiến sĩ Tử Vong Học. Hắn chế tạo cỗ máy Zombot khổng lồ với tham vọng thống trị toàn khu phố.
+
+[DOG_WALKING_ZOMBIE_DESCRIPTION]
+Mô tả Thây Ma Dắt Chó
+
+[DOG_ZOMBIE_DESCRIPTION]
+Mô tả Chó Thây Ma
+
+[PROPELLER_ZOMBIE_DESCRIPTION]
+Mô tả Thây Ma Chong Chóng
+
+[CRAZY_DAVE_201]
+Chào buổi tối, {PLAYER_NAME}.
+
+[CRAZY_DAVE_202]
+Lũ thây ma đó vẫn chưa chịu dừng lại nhỉ?
+
+[CRAZY_DAVE_203]
+Bạn sẽ thấy chiến đấu với thây ma ban đêm khác hẳn ban ngày đấy.
+
+[CRAZY_DAVE_204]
+Đầu tiên, mặt trời sẽ không rơi từ trên trời xuống đâu.
+
+[CRAZY_DAVE_205]
+Nhưng bạn vẫn có thể lấy mặt trời từ Hoa Hướng Dương.
+
+[CRAZY_DAVE_206]
+Và may mắn là bạn vừa có được Nấm Phun Nhỏ.
+
+[CRAZY_DAVE_207]
+Hãy trồng thật nhiều nấm này, bạn sẽ vượt qua thôi!
+
+[CRAZY_DAVE_301]
+Này, bạn tìm thấy chìa khóa xe của tôi rồi!
+
+[CRAZY_DAVE_302]
+Bạn biết điều đó có nghĩa là gì không...
+
+[CRAZY_DAVE_303]
+Tạp Hóa Điên Cuồng của Dave chính thức khai trương! {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_304]
+Xem thử đi! Biết đâu bạn lại chọn được món ưng ý! {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_401]
+Cậu chơi Đập Zombie bao giờ chưa?
+
+[CRAZY_DAVE_402]
+Giống trò đập chuột ấy.
+
+[CRAZY_DAVE_403]
+Biết mấy con chuột chũi lông xù
+hay đào lỗ trên bãi cỏ của cậu chứ?
+
+[CRAZY_DAVE_404]
+Ừ, y như thế. Chỉ khác là
+chuột chũi thành zombie thôi.
+
+[CRAZY_DAVE_405]
+{SHOW_HAMMER}Với lại dùng búa thay xẻng.
+
+[CRAZY_DAVE_406]
+Còn ai cầm búa á? CẬU CHỨ AI!{MOUTH_BIG_SMILE} {SCREAM}
+
+[CRAZY_DAVE_501]
+Có vẻ lũ zombie bỏ cuộc
+ở sân trước nhà cậu rồi.
+
+[CRAZY_DAVE_502]
+Giờ chúng muốn thử sân sau.
+
+[CRAZY_DAVE_503]
+Khổ nỗi cậu hết dùng được
+mấy cây nấm rồi!
+
+[CRAZY_DAVE_504]
+Ban ngày chúng ngủ khì mà!
+
+[CRAZY_DAVE_505]
+Đúng kiểu dân chơi hệ cú đêm nhỉ?
+
+[CRAZY_DAVE_601]
+Cậu tìm được món đồ phép của tôi rồi!! {SCREAM2}
+
+[CRAZY_DAVE_602]
+{SHOW_MONEYBAG}Tôi phải có nó! Tôi trả cậu $1000!
+
+[CRAZY_DAVE_603]
+Tuyệt! Món đồ về tay tôi rồi! {SCREAM}
+
+[CRAZY_DAVE_604]
+Sao tôi bỏ cả đống tiền
+mua món đồ đó á?
+[CRAZY_DAVE_605] {SHAKE}
+Vì tôi điiiiên!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_606]
+Ghé tiệm tôi đi!
+Tôi mới nhập ít hàng đấy!
+
+[CRAZY_DAVE_701]
+Lũ zombie bày trò đánh úp lạ lắm.
+Có lúc chúng teo bé tí.
+
+[CRAZY_DAVE_702]
+Bé tí mà hời to!
+
+[CRAZY_DAVE_703]
+Coi chừng ống chân đấy! {SCREAM}
+
+[CRAZY_DAVE_801]
+Hồi trước người ta gọi tôi là
+“Dave Sương Mù” đấy.
+
+[CRAZY_DAVE_802]
+Tôi núp trong sương rồi nhảy xổ ra
+làm người ta hết hồn!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_803]
+Ôi, cái thời đó qua lâu rồi. {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_1101]
+Sao tự dưng tối om thế này?
+
+[CRAZY_DAVE_1102]
+Ôi, điềm gở rồi đây.
+
+[CRAZY_DAVE_1103]
+Ờ thì... chúc cậu sống qua đêm nay!
+
+[CRAZY_DAVE_1201]
+Ối! Chúng còn mò được đường
+lên tận mái nhà cậu!
+
+[CRAZY_DAVE_1202]
+Công nhận lũ này dai thật.
+
+[CRAZY_DAVE_1203]
+Mái dốc thế này thì cậu
+phải dùng Bắp Cải.
+
+[CRAZY_DAVE_1204]
+Nhớ thế là cậu sẽ ổn thôi!
+
+[CRAZY_DAVE_1301]
+Vườn Thiền đẹp nhỉ?
+
+[CRAZY_DAVE_1302]
+Cậu có thể ghé vườn bất cứ lúc nào
+từ menu chính.
+
+[CRAZY_DAVE_1303]
+Làm vườn đủ rồi! Đến lúc
+bảo vệ nhà cậu!
+
+[CRAZY_DAVE_1304]
+Tôi phải báo trước cho cậu...
+
+[CRAZY_DAVE_1305]
+Cậu sẽ ghét màn tiếp theo cho xem.
+
+[CRAZY_DAVE_1306]
+Sao á? Vì Zombie Đu Dây sẽ
+lao xuống hết đứa này đến đứa khác.
+
+[CRAZY_DAVE_1307]
+TÔI GHÉT lũ Zombie Đu Dây chết tiệt!!!
+ {SCREAM2}
+
+[CRAZY_DAVE_1308]
+Tôi ghét chúng!
+
+[CRAZY_DAVE_1309]
+Ghét cay ghét đắng!
+
+[CRAZY_DAVE_1310]
+Và tôi nhất định sẽ trả thù!
+
+[CRAZY_DAVE_1311]
+Ối! Đám tinh nhuệ của chúng
+đến rồi kìa!
+
+[CRAZY_DAVE_1401]
+Này, đến giờ cậu nhặt được
+{MONEY} xu rồi đấy!
+
+[CRAZY_DAVE_1402]
+Để dành đủ {UPGRADE_COST} đi,
+tôi bán cho cậu món này tiện lắm!
+
+[CRAZY_DAVE_1501]
+Này! Muốn thêm một ô
+chọn cây không?
+
+[CRAZY_DAVE_1502]
+Giá {UPGRADE_COST}. Mỗi màn cậu
+được chọn 7 loại cây thay vì 6!
+
+[CRAZY_DAVE_1503]
+ {NO_CLICK}
+Thấy sao nào?
+
+[CRAZY_DAVE_1510]
+Tuyệt! Khi nào để dành đủ {UPGRADE_COST},
+tôi nâng cho cậu lên 8 ô chọn cây!
+
+[CRAZY_DAVE_1511]
+Khoan chút...
+
+[CRAZY_DAVE_1520]
+Cậu làm tôi tụt hứng quá!
+
+[CRAZY_DAVE_1551]
+Này! Muốn thêm một ô chọn cây nữa không?
+
+[CRAZY_DAVE_1552]
+Giá {UPGRADE_COST}. Mỗi màn cậu
+được chọn 8 loại cây thay vì 7!
+[CRAZY_DAVE_1553] {NO_CLICK}
+Thấy sao nào?
+
+[CRAZY_DAVE_1560]
+Chốt nhé!
+
+[CRAZY_DAVE_1570]
+Cậu làm tôi tụt hứng quá!
+
+[UPGRADE_DIALOG_BODY]
+Nâng lên {SLOTS} ô chọn cây?
+
+[CRAZY_DAVE_1601]
+Này cậu, lũ zombie cứ kéo tới
+không dứt!
+
+[CRAZY_DAVE_1602]
+Lần này để tôi chọn giúp cậu vài cây!
+
+[CRAZY_DAVE_1603]
+Tôi chọn... ba loại này!
+
+[CRAZY_DAVE_1700]
+{NO_CLICK}Tôi trả cậu ${SELL_PRICE}0
+để mua {PLANT_TYPE} nhé!
+
+[CRAZY_DAVE_2000]
+{NO_SOUND}{NO_CLICK}Trồng lên Đậu Bắn Đôi
+để nâng thành Đậu Liên Thanh.
+Mỗi loạt bắn ra 4 hạt đậu!
+
+[CRAZY_DAVE_2001]
+{NO_SOUND}{NO_CLICK}Trồng lên Hướng Dương
+để nâng thành Hướng Dương Đôi.
+Cho nắng gấp đôi luôn!
+
+[CRAZY_DAVE_2002]
+{NO_SOUND}{NO_CLICK}Trồng lên Nấm Phun Khói
+để nâng thành Nấm U Sầu.
+Nó phun liên tiếp vào zombie ở gần!
+
+[CRAZY_DAVE_2003]
+{NO_SOUND}{NO_CLICK}Trồng lên Lá Súng
+để có Mèo Đuôi Gai. Nó bắn được
+mọi hàng, còn bắn nổ bóng bay của zombie!
+
+[CRAZY_DAVE_2004]
+{NO_SOUND}{NO_CLICK}Trồng lên Dưa Hấu
+để nâng thành Dưa Hấu Băng.
+Ném đau điếng, lại còn làm chậm
+lũ zombie ở gần!
+
+[CRAZY_DAVE_2005]
+{NO_SOUND}{NO_CLICK}Trồng lên Nấm Nam Châm
+để nâng thành Nam Châm Hút Vàng.
+Nó nhặt xu và kim cương hộ cậu!
+
+[CRAZY_DAVE_2006]
+{NO_SOUND}{NO_CLICK}Trồng lên Gai Đất
+để nâng thành Gai Đá.
+Sát thương gấp đôi, lại bền hơn hẳn!
+
+[CRAZY_DAVE_2007]
+{NO_SOUND}{NO_CLICK}Trồng lên một cặp Ngô Ném Hạt
+để có Pháo Ngô. Bấm vào pháo
+để nã một bắp ngô chí mạng!
+
+[CRAZY_DAVE_2008]
+{NO_SOUND}{NO_CLICK}Khoai Bắt Chước cho cậu mang
+hai gói hạt giống cùng một loại cây!
+
+[CRAZY_DAVE_2009]
+{NO_SOUND}{NO_CLICK}Xe cắt cỏ dự phòng sẽ
+canh tiếp hàng đó sau khi
+xe đầu tiên đã chạy!
+
+[CRAZY_DAVE_2010]
+{NO_SOUND}{NO_CLICK}Mầm Cúc Vạn Thọ này sẽ vào
+Vườn Thiền của cậu. Nuôi nó lớn
+rồi nó sẽ hậu tạ cậu!
+
+[CRAZY_DAVE_2011]
+{NO_SOUND}{NO_CLICK}Thêm một ô chọn cây,
+mỗi màn cậu chọn được 7 loại cây!
+
+[CRAZY_DAVE_2012]
+{NO_SOUND}{NO_CLICK}Thêm một ô chọn cây,
+mỗi màn cậu chọn được 8 loại cây!
+
+[CRAZY_DAVE_2013]
+{NO_SOUND}{NO_CLICK}Thêm một ô chọn cây,
+mỗi màn cậu chọn được 9 loại cây!
+
+[CRAZY_DAVE_2014]
+{NO_SOUND}{NO_CLICK}Thêm một ô chọn cây,
+mỗi màn cậu chọn được 10 loại cây!
+
+[CRAZY_DAVE_2015]
+{NO_CLICK}Đồ lỉnh kỉnh xịn sò đây!
+Món nào cũng có giá hẳn hoi!!
+
+[CRAZY_DAVE_2016]
+{NO_CLICK} {SCREAM}Ghé vô nào! Tôi phát điiiiên rồi!!
+
+[CRAZY_DAVE_2017]
+{NO_CLICK}Giá bên tôi ĐẮT không tưởng nổi!!!
+
+[CRAZY_DAVE_2018]
+{NO_CLICK}Tôi nhặt đồ dưới đất lên ăn.
+
+[CRAZY_DAVE_2019]
+{NO_SOUND}{NO_CLICK}Bình Tưới Vàng tưới được
+bốn chậu cây một lượt.
+
+[CRAZY_DAVE_2020]
+{NO_SOUND}{NO_CLICK}Cây trong Vườn Thiền cần bón phân đấy!
+
+[CRAZY_DAVE_2021]
+{NO_SOUND}{NO_CLICK}Máy hát đĩa phát nhạc đấy.
+Mở một đĩa cho cây nghe đi.
+Chúng sẽ vui cả ngày!
+
+[CRAZY_DAVE_2022]
+{NO_SOUND}{NO_CLICK}Cây trong Vườn Thiền lâu lâu
+cần xịt thuốc trừ sâu.
+Xịt xong là chúng vui cả ngày!
+
+[CRAZY_DAVE_2023]
+{NO_SOUND}{NO_CLICK}Dùng găng làm vườn để dời chậu cây!
+
+[CRAZY_DAVE_2024]
+{NO_SOUND}{NO_CLICK}Cậu cần xe cút kít này
+để chở cây qua lại giữa các vườn!
+
+[CRAZY_DAVE_2025]
+{NO_SOUND}{NO_CLICK}Ốc Sên Hôi sẽ nhặt xu
+trong Vườn Thiền hộ cậu!
+
+[CRAZY_DAVE_2026]
+{NO_SOUND}
+{NO_CLICK}Xe Dọn Hồ Bơi này
+giúp cậu phòng thủ hồ bơi chắc hơn!
+
+[CRAZY_DAVE_2027]
+{NO_SOUND}{NO_CLICK}Xe Dọn Mái này
+giúp cậu phòng thủ mái nhà chắc hơn!
+
+[CRAZY_DAVE_2028]
+{NO_SOUND}{NO_CLICK}Cái cào này tiễn zombie đầu tiên về trời!
+
+[CRAZY_DAVE_2029]
+{NO_SOUND}{NO_CLICK}Vườn Thủy Sinh là chỗ nuôi cây sống dưới nước!
+
+[CRAZY_DAVE_2030]
+{NO_SOUND}{NO_CLICK}Nuôi Cây Trí Tuệ đủ cao,
+nó sẽ bật mí vài bí mật về zombie!
+
+[CRAZY_DAVE_2031]
+{NO_SOUND}{NO_CLICK}Mua ít phân bón cho Cây Trí Tuệ ăn,
+nó sẽ lớn cao to lực lưỡng!
+
+[CRAZY_DAVE_2032]
+{NO_SOUND}{NO_CLICK}Vườn Nấm là chỗ nuôi mấy cây sống về đêm!
+
+[CRAZY_DAVE_2033]
+{NO_SOUND}{NO_CLICK}Sơ cứu Hạt Óc Chó cho phép cậu
+trồng hạt mới đè lên hạt bị thương.
+Dùng được cho cả Hạt Cao và Bí Ngô!
+
+[CRAZY_DAVE_2034]
+{NO_SOUND}{NO_CLICK}Càng qua nhiều màn, cậu càng
+có thêm cây và gặp thêm
+nhiều loại zombie!
+
+[CRAZY_DAVE_2100]
+Này, xem kìa! Cậu tìm được
+một bình tưới!
+
+[CRAZY_DAVE_2101]
+Cậu đã giành được vinh dự cao nhất.
+Tôi xin trao cho cậu Vườn Thiền!
+
+[CRAZY_DAVE_2102]
+Tôi tặng luôn hai mầm cây
+để cậu trồng thử nhé!
+
+[CRAZY_DAVE_2103]
+Chăm cho chúng lớn,
+rồi chúng sẽ hậu tạ cậu!
+
+[CRAZY_DAVE_2104]
+Chơi vui nhé!
+
+[CRAZY_DAVE_2200]
+Lũ zombie nhờ tôi giúp chúng
+tập xông vào nhà.
+
+[CRAZY_DAVE_2201]
+Tôi bảo được thôi, miễn là
+không làm hỏng cây nào.
+
+[CRAZY_DAVE_2202]
+Thế là tôi bày mấy cây bìa cứng
+trên bãi cỏ nhà cậu.
+
+[CRAZY_DAVE_2203]
+Chơi vui nhé!
+
+[CRAZY_DAVE_2300]
+Ối. Hắn tới rồi.
+
+[CRAZY_DAVE_2301]
+Cậu chuẩn bị đi là vừa.
+
+[CRAZY_DAVE_2302]
+Phen này đánh một trận ra trò đây!
+
+[CRAZY_DAVE_2303]
+Nghe này! Tôi biết
+điểm yếu của hắn...
+
+[CRAZY_DAVE_2304]
+Nhắm vào tuyến tụy của hắn!
+
+[CRAZY_DAVE_2305]
+Ơ khoan, nhầm sang tên khác rồi...
+
+[CRAZY_DAVE_2306]
+Cậu phải... ờ... đá vào...
+
+[CRAZY_DAVE_2307]
+Ừm...
+
+[CRAZY_DAVE_2308]
+Cậu phải bấm lên, lên, xuống, xuống, trái, phải...
+
+[CRAZY_DAVE_2309]
+Ờ...
+
+[CRAZY_DAVE_2310]
+Khoan, tôi nhớ ra rồi! Là...{MOUTH_SMALL_OH}
+
+[CRAZY_DAVE_2400]
+Chào hàng xóm!
+
+[CRAZY_DAVE_2401]
+Tên tôi là Dave Điên.
+
+[CRAZY_DAVE_2402]
+Cứ gọi tôi là Dave Điên cho gọn.
+
+[CRAZY_DAVE_2403]
+Nghe này, tôi có quà bất ngờ cho cậu.
+
+[CRAZY_DAVE_2404]
+Nhưng trước hết, cậu phải dọn sạch
+bãi cỏ đã.
+
+[CRAZY_DAVE_2405]
+Lấy xẻng đào mấy cây đó lên!
+
+[CRAZY_DAVE_2406]
+Đào đi nào!{MOUTH_SMALL_OH} {SCREAM}
+
+[CRAZY_DAVE_2410]
+Được đấy! Giờ tới màn
+bất ngờ...
+
+[CRAZY_DAVE_2411]
+Đi chơi bowling thôi!{MOUTH_SMALL_SMILE}
+[CRAZY_DAVE_2412] {SHOW_WALLNUT}
+Này, đỡ lấy Hạt Óc Chó!
+
+[CRAZY_DAVE_2413]
+Sao tôi lại đưa cậu một hạt á?{MOUTH_SMALL_OH}
+[CRAZY_DAVE_2414] {SHAKE}
+Vì tôi điiiiên!!!!!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_2415]
+Đi đi! Rinh cúp về cho tôi nhé!{MOUTH_BIG_SMILE}
+ {SCREAM}
+
+[CRAZY_DAVE_2500]
+Hồi rảnh quá, tôi với ông bạn
+Flexo-Karst Harvey hay lôi bình
+ra đập cho vui.
+
+[CRAZY_DAVE_2501]
+Harvey đi vắng rồi. Chơi với tôi nhé,
+Harvey Số Hai!
+
+[CRAZY_DAVE_2502]
+Cứ đập theo ý cậu,
+Harvey! {SCREAM}
+
+[CRAZY_DAVE_2600]
+Chào mừng tới quầy Vườn Thiền
+trong tiệm tôi!
+
+[CRAZY_DAVE_2601]
+{SHOW_FERTILIZER}Tôi tặng kèm ít phân bón nhé!
+
+[CRAZY_DAVE_2602]
+Cứ xem quanh đi, biết đâu
+có món cậu thích!
+
+[CRAZY_DAVE_2700]
+Cậu đập sạch cả đống bình rồi.
+Hay lắm!
+
+[CRAZY_DAVE_2701]
+Đập mấy cái bình cũ ấy như lúc tôi
+lấy xẻng vỗ mông ấy!
+
+[CRAZY_DAVE_2702]
+Đây, để tôi bày thêm bình cho cậu.
+
+[CRAZY_DAVE_2703]
+Từ từ thôi. Đừng đập nhanh quá.
+
+[CRAZY_DAVE_2704]
+Kẻo thả ra cả đống zombie,
+cậu đỡ không xuể đâu. Ha ha!
+
+[CRAZY_DAVE_2800]
+Hay lắm!
+
+[CRAZY_DAVE_2801]
+Chắc đây là mẻ cuối rồi.
+
+[CRAZY_DAVE_2802]
+Đập nốt mấy bình này
+là xong!
+
+[CRAZY_DAVE_3000]
+Đó là Đập Bình!
+
+[CRAZY_DAVE_3001]
+Có mấy màn khó ra trò đấy.
+
+[CRAZY_DAVE_3002]
+Chúc may mắn!
+
+[CRAZY_DAVE_3100]
+Này, hàng xóm! Tiệm tôi
+có hàng mới!
+
+[CRAZY_DAVE_3200]
+{SHOW_TREE_FOOD}Này, {PLAYER_NAME}! Cây Trí Tuệ của cậu đây!
+Tôi cho cậu ít phân bón để bắt đầu.
+
+[CRAZY_DAVE_3300]
+{TIME_275}Hết đường rồi, anh bạn!{DELAY_50}
+
+[CRAZY_DAVE_3301]
+{TIME_275}À, cậu biết trước sẽ có màn này mà.{DELAY_50}
+
+[CRAZY_DAVE_3302]
+{TIME_325} Muốn chơi tiếp à? Kiếm ngay
+bản đầy đủ đi.{DELAY_50}
+
+[CRAZY_DAVE_3303]
+{TIME_275}Ừ, tôi sắp xuống tới...
+ngang rễ cây rồi...{DELAY_50}
+
+[CRAZY_DAVE_3304]
+{TIME_325}Kiếm bản đầy đủ đi, tôi cho cậu
+thêm cây!{DELAY_25}
+
+[CRAZY_DAVE_3305]
+{TIME_175}{SCREAM}{HANDING}Như cây này!{DELAY_50}
+
+[CRAZY_DAVE_3306]
+{TIME_175}{SCREAM}{HANDING}Cả cây này nữa!{DELAY_50}
+
+[CRAZY_DAVE_3307]
+{TIME_275}{HANDING}Lát nữa tôi tặng thêm cây này!{DELAY_50}
+
+[CRAZY_DAVE_3308]
+{TIME_125}{SHORT_SOUND}{HANDING}Sao á?{DELAY_50}
+
+[CRAZY_DAVE_3309]
+{TIME_225}{SHAKE}Vì tôi ĐI-ÊN!!!!{MOUTH_BIG_SMILE}{DELAY_150}
+
+[CRAZY_DAVE_3310]
+{TIME_150}À, mà này...{DELAY_50}
+
+[CRAZY_DAVE_3311]
+{TIME_175}Muốn đánh đấm cho đã tay à?{DELAY_50}
+
+[CRAZY_DAVE_3312]
+{TIME_200}{SCREAM}Tôi cho cậu đánh thêm!{DELAY_300}
+
+[CRAZY_DAVE_3313]
+{TIME_300}{SCREAM2}Thêm 25 màn chiến đấu!{DELAY_300}
+
+[CRAZY_DAVE_3314]
+{TIME_300}{SCREAM}40 trò nhỏ & màn giải đố!{DELAY_50}
+
+[CRAZY_DAVE_3315]
+{TIME_200}Ôi chậu đất nung ơi!!!{DELAY_100}
+
+[CRAZY_DAVE_3316]
+{TIME_300}{SCREAM2}Não cậu sẽ bay lên tận sao Hỏa
+rồi vòng về luôn!{DELAY_300}
+
+[CRAZY_DAVE_3317]
+{TIME_150}Ờ, cậu còn chờ gì nữa?
+
+[CRAZY_DAVE_3400]
+{NO_CLICK}Sơ cứu Hạt Óc Chó dễ lắm.
+Trồng một hạt mới ngay chỗ
+hạt bị thương!
+
+[MENU_BUTTON]
+Menu
+
+[ADVICE_MORE_ZOMBIES]
+Zombie lại kéo tới!
+
+[ADVICE_MORE_SCARY_POTS]
+Lại có thêm bình!
+Chuỗi hiện tại: {STREAK}
+
+[ADVICE_SCARY_POTTER_TUTORIAL]
+Dave thời vụ vừa bày thêm bình ra bãi cỏ!
+{STREAK} sau năm đợt tấn công.
+
+[ADVICE_3_IN_A_ROW]
+Lại có thêm bình!
+{STREAK} sau ba đợt tấn công.
+
+[LONGEST_STREAK]
+Kỷ lục chuỗi: {STREAK}
+
+[ADVICE_MORE_IZOMBIE]
+Hay lắm!
+Chuỗi hiện tại: {STREAK}
+
+[ADVICE_CLICK_ON_SUN]
+Bấm thu nắng đang rơi!
+
+[ADVICE_GRAVEBUSTERS_ON_GRAVES]
+Cây Ăn Mộ chỉ trồng trên bia mộ.
+
+[ADVICE_LILYPAD_ON_WATER]
+Lá Súng chỉ đặt dưới nước.
+
+[ADVICE_TANGLEKELP_ON_WATER]
+Rong Quấn chỉ trồng dưới nước.
+
+[ADVICE_SEASHROOM_ON_WATER]
+Nấm Biển chỉ trồng dưới nước.
+
+[ADVICE_POTATO_MINE_ON_LILY]
+Các loại cây khoai tây không trồng được trên Lá Súng.
+
+[ADVICE_NOT_PASSED_LINE]
+Chỉ lăn Hạt Óc Chó từ bên trái vạch đỏ.
+
+[ADVICE_I_ZOMBIE_NOT_PASSED_LINE]
+Đặt zombie bên phải vạch.
+
+[ADVICE_I_ZOMBIE_LEFT_OF_LINE]
+Đặt Zombie Đu Dây bên trái vạch.
+
+[ADVICE_ONLY_ON_REPEATERS]
+Chỉ trồng trên Đậu Bắn Đôi.
+
+[ADVICE_ONLY_ON_MELONPULT]
+Chỉ trồng trên Dưa Hấu.
+
+[ADVICE_ONLY_ON_SUNFLOWER]
+Chỉ trồng trên Hướng Dương.
+
+[ADVICE_ONLY_ON_SPIKEWEED]
+Chỉ trồng trên Cỏ Gai.
+
+[ADVICE_ONLY_ON_KERNELPULT]
+Cần một cặp Ngô Ném Hạt.
+
+[ADVICE_ONLY_ON_MAGNETSHROOM]
+Chỉ trồng trên Nấm Nam Châm.
+
+[ADVICE_ONLY_ON_FUMESHROOM]
+Chỉ trồng trên Nấm Phun Khói.
+
+[ADVICE_ONLY_ON_LILYPAD]
+Chỉ trồng trên Lá Súng.
+
+[ADVICE_WRONG_ART_TYPE]
+Gieo hạt {SEED} vào ô đó.
+
+[ADVICE_PLANT_NEED_POT1]
+Chỉ trồng trong Chậu Hoa.
+
+[ADVICE_PLANT_NEED_POT2]
+Đặt Chậu Hoa trước.
+
+[ADVICE_PLANT_NOT_ON_GRAVE]
+Không thể trồng trên bia mộ.
+
+[ADVICE_PLANT_NOT_ON_CRATER]
+Không thể trồng trong hố bom.
+
+[ADVICE_CANT_PLANT_THERE]
+Không thể trồng ở đó.
+
+[ADVICE_PLANT_NOT_ON_WATER]
+Đặt Lá Súng trước.
+
+[ADVICE_PLANTING_NEED_SLEEPING]
+Hạt Cà Phê chỉ đặt trên nấm đang ngủ.
+
+[ADVICE_PLANTING_NEEDS_GROUND]
+Cỏ Gai cần nền đất cứng.
+
+[ADVICE_MORE_SUNFLOWERS]
+Thêm Hướng Dương, trồng cây càng nhanh!
+
+[ADVICE_SHOVEL_REFRESH]
+Xẻng chưa hồi xong.
+
+[ADVICE_HUGE_WAVE]
+
+
+[ADVICE_CLICK_PEASHOOTER]
+Bấm gói Đậu Bắn để trồng thêm!
+
+[ADVICE_PLANT_SUNFLOWER1]
+Hướng Dương cực kỳ quan trọng!
+
+[ADVICE_PLANT_SUNFLOWER2]
+Trồng ít nhất ba cây Hướng Dương!
+
+[ADVICE_PLANT_SUNFLOWER3]
+Trồng ít nhất ba cây Hướng Dương để dễ sống sót qua đợt zombie tấn công!
+
+[ADVICE_PLANT_SUNFLOWER4]
+Trồng ít nhất ba cây Hướng Dương!
+
+[ADVICE_PLANT_SUNFLOWER5]
+Trồng Hướng Dương để tăng cơ hội sống sót trước zombie!
+
+[ADVICE_CLICK_SEED_PACKET]
+Bấm lấy gói hạt!
+
+[ADVICE_ENOUGH_SUN]
+Tuyệt! Đủ nắng để trồng cây rồi!
+
+[ADVICE_CLICK_ON_GRASS]
+Bấm lên bãi cỏ để gieo hạt!
+
+[ADVICE_PLANTED_PEASHOOTER]
+Hay lắm!
+
+[ADVICE_ZOMBIE_ONSLAUGHT]
+Đừng để zombie tới gần nhà!
+
+[ADVICE_CLICK_SHOVEL]
+Bấm lấy xẻng!
+
+[ADVICE_CLICK_PLANT]
+Bấm vào cây để đào lên!
+
+[ADVICE_KEEP_DIGGING]
+Đào tiếp đến khi bãi cỏ trống!
+
+[ADVICE_SURVIVE_FLAGS]
+Bạn trụ được {FLAGS} đợt không?
+
+[ADVICE_SURVIVE_ENDLESS]
+Bạn cầm cự được bao nhiêu đợt?
+
+[ADVICE_FILL_IN_WALLNUTS]
+Trồng Hạt Óc Chó kín các ô viền!
+
+[ADVICE_FILL_IN_SPACES]
+Trồng kín các ô viền!
+
+[ADVICE_FILL_IN_STARFRUIT]
+Trồng Khế kín các ô viền!
+
+[ADVICE_BEGHOULED_DRAG_TO_MATCH_3]
+Bấm và kéo để ghép 3 cây giống nhau.
+
+[ADVICE_BEGHOULED_TWIST_TO_MATCH_3]
+Bấm để xoay và ghép 3 cây giống nhau.
+
+[ADVICE_BEGHOULED_MATCH_3]
+Ghép {SCORE} nhóm để qua màn.
+
+[ADVICE_BEGHOULED_NO_MOVES]
+Hết nước ghép rồi!
+
+[ADVICE_BEGHOULED_USE_CRATER_1]
+Zombie vừa xơi mất một cây!
+
+[ADVICE_BEGHOULED_USE_CRATER_2]
+Dùng nắng để lấp hố bom!
+
+[ADVICE_BEGHOULED_SAVE_SUN]
+Tích nắng để nâng cấp cây!
+
+[ADVICE_SLOT_MACHINE_PULL]
+Gạt cần để lấy hạt mới!
+
+[ADVICE_SLOT_MACHINE_SPIN_AGAIN]
+Quay tiếp!
+
+[ADVICE_SLOT_MACHINE_COLLECT_SUN]
+Thu {SCORE} nắng để qua màn.
+
+[SLOT_MACHINE_PULL_TOOLTIP]
+Quay máy (25 nắng)
+
+[ADVICE_SLOT_MACHINE_3_OF_A_KIND]
+3 cây giống nhau! Tặng 3 cây!
+
+[ADVICE_SLOT_MACHINE_2_OF_A_KIND]
+2 hình trùng! Tặng cây!
+
+[ADVICE_SLOT_MACHINE_2_SUNS]
+2 hình trùng! Thưởng nắng!
+
+[ADVICE_SLOT_MACHINE_2_DIAMONDS]
+Hai hình trùng! Có kim cương!
+
+[ADVICE_SLOT_MACHINE_SUN_JACKPOT]
+Trúng độc đắc nắng!
+
+[ADVICE_SLOT_MACHINE_DIAMOND_JACKPOT]
+Trúng độc đắc kim cương!
+
+[SLOT_MACHINE_SUN_TOOLTIP]
+Nắng
+
+[SLOT_MACHINE_DIAMOND_TOOLTIP]
+Kim cương
+
+[ADVICE_BUNGEES_INCOMING]
+Zombie Đu Dây đang lao xuống!
+
+[ADVICE_CLICKED_ON_SUN]
+Thu thêm nắng đi! Có nắng mới trồng thêm cây được!
+
+[ADVICE_CLICKED_ON_COIN]
+Để dành xu mua đồ xịn nhé!
+
+[ADVICE_SEED_REFRESH]
+Gói hạt này chưa hồi xong.
+
+[ADVICE_CANT_AFFORD_PLANT]
+Cần thêm nắng!
+
+[ADVICE_PLANT_NEEDS_REPEATER]
+Trồng Đậu Bắn Đôi trước!
+
+[ADVICE_PLANT_NEEDS_MELONPULT]
+Trồng Dưa Hấu trước!
+
+[ADVICE_PLANT_NEEDS_SUNFLOWER]
+Trồng Hướng Dương trước!
+
+[ADVICE_PLANT_NEEDS_SPIKEWEED]
+Trồng Cỏ Gai trước!
+
+[ADVICE_PLANT_NEEDS_KERNELPULT]
+Trồng một cặp Ngô Ném Hạt trước!
+
+[ADVICE_PLANT_NEEDS_MAGNETSHROOM]
+Trồng Nấm Nam Châm trước!
+
+[ADVICE_PLANT_NEEDS_FUMESHROOM]
+Trồng Nấm Phun Khói trước!
+
+[ADVICE_PLANT_NEEDS_LILYPAD]
+Đặt Lá Súng trước!
+
+[PLAYERS_HOUSE]
+Nhà của {PLAYER}
+
+[PLAYERS_BACKYARD]
+Sân sau của {PLAYER}
+
+[PLAYERS_ROOF]
+Mái nhà của {PLAYER}
+
+[ADVICE_PORTAL_RELOCATING]
+Đang chuyển cổng...
+
+[ZEN_SELL_HEADER]
+Bán cây?
+
+[ZEN_SELL_LINES]
+Bán cây này cho Dave Điên?
+
+[DIALOG_WARNING]
+Cảnh báo
+
+[DIALOG_ZEN_GARDEN_FULL]
+Ôi chà! Vườn chật kín rồi!
+
+[DIALOG_BUTTON_OK]
+OK
+
+[DIALOG_BUTTON_CANCEL]
+Hủy
+
+[DIALOG_BUTTON_YES]
+Có
+
+[DIALOG_BUTTON_NO]
+Không
+
+[NEW_PLANT]
+Bạn có cây mới!
+
+[NEXT_LEVEL_BUTTON]
+Màn tiếp!
+
+[CONTINUE_BUTTON]
+Tiếp tục
+
+[VIEW_ALMANAC_BUTTON]
+Xem cẩm nang
+
+[MAIN_MENU_BUTTON]
+Menu chính
+
+[AWARD_MAIN_MENU_BUTTON]
+Menu chính
+
+[REPICK_BUTTON]
+Chọn lại
+
+[SHOVEL]
+Xẻng
+
+[GOT_SHOVEL]
+Bạn nhận được xẻng!
+
+[SHOVEL_DESCRIPTION]
+Đào cây lên để nhường chỗ cho cây khác.
+
+[FOUND_NOTE]
+Bạn nhặt được một mẩu giấy:
+
+[SUBURBAN_ALMANAC]
+Cẩm Nang Ngoại Ô
+
+[FOUND_SUBURBAN_ALMANAC]
+Bạn tìm thấy Cẩm Nang Ngoại Ô!
+
+[SUBURBAN_ALMANAC_DESCRIPTION]
+Ghi lại mọi cây và zombie bạn gặp.
+
+[KEYS]
+Chìa khóa xe Dave Điên
+
+[FOUND_KEYS]
+Bạn tìm thấy chìa khóa xe của Dave Điên!
+
+[KEYS_DESCRIPTION]
+Giờ bạn có thể ghé tiệm Dave Điên!
+
+[VASE]
+Bình bí ẩn
+
+[FOUND_VASE]
+Bạn tìm thấy một chiếc bình bí ẩn!
+
+[VASE_DESCRIPTION]
+Bạn đã mở khóa Đập Bình!
+
+[WATERING_CAN]
+Bình tưới
+
+[FOUND_WATERING_CAN]
+Bạn tìm thấy một bình tưới!
+
+[WATERING_CAN_DESCRIPTION]
+Giờ bạn có thể vào Vườn Thiền!
+
+[TACO]
+Bánh taco
+
+[FOUND_TACO]
+Bạn tìm thấy một cái bánh taco!
+
+[TACO_DESCRIPTION]
+Bạn định làm gì với cái bánh taco này?
+
+[WATERING_CAN_TOOLTIP]
+Tưới cây
+
+[FERTILIZER_TOOLTIP]
+Bón phân
+
+[TREE_FERTILIZER_TOOLTIP]
+Bón phân cho cây
+
+[BUG_SPRAY_TOOLTIP]
+Thuốc trừ sâu
+
+[PHONOGRAPH_TOOLTIP]
+Mở nhạc
+
+[CHOCOLATE_TOOLTIP]
+Sô-cô-la
+
+[GLOVE_TOOLTIP]
+Dời cây
+
+[MONEY_SIGN_TOOLTIP]
+Bán cây
+
+[WHEELBARROW_TOOLTIP]
+Chở cây
+
+[NEXT_GARDEN_TOOLTIP]
+Đổi vườn
+
+[SHOVEL_TOOLTIP]
+Đào cây
+
+[BEGHOULED_REPEATER_UPGRADE_TOOLTIP]
+Nâng toàn bộ Đậu Bắn lên Đậu Bắn Đôi
+
+[BEGHOULED_FUMESHROOM_UPGRADE_TOOLTIP]
+Nâng mọi Nấm Bào Tử lên Nấm Phun Khói
+
+[BEGHOULED_TALLNUT_UPGRADE_TOOLTIP]
+Nâng mọi Hạt Óc Chó thành Hạt Cao
+
+[BEGHOULED_SHUFFLE_TOOLTIP]
+Kéo cây
+
+[BEGHOULED_CRATER_TOOLTIP]
+Lấp hố bom
+
+[BEGHOULED_SEED_ALREADY_PURCHASED]
+Đã mua
+
+[BEGHOULED_NO_CRATERS]
+Không còn hố bom
+
+[FREE_PLANTING_CHEAT]
+Gian lận: Trồng tự do
+
+[WAITING_FOR_SEED]
+Đang hồi...
+
+[NOT_ENOUGH_SUN]
+Thiếu nắng
+
+[REQUIRES_REPEATER]
+Cần Đậu Bắn Đôi
+
+[REQUIRES_MELONPULT]
+Cần Dưa Hấu
+
+[REQUIRES_SUNFLOWER]
+Cần Hướng Dương
+
+[REQUIRES_SPIKEWEED]
+Cần Cỏ Gai
+
+[REQUIRES_KERNELPULTS]
+Cần một cặp Ngô Ném Hạt
+
+[REQUIRES_MAGNETSHROOM]
+Cần Nấm Nam Châm
+
+[REQUIRES_FUMESHROOM]
+Cần Nấm Phun Khói
+
+[REQUIRES_LILY_PAD]
+Cần Lá Súng
+
+[WAITING_TO_REFRESH]
+Đang hồi
+
+[CLICK_TO_VIEW]
+Bấm để xem
+
+[LETS_ROCK_BUTTON]
+Chiến thôi!
+
+[VIEW_LAWN]
+Xem sân
+
+[ALMANAC_BUTTON]
+Cẩm nang
+
+[SHOP_BUTTON]
+Cửa hàng
+
+[CLOSE_BUTTON]
+Đóng
+
+[ALMANAC_INDEX]
+Mục lục cẩm nang
+
+[VIEW_PLANTS]
+Xem cây
+
+[VIEW_ZOMBIES]
+Xem zombie
+
+[BACK_TO_MENU]
+Về menu
+
+[ROLL_CREDITS]
+Xem ê-kíp
+
+[PAGE_X]
+Trang {PAGE}
+
+[RESTART_BUTTON]
+Chơi lại
+
+[NEW_GAME_BUTTON]
+Chơi mới
+
+[LEAVE_BUTTON]
+Rời đi
+
+[QUIT_BUTTON]
+Thoát game
+
+[QUIT_MESSAGE]
+Bạn muốn thoát game chứ?
+
+[QUIT_HEADER]
+Thoát
+
+[AWW_YEAH_BUTTON]
+Quá đã!
+
+[NAH_BUTTON]
+Thôi!
+
+[MORE_SEEDS_HEADER]
+Thêm hạt?
+
+[MORE_SEEDS_BODY]
+Muốn trồng thêm nhiều loại hạt không?
+
+[STORE_NEXT_LEVEL_BUTTON]
+Màn tiếp
+
+[STORE_MAIN_MENU_BUTTON]
+Menu chính
+
+[STORE_BACK_TO_GAME]
+Quay lại
+
+[STORE_BACK_TO_ZEN]
+Quay lại
+
+[SEED_CHOOSER_UPGRADE_WARNING]
+Dùng {UPGRADE_TO} mà thiếu {UPGRADE_FROM}?
+
+[SEED_CHOOSER_SEEING_STARS_WARNING]
+Vào màn mà thiếu Khế?
+
+[SEED_CHOOSER_LILY_WARNING]
+Vào màn mà thiếu Lá Súng?
+
+[SEED_CHOOSER_ART_WALLNUT_WARNING]
+Vào màn mà thiếu Hạt Óc Chó?
+
+[SEED_CHOOSER_ART_2_WARNING]
+Vào màn mà thiếu Khế, Lá Dù và Hạt Óc Chó?
+
+[SEED_CHOOSER_FLYER_WARNING]
+Bạn chưa chọn cây nào hạ được Zombie Bóng Bay. Vẫn chơi chứ?
+
+[SEED_CHOOSER_SUN_WARNING]
+Bạn chưa chọn cây tạo nắng. Vẫn chơi chứ?
+
+[SEED_CHOOSER_NIGHT_SUN_WARNING]
+Ban đêm cần nhiều Hướng Dương hơn ban ngày. Vẫn chơi khi thiếu cây này?
+
+[SEED_CHOOSER_PUFFSHROOM_WARNING]
+Thiếu Nấm Bào Tử thì màn này khó lắm. Vẫn chơi chứ?
+
+[SEED_CHOOSER_POOL_WARNING]
+Vào màn mà thiếu cây thủy sinh?
+
+[SEED_CHOOSER_ROOF_WARNING]
+Vào màn mà thiếu Chậu Hoa?
+
+[ADVICE_ALMOST_THERE]
+Sắp xong rồi!
+
+[ADVICE_BEGHOULED_ALMOST_THERE]
+Chỉ còn 5 lượt ghép!
+
+[ZOMBIQUARIUM_SNORKEL_TOOLTIP]
+Mua Zombie Lặn
+
+[ZOMBIQUARIUM_TROPHY_TOOLTIP]
+Mua cúp
+
+[ADVICE_ZOMBIQUARIUM_CLICK_TO_FEED]
+Bấm vào bể để cho zombie ăn.
+
+[ADVICE_ZOMBIQUARIUM_COLLECT_SUN]
+Thu {SCORE} nắng để qua màn.
+
+[ZOMBIQUARIUM_DEATH_MESSAGE]
+Zombie cưng của bạn chết hết rồi!
+
+[I_ZOMBIE_DEATH_MESSAGE]
+Bạn mất hết zombie rồi!
+
+[ADVICE_ZOMBIQUARIUM_CLICK_TROPHY]
+Bấm vào cúp để qua màn!
+
+[ADVICE_ZOMBIQUARIUM_BUY_SNORKEL]
+Bấm để mua thêm Zombie Lặn!
+
+[TRY_AGAIN]
+Thử lại
+
+[ONE_FLAG]
+1 đợt
+
+[COUNT_FLAGS]
+{COUNT} đợt
+
+[SURVIVAL_DEATH_MESSAGE]
+Bạn sống sót qua {FLAGS}. Giờ thì chịu chết dưới tay zombie đi!!!
+
+[ENDLESS_PUZZLE_DEATH_MESSAGE]
+Bạn đã qua {STREAK} màn liên tiếp.
+
+[ENDLESS_STREAK]
+Chuỗi thắng: {STREAK}
+
+[LEVEL]
+Màn
+
+[GAME_OVER]
+Hết game
+
+[PICK_AREA]
+Sinh tồn
+
+[PICK_CHALLENGE]
+Trò chơi nhỏ
+
+[ONE_MORE_CHALLENGE_TOOLTIP]
+Thắng thêm 1 trò chơi nhỏ để mở khóa
+
+[ONE_MORE_SCARY_POTTER_TOOLTIP]
+Kiếm thêm 1 cúp Đập Bình để mở khóa
+
+[ONE_MORE_IZOMBIE_TOOLTIP]
+Kiếm thêm 1 cúp Tôi Là Zombie để mở khóa
+
+[ONE_MORE_SURVIVAL_TOOLTIP]
+Kiếm thêm 1 cúp Sinh Tồn để mở khóa
+
+[10_SURVIVAL_TOOLTIP]
+Kiếm 10 cúp Sinh Tồn để mở khóa
+
+[FINISH_ADVENTURE_TOOLTIP]
+Hoàn thành Phiêu Lưu để mở khóa
+
+[SURVIVAL_DAY_NORMAL]
+Sinh tồn: Ngày
+
+[SURVIVAL_NIGHT_NORMAL]
+Sinh tồn: Đêm
+
+[SURVIVAL_POOL_NORMAL]
+Sinh tồn: Hồ bơi
+
+[SURVIVAL_FOG_NORMAL]
+Sinh tồn: Sương mù
+
+[SURVIVAL_ROOF_NORMAL]
+Sinh tồn: Mái nhà
+
+[SURVIVAL_DAY_HARD]
+Sinh tồn: Ngày (Khó)
+
+[SURVIVAL_NIGHT_HARD]
+Sinh tồn: Đêm (Khó)
+
+[SURVIVAL_POOL_HARD]
+Sinh tồn: Hồ bơi (Khó)
+
+[SURVIVAL_FOG_HARD]
+Sinh tồn: Sương mù (Khó)
+
+[SURVIVAL_ROOF_HARD]
+Sinh tồn: Mái nhà (Khó)
+
+[SURVIVAL_DAY_ENDLESS]
+Sinh tồn: Ngày (Vô tận)
+
+[SURVIVAL_NIGHT_ENDLESS]
+Sinh tồn: Đêm (Vô tận)
+
+[SURVIVAL_POOL_ENDLESS]
+Sinh tồn: Hồ bơi (Vô tận)
+
+[SURVIVAL_FOG_ENDLESS]
+Sinh tồn: Sương mù (Vô tận)
+
+[SURVIVAL_ROOF_ENDLESS]
+Sinh tồn: Mái nhà (Vô tận)
+
+[WAR_AND_PEAS]
+Zombie Mọc Cây
+
+[SEEING_STARS]
+Ngắm Sao
+
+[CAN_YOU_DIG_IT]
+Đào Nổi Không?
+
+[SCARY_POTTER_1]
+Đập Bình
+
+[SCARY_POTTER_2]
+Dạt Sang Trái
+
+[SCARY_POTTER_3]
+Bình Thứ 3
+
+[SCARY_POTTER_4]
+Phản Ứng Dây Chuyền
+
+[SCARY_POTTER_5]
+M Là Kim Loại
+
+[SCARY_POTTER_6]
+Thợ Gốm Nhát Gan
+
+[SCARY_POTTER_7]
+Úm Ba La
+
+[SCARY_POTTER_8]
+Lại Nổ Dây Chuyền
+
+[SCARY_POTTER_9]
+Cao Thủ Đập Bình
+
+[SCARY_POTTER_10]
+Đập Bình, Bể Mặt
+
+[SCARY_POTTER_ENDLESS]
+Thử Thách Vô Tận
+
+[SCARY_POTTER]
+Giải Đố
+
+[PORTAL_COMBAT]
+Thủ Cổng Dịch Chuyển
+
+[BEGHOULED]
+Xếp Cây
+
+[BEGHOULED_TWIST]
+Xoay Cây
+
+[WALL_NUT_BOWLING]
+Bowling Hạt Óc Chó
+
+[GRAVE_DANGER]
+Hiểm Họa Mồ Mả
+
+[I_ZOMBIE]
+Tôi Là Zombie
+
+[WHACK_A_ZOMBIE]
+Đập Zombie
+
+[SLOT_MACHINE]
+Máy Xèng
+
+[ZOMBIQUARIUM]
+Bể Nuôi Zombie
+
+[LITTLE_TROUBLE]
+Zombie Nhỏ, Rắc Rối To
+
+[BOBSLED_BONANZA]
+Đại Náo Xe Trượt Tuyết
+
+[ITS_RAINING_SEEDS ]
+Mưa Hạt Giống
+
+[INVISIGHOUL]
+Quỷ Ăn Não Tàng Hình
+
+[DARK_STORMY_NIGHT]
+Đêm Giông Bão
+
+[AIR_RAID]
+Không Kích
+
+[COLUMN_AS_YOU_SEE_EM]
+Cứ Thấy Cột Là Trồng
+
+[BUNGEE_BLITZ]
+Biệt Đội Đu Dây
+
+[POGO_PARTY]
+Tiệc Cà Kheo
+
+[FINAL_BOSS]
+Tiến Sĩ Zomboss Báo Thù
+
+[LAST_STAND]
+Ai Cười Sau Cùng
+
+[ART_CHALLENGE_WALL_NUT]
+Xếp Hình Hạt Óc Chó
+
+[SUNNY_DAY]
+Ngày Nắng
+
+[UNSODDED]
+Sân Trụi Cỏ
+
+[BIG_TIME]
+Cây To Chuyện Lớn
+
+[ART_CHALLENGE_SUNFLOWER]
+Xếp Hình Hướng Dương
+
+[ZOMBIES_ON_SPEED]
+Zombie Tăng Tốc
+
+[ICE_LEVEL]
+Màn Băng Giá
+
+[ZEN_GARDEN]
+Vườn Thiền
+
+[HIGH_GRAVITY]
+Trọng Lực Cực Mạnh
+
+[WAR_AND_PEAS_2]
+Zombie Mọc Cây 2
+
+[I_ZOMBIE_TOO]
+Tôi Là Zombie 2
+
+[WALL_NUT_BOWLING_EXTREME]
+Bowling Hạt Óc Chó 2
+
+[BEAT_GAME_MESSAGE1]
+Bạn giành được Cúp Hướng Dương Vàng!
+
+[BEAT_GAME_MESSAGE2]
+Chà! Bạn gom đủ mọi món đồ rồi! Đến lúc chinh phục Thử Thách Vô Tận! Nhớ thỉnh thoảng ghé Vườn Thiền tưới cây, nhổ cỏ nhé!
+
+[GOLD_SUNFLOWER_TROPHY]
+Cúp Hướng Dương Vàng
+
+[SILVER_SUNFLOWER_TROPHY]
+Cúp Hướng Dương Bạc
+
+[WIN_MESSAGE1]
+Bạn đã hạ Vua Zombie!
+
+[WIN_MESSAGE2]
+Chúc mừng! Bạn đã giữ vững phòng tuyến trước lũ zombie. Bãi cỏ an toàn rồi... tạm thời thôi!
+
+[GOT_TROPHY]
+Bạn nhận được một chiếc cúp!
+
+[TROPHY]
+Cúp
+
+[NOW_YOU_CAN_PLAY]
+Giờ bạn có thể chơi {MODE}!
+
+[CHALLENGE_UNLOCKED]
+Bạn đã mở khóa một trò chơi nhỏ!
+
+[GET_MORE_TROPHIES]
+Chơi tiếp để kiếm thêm cúp!
+
+[SUN]
+Nắng
+
+[MATCHES]
+Lượt ghép
+
+[MODE_LOCKED]
+Chưa mở khóa!
+
+[SURVIVAL_LOCKED_MESSAGE]
+Chơi thêm Thám hiểm để mở khóa Sinh tồn.
+
+[MINIGAME_LOCKED_MESSAGE]
+Chơi thêm Thám hiểm để mở khóa Trò chơi nhỏ.
+
+[PUZZLE_LOCKED_MESSAGE]
+Chơi thêm Thám hiểm để mở khóa Giải đố.
+
+[CLICK_TO_START]
+Bấm để bắt đầu
+
+[LOADING]
+Đang tải...
+
+[CREDITS]
+Đội ngũ
+
+[BACK_TO_GAME]
+Về trò chơi
+
+[RESTART_LEVEL]
+Chơi lại màn
+
+[ADVICE_ZEN_GARDEN_PICK_UP_WATER]
+Bấm vào bình tưới để nhấc lên!
+
+[ADVICE_ZEN_GARDEN_WATER_PLANT]
+Bấm vào mầm cây để tưới!
+
+[ADVICE_ZEN_GARDEN_KEEP_WATERING]
+Nhớ tưới cây đều tay, đừng để chúng khát!
+
+[ADVICE_ZEN_GARDEN_VISIT_STORE]
+Cây cần phân bón để lớn. Ghé tiệm mua một ít nhé!
+
+[ADVICE_ZEN_GARDEN_FERTILIZE]
+Bón phân rồi ngắm cây lớn vù vù!
+
+[ADVICE_ZEN_GARDEN_NEED_MORE_FERTILIZER]
+Cây nào cũng cần bón phân! Tiện ghé rồi thì mua thêm vài chậu nhé!
+
+[ADVICE_ZEN_GARDEN_CONTINUE_ADVENTURE]
+Hôm nay thế là đủ! Khi cây cần chăm thêm thì quay lại nhé.
+
+[CHOOSE_SEED_TO_COPY]
+Chọn gói hạt để sao chép
+
+[NOT_ALLOWED_ON_THIS_LEVEL]
+Màn này không dùng được
+
+[FULL_VERSION_ONLY]
+Chỉ có ở bản đầy đủ
+
+[GET_FULL_VERSION_BODY]
+Thu thập đủ vật phẩm để dùng những cây đáng gờm nhất!
+
+[GET_FULL_VERSION_TITLE]
+Đã sưu tập đủ!
+
+[BUY_PVZ_TITLE]
+Sưu tập đủ vật phẩm!
+
+[BUY_PVZ_BODY]
+Bạn muốn mua bản đầy đủ chứ?
+
+[GET_FULL_VERSION_YES_BUTTON]
+Mua bản đầy đủ
+
+[GET_FULL_VERSION_NO_BUTTON]
+Để sau
+
+[FULL_VERSION_TO_BUY]
+Thu thập đủ vật phẩm để mở mục này!
+
+[CRAZY_DAVE_WANTS]
+Dave Điên chọn
+
+[NOCTURNAL_WARNING]
+Sống về đêm, ban ngày ngủ
+
+[NOT_RECOMMENDED_FOR_LEVEL]
+Không hợp màn này
+
+[CHOOSE_YOUR_PLANTS]
+Chọn cây
+
+[ADVICE_USE_SHOVEL_ON_POTS]
+Thử dùng xẻng dọn chậu cây.
+
+[ADVICE_DESTROY_POTS_TO_FINISH_LEVEL]
+Dọn sạch zombie và đập hết bình để qua màn!
+
+[SUBURBAN_ALMANAC_INDEX]
+Bách khoa — Mục lục
+
+[SUBURBAN_ALMANAC_PLANTS]
+Bách khoa — Cây
+
+[SUBURBAN_ALMANAC_ZOMBIES]
+Bách khoa — Zombie
+
+[STORE_PAGE]
+Trang {PAGE}/{NUM_PAGES}
+
+[STORE_UPGRADE_SLOTS]
+{SLOTS} ô
+
+[ADVICE_I_ZOMBIE_EAT_ALL_BRAINS]
+Ăn hết não để qua màn!
+
+[ADVICE_I_ZOMBIE_PLANTS_NOT_REAL]
+Đừng hoảng! Cây bằng bìa cứng cả đấy.
+
+[SQUIRRELS]
+Sóc
+
+[ADVICE_SQUIRRELS_ONE_LEFT]
+Còn {COUNT} con sóc!
+
+[ADVICE_SQUIRRELS_LEFT]
+Còn {COUNT} con sóc!
+
+[ADVICE_SQUIRREL_ZOMBIE]
+Ôi không! Tìm hết sóc trước khi zombie vào nhà!
+
+[BRAINS]
+Não
+
+[COST]
+Giá
+
+[WAIT_TIME]
+Hồi chiêu
+
+[WAIT_TIME_SHORT]
+7,5 s
+
+[WAIT_TIME_LONG]
+30 s
+
+[WAIT_TIME_VERY_LONG]
+50 s
+
+[ADVICE_PEASHOOTER_DIED]
+Một cây Đậu Bắn bị ăn mất rồi! Thử trồng lùi sang trái nhé.
+
+[ADVICE_FOUND_PLANT]
+Bạn tìm được cây mới cho Vườn Thiền!
+
+[ADVICE_FOUND_CHOCOLATE]
+Bạn tìm thấy sô-cô-la! Cho Ốc Sên Hôi ăn để nó tăng tốc một lúc.
+
+[ADVICE_STINKY_SLEEPING]
+Ốc Sên Hôi ngủ mất rồi! Bấm vào nó để gọi dậy.
+
+[START_ONSLAUGHT]
+Bắt đầu đợt tấn công
+
+[CONTINUE_ONSLAUGHT]
+Tiếp tục đợt tấn công
+
+[LAST_STAND_DEATH_MESSAGE]
+Bạn đã trụ được {FLAGS}!!
+
+[SUCCESSFULLY_DEFENDED]
+Phòng thủ thành công! {FLAGS}
+
+[FLAGS_COMPLETED]
+Đã vượt qua {FLAGS}
+
+[I_ZOMBIE_1]
+Tôi là zombie!
+
+[I_ZOMBIE_2]
+Tôi cũng là zombie!
+
+[I_ZOMBIE_3]
+Đào nổi không?
+
+[I_ZOMBIE_4]
+Điên cả hạt
+
+[I_ZOMBIE_5]
+Khí cầu tử thần
+
+[I_ZOMBIE_6]
+Ta đập hết!
+
+[I_ZOMBIE_7]
+Zombie lắc lư
+
+[I_ZOMBIE_8]
+Ba cú là đủ
+
+[I_ZOMBIE_9]
+Não tụi bây là của bọn ta
+
+[I_ZOMBIE_ENDLESS]
+Tôi Là Zombie Vô Tận
+
+[UNLOCKED_I_ZOMBIE_LEVEL]
+Bạn đã mở khóa một màn Tôi Là Zombie mới!
+
+[UNLOCKED_VASEBREAKER_LEVEL]
+Bạn đã mở khóa một màn Đập Bình mới!
+
+[EARN_MORE_TROPHIES_FOR_ENDLESS_SURVIVAL]
+Kiếm thêm cúp Sinh tồn để mở khóa Sinh Tồn Vô Tận.
+
+[YOU_UNLOCKED_A_SURVIVAL]
+Bạn đã mở khóa một màn Sinh tồn mới!
+
+[YOU_UNLOCKED_ENDLESS_SURVIVAL]
+Bạn đã mở khóa Sinh Tồn Vô Tận!
+
+[NOT_ENCOUNTERED_YET]
+(Chưa gặp)
+
+[CLICK_TO_CONTINUE]
+Bấm để tiếp tục
+
+[SOLD_OUT]
+Hết hàng
+
+[COMING_SOON]
+Sắp có
+
+[ZEN_ONLY_AQUATIC_PLANTS]
+Chỉ trồng cây thủy sinh ở đây thôi. Cả vườn ở dưới nước mà!
+
+[RESTART_LEVEL_HEADER]
+Chơi lại màn này?
+
+[RESTART_PUZZLE_HEADER]
+Chơi lại màn giải đố?
+
+[RESTART_CHALLENGE_HEADER]
+Chơi lại thử thách?
+
+[RESTART_SURVIVAL_HEADER]
+Chơi lại màn Sinh tồn?
+
+[RESTART_LEVEL_BODY]
+Bạn muốn chơi lại màn này chứ?
+
+[RESTART_PUZZLE_BODY]
+Bạn muốn thử lại màn giải đố này chứ?
+
+[RESTART_CHALLENGE_BODY]
+Bạn muốn thử lại thử thách này chứ?
+
+[RESTART_SURVIVAL_BODY]
+Bạn muốn chơi lại màn Sinh tồn này từ đầu chứ?
+
+[SILVER_SUNFLOWER_TOOLTIP]
+Thu thập đủ cúp Trò chơi nhỏ, Giải đố và Sinh tồn để nhận Hướng Dương Vàng!
+
+[GOLD_SUNFLOWER_TOOLTIP]
+Bạn đã phá đảo Thám hiểm một lần!
+
+[GOLD_SUNFLOWER_TOOLTIP_PLURAL]
+Bạn đã phá đảo Thám hiểm {COUNT} lần!
+
+[TREE_OF_WISDOM_1]
+Cảm ơn đã bón phân! Cứ cho tôi ăn, tôi còn
+nhiều bí kíp hay lắm!
+
+[TREE_OF_WISDOM_2]
+Cây Ăn Thịt và Hạt Dẻ phối hợp ăn ý lắm.
+Hồi đại học hai đứa ở chung phòng mà.
+
+[TREE_OF_WISDOM_3]
+Nếu đang nghe thì vểnh tai lên nhé. Trồng
+hai cột Hướng Dương đi. Tôi nói thật, thật
+đấy!
+
+[TREE_OF_WISDOM_4]
+Zombie Lặn làm bạn bực mình à? Đặt Hạt Dẻ
+lên Lá Súng. Thế là chặn được chúng.
+
+[TREE_OF_WISDOM_5]
+Thử gõ “future” khi đang chơi. Biết đâu bạn
+gặp zombie đến từ tương lai!
+
+[TREE_OF_WISDOM_6]
+Cần mấy Quả Anh Đào Nổ để hạ một Zombie
+Khổng Lồ? Hơn một, dưới ba. Thôi được, hai
+quả.
+
+[TREE_OF_WISDOM_7]
+Muốn kiếm nấm cho Vườn Thiền à? Thử chơi
+vài màn ban đêm xem.
+
+[TREE_OF_WISDOM_8]
+Đừng lo mấy cái hố Nấm Hủy Diệt để lại. Cứ
+chờ một thời gian, bãi cỏ sẽ tự lành.
+
+[TREE_OF_WISDOM_9]
+Bạn thử bấm vào hoa ở menu chính chưa? Thử
+đi. Tôi đứng đây đợi.
+
+[TREE_OF_WISDOM_10]
+Tương truyền zombie bị lạnh nhai chậm hơn.
+Tôi thấy lời đồn này có lý đấy.
+
+[TREE_OF_WISDOM_11]
+Nghe nói về Zombie Người Tuyết bí ẩn chưa?
+Có người bảo hắn thích trốn trong bóng tối.
+
+[TREE_OF_WISDOM_12]
+Có gì rẻ hơn miễn phí? Chẳng có gì! Thế nên
+màn đêm nào cũng phải có Nấm Phun.
+
+[TREE_OF_WISDOM_13]
+Muốn kiếm cây thủy sinh cho Vườn Thiền? Tôi
+lấy cái bụng ra cược là màn Hồ Bơi có đấy.
+
+[TREE_OF_WISDOM_14]
+Bạn có để ý Zombie Khổng Lồ đôi lúc cầm cả
+zombie khác đập cây không? Tôi cũng chịu.
+
+[TREE_OF_WISDOM_15]
+Ốc Sên Hôi mê sô-cô-la lắm. Hơi quá mê thì
+phải. Ăn một miếng là nó chẳng chịu đứng
+yên lấy một giây.
+
+[TREE_OF_WISDOM_16]
+Tưởng Sinh Tồn Vô Tận chỉ rơi cây thủy sinh
+à? Màn đó rơi đủ mọi loại cây đấy!
+
+[TREE_OF_WISDOM_17]
+Ai cũng hỏi kiếm sô-cô-la ở đâu. Hỏi ở đâu
+không có còn dễ hơn. Chế độ nào cũng rơi
+cả!
+
+[TREE_OF_WISDOM_18]
+Định mang Cây Ăn Mộ à? Ngó xem bên phải có
+bia mộ không đã. Tôi thì sẽ làm thế.
+
+[TREE_OF_WISDOM_19]
+Nghe đâu đội xô lên là zombie trâu gấp năm
+lần zombie thường.
+
+[TREE_OF_WISDOM_20]
+Nghe đồn gõ “mustache” là đám zombie có
+diện mạo mới hoành tráng lắm!
+
+[TREE_OF_WISDOM_21]
+Thêm Đậu Băng thì zombie có chậm hơn nữa
+không? Sự thật lạnh lùng là không.
+
+[TREE_OF_WISDOM_22]
+Bạn biết zombie chui lên từ mộ rồi chứ? Thế
+còn chờ gì mà chưa cho Cây Ăn Mộ xơi hết
+mấy ngôi mộ?
+
+[TREE_OF_WISDOM_23]
+Muốn biết màn chơi còn dài bao nhiêu? Đếm
+cờ trên thanh tiến độ. Chúng ở đó để làm
+việc ấy đấy.
+
+[TREE_OF_WISDOM_24]
+Xe Dọn Mái. Hàng kinh điển, rất đáng mua.
+Hay nhất là bạn có thêm một cơ hội trong
+Tiệc Lò Xo.
+
+[TREE_OF_WISDOM_25]
+Cho Zombie Vũ Công ăn Nấm Thôi Miên, hắn sẽ
+gọi Vũ Công Phụ Họa về phe bạn. Thế mới là
+phối hợp!
+
+[TREE_OF_WISDOM_26]
+Muốn giàu nhanh à? Chơi Sinh Tồn Vô Tận đi!
+Rồi nhớ gửi tôi số tài khoản ngân hàng nhé!
+
+[TREE_OF_WISDOM_27]
+Bạn đoán Gốc Đuốc sẽ làm tan đậu băng à?
+Chuẩn luôn. Bạn tinh ý đấy!
+
+[TREE_OF_WISDOM_28]
+Lũ Zombie Lai Cây đáng ghét! Tưởng mình là
+ai mà dám bắn cây nhà mình? Một Hạt Dẻ sẽ
+cho chúng bớt hăng.
+
+[TREE_OF_WISDOM_29]
+Tiệc Lò Xo và Hội Xe Trượt Tuyết khó lắm,
+khó lắm, khó lắm. Muốn bớt một chữ “lắm” à?
+Dùng Bí Đè đi.
+
+[TREE_OF_WISDOM_30]
+Tưởng Ớt Nổ chỉ để nướng zombie à? Cây đây
+mách cho: nó dọn luôn cả đường băng. Phừng!
+
+[TREE_OF_WISDOM_31]
+Mua Khoai Bắt Chước xong, bấm biểu tượng
+nhỏ ở góc trên bên trái Bách khoa để xem
+mục của nó.
+
+[TREE_OF_WISDOM_32]
+Trong Bowling Hạt Dẻ, một cú lăn hạ càng
+nhiều zombie thì bạn càng kiếm được nhiều
+xu.
+
+[TREE_OF_WISDOM_33]
+Đừng gõ kính! À mà cứ gõ đi. Bấm chuột phải
+trong Vườn Thủy Sinh hoặc Bể Zombie để dọa
+mấy đứa đang bơi.
+
+[TREE_OF_WISDOM_34]
+Hồi tôi còn là hạt sồi, ông nội bảo: “Nhóc
+à, Đập Bình dễ hơn nhiều nếu bắt đầu từ bên
+phải.”
+
+[TREE_OF_WISDOM_35]
+Trong Tôi Là Zombie, Zombie Vũ Công có vẻ
+đắt, nhưng đúng lúc cần thì hắn đáng từng
+điểm nắng.
+
+[TREE_OF_WISDOM_36]
+Tôi mơ thấy Mèo Đuôi Gai bắn nổ bóng bay,
+thế là zombie rơi bịch xuống đất. Không
+biết điềm gì nhỉ?
+
+[TREE_OF_WISDOM_37]
+Muốn trồng cây thủy sinh trong Vườn Thiền
+mà thiếu Bể Cá thì hơi khó đấy. Tôi nói vu
+vơ thôi.
+
+[TREE_OF_WISDOM_38]
+Zombie Đào Mỏ chui dưới bãi cỏ à? Phạm luật
+tự nhiên quá rõ. Dùng Nấm Nam Châm giật
+cuốc của chúng đi. Thế mới công bằng.
+
+[TREE_OF_WISDOM_39]
+Ngày nào cũng có thử thách mới, cơ hội mới
+và, à quên, Cúc Vạn Thọ mới ở tiệm Dave
+Điên.
+
+[TREE_OF_WISDOM_40]
+Vườn Nấm! Dùng để làm gì à? Trồng nấm chứ
+gì nữa. Hết!
+
+[TREE_OF_WISDOM_41]
+Mệt à? Bực à? Chán cảnh thang vắt lên Hạt
+Dẻ Cao à? Nấm Nam Châm hút bay đống thang
+trong nháy mắt!
+
+[TREE_OF_WISDOM_42]
+Hạt Dẻ Cao nổi tiếng nhờ chiều cao. Chặn
+Zombie Cưỡi Cá Heo và Zombie Nhảy Lò Xo là
+nghề của chúng.
+
+[TREE_OF_WISDOM_43]
+Quả Anh Đào Nổ và Ớt Nổ đủ sức thổi bay
+thang khỏi Hạt Dẻ.
+
+[TREE_OF_WISDOM_44]
+Muốn cho Ốc Sên Hôi hết sô-cô-la à? Nó mê
+thật đấy. Nhưng cây trong Vườn Thiền cũng
+mê món đó!
+
+[TREE_OF_WISDOM_45]
+Lửa Gốc Đuốc nóng khủng khiếp, nhưng cửa
+lưới, thang và xe ném bóng của zombie vẫn
+chịu được.
+
+[TREE_OF_WISDOM_46]
+Dựa vào cây nâng cấp trong Sinh tồn à? Cùng
+một loại càng có nhiều trên sân thì trồng
+thêm càng tốn nắng.
+
+[TREE_OF_WISDOM_47]
+Trong Tôi Là Zombie, Zombie Tí Hon trông
+yếu xìu. Dọn đường xong, chúng sẽ phóng
+thẳng tới mấy bộ não ngon lành.
+
+[TREE_OF_WISDOM_48]
+Gõ “trickedout” đi. Đừng ngạc nhiên nếu xe
+cắt cỏ bỗng trông hơi dị nhé.
+
+[TREE_OF_WISDOM_49]
+Cảm ơn đã cho tôi ăn! Tạm thời tôi hết bí
+kíp rồi. Nuôi tôi cao thêm, tôi sẽ có
+chuyện mới để kể!
+ [TREE_OF_WISDOM_101] 
+Ừm, hình như tôi vừa ăn món gì ngon lắm.
+Quả hồng chăng?
+
+[TREE_OF_WISDOM_102]
+Hình như tôi từng thấy mây rồi.
+
+[TREE_OF_WISDOM_103]
+Đừng để ý đến tôi. Tôi cứ đứng đây cao dần thôi.
+
+[TREE_OF_WISDOM_104]
+Tôi đang trao đổi chất điên cuồng!
+
+[TREE_OF_WISDOM_105]
+Tôi chẳng hiểu sao đám động vật các bạn
+thích đi tới đi lui cả ngày.
+
+[TREE_OF_WISDOM_106]
+Thời gian trôi chậm hơn với tôi!
+
+[TREE_OF_WISDOM_107]
+Hình như tôi là cây lâu năm!
+
+[TREE_OF_WISDOM_108]
+Mạch gỗ của tôi tê rần!
+
+[TREE_OF_WISDOM_109]
+Cứ đứng cạnh tôi là bạn sẽ thấm cả đống trí
+tuệ.
+
+[TREE_OF_WISDOM_110]
+Tôi nghe nói có thứ gọi là “mùa đông”. Phải
+công nhận là tôi đang mong tới đó.
+
+[TREE_OF_WISDOM_201]
+Ừm... nắng ngon thật!
+
+[TREE_OF_WISDOM_202]
+Ôi, thất lễ rồi... Tôi vừa xì chút ôxy.
+
+[TREE_OF_WISDOM_203]
+Trời đất ơi, tôi mọc lá rồi!
+
+[TREE_OF_WISDOM_204]
+Tôi thấy mình sắp nổ tung!
+
+[TREE_OF_WISDOM_205]
+Hiện giờ tôi hơi thiếu hiểu biết về sự đời!
+
+[TREE_OF_WISDOM_301]
+Tôi thật lòng, thật lòng cảm kích vì bạn
+chịu chi mua phân bón cho tôi.
+
+[TREE_OF_WISDOM_302]
+Đám mây kia trông như một giọt mưa khổng
+lồ!
+
+[TREE_OF_WISDOM_303]
+Bạn gặp anh họ Cây Thế Giới của tôi chưa?
+To lắm! Ở Thụy Điển, có cả đống người hâm
+mộ.
+
+[TREE_OF_WISDOM_304]
+Tôi đang học xã hội học ở một trường đại
+học trực tuyến. Học được khối thứ đấy.
+
+[TREE_OF_WISDOM_305]
+Quan sát kỹ rồi, tôi kết luận Trái Đất quay
+quanh Mặt Trời. Nhìn qua cứ tưởng ngược lại
+cơ đấy.
+
+[TREE_OF_WISDOM_401]
+Sống lâu như tôi rồi bạn sẽ ngủ ít đi, còn
+ảo giác thì nhiều lên.
+
+[TREE_OF_WISDOM_402]
+Mải nhìn cây mà quên cả rừng à? Nhớ nhé,
+rừng là một đám cây. Thử nói ngược lại xem
+có lọt tai không.
+
+[TREE_OF_WISDOM_403]
+Lịch sử cứ lặp đi lặp lại. Mỗi lần chỉ đổi
+vài chi tiết.
+
+[TREE_OF_WISDOM_404]
+Nếu quá khứ, hiện tại và tương lai cùng tồn
+tại trong một vòng lặp, liệu cái ta gọi là
+“bây giờ” chỉ là một ảo ảnh được dàn dựng
+công phu?
+
+[TREE_OF_WISDOM_405]
+Can đảm thì dễ. Kiên trì mới khó.
+
+[TREE_OF_WISDOM_500]
+Trí tuệ này đã qua thử thách của thời gian...
+
+[TREE_OF_WISDOM_600]
+Cho tôi ăn đi mà!
+
+[TREE_OF_WISDOM_800]
+Này, tôi cao 100 foot rồi! Ăn mừng nào. Gõ
+“daisies” để zombie bị hạ sẽ để lại một
+bông cúc.
+
+[TREE_OF_WISDOM_900]
+A ha! Tôi cao 500 foot rồi! Nhảy thôi. Gõ
+“dance” để đám zombie lắc lư nào!
+
+[TREE_OF_WISDOM_1000]
+Chà, tôi cao 1.000 foot rồi! Gõ “pinata” để
+ăn mừng bằng một trận mưa kẹo từ đám zombie
+bị hạ!
+
+[TREE_OF_WISDOM_1100]
+Cảm ơn đã chăm tôi! Tôi kể hết bí kíp rồi,
+nhưng bạn vẫn có thể nuôi tôi cao thêm!
+
+[TREE_OF_WISDOM_HIEGHT]
+{HEIGHT}
+
+[UNLOCKED_MINIGAMES]
+Đã mở khóa Trò chơi nhỏ! Vào chơi từ menu chính.
+
+[UNLOCKED_PUZZLE_MODE]
+Đã mở khóa Giải đố! Vào chơi từ menu chính.
+
+[UNLOCKED_SURVIVAL_MODE]
+Đã mở khóa Sinh tồn! Vào chơi từ menu chính.
+
+[CREDITS_GAMENAME]
+Plants vs. Zombies
+
+[CREDITS_NAMES1]
+{CREDITS1}GEORGE FAN
+TOD SEMPLE
+RICH WERNER
+LAURA SHIGIHARA
+ENRIQUE CORTS
+MATT HOLMBERG
+STEPHEN NOTLEY
+
+[CREDITS_ROLES1]
+{CREDITS1}THIẾT KẾ GAME
+LẬP TRÌNH
+ĐỒ HỌA
+NHẠC & ÂM THANH
+THIẾT KẾ PHÔNG NỀN
+THIẾT KẾ GIAO DIỆN
+KỊCH BẢN
+ [CREDITS_NAMES2]
+{CREDITS2}SUKHBIR SIDHU
+MIKE RACIOPPI
+SHAWN CONARD, ED MILLER, ADAM MACDONNELL
+BRIAN FIETE, CHRIS HARGROVE, DAVID PARTON
+DAVID P. WYCLIFF
+JASON KAPALKA, JOHN VECHEY, DAVE HAAS,
+DAVE ROBERTS, ED BROWN, LINDSEY KURZ,
+JEFF GATES, MYSTICSAGE, DAVE ROHRL,
+ĐỘI THỬ NGHIỆM BETA CỦA POPCAP
+
+[CREDITS_ROLES2]
+{CREDITS2}GIÁM ĐỐC STUDIO
+TRƯỞNG NHÓM QA
+KIỂM THỬ
+NỀN TẢNG POPCAP
+SÓC ĐẤT
+NHÂN VIÊN BÁN HÀNG
+ĐẶC BIỆT CẢM ƠN
+
+[CREDITS_THANKS]
+Cảm ơn bạn đã chơi!
+
+[CREDITS_REPLAY_BUTTON]
+Xem lại
+
+[CREDITS_MAIN_MENU_BUTTON]
+Menu chính
+
+[VISIT_TREE_HEADER]
+Thăm Cây Trí Tuệ?
+
+[VISIT_TREE_BODY]
+Bạn muốn ghé thăm Cây Trí Tuệ ngay chứ?
+
+[CREDITS_PAUSE_HEADER]
+Đã tạm dừng
+
+[CREDITS_PAUSE_BODY]
+Bấm để xem tiếp danh sách đội ngũ.
+Bạn cũng có thể xem lại trong mục Tùy chọn.
+
+[CREDITS_RESUME_BUTTON]
+Xem tiếp
+
+[GET_FULL_VERSION_BUTTON]
+Mua bản đầy đủ
+
+[UPSELL_PAUSE_HEADER]
+Tạm dừng
+
+[UPSELL_PAUSE_BODY]
+Bấm Quay lại để chơi tiếp.
+
+[UPSELL_RESUME_BUTTON]
+Quay lại
+
+[INTRO_PRESENTS]
+PopCap Games giới thiệu
+
+[CANT_USE_CODE]
+Cây Trí Tuệ của bạn chưa đủ cao!
+
+[ADVENTURE_COMPLETE_HEADER]
+Hoàn thành Thám hiểm
+
+[ADVENTURE_COMPLETE_BODY]
+Đã mở khóa thêm Trò chơi nhỏ, Giải đố và màn Sinh tồn! Tiệm Dave Điên cũng có hàng mới. Ghé xem có gì nào!
+
+[ADVICE_NEED_WHEELBARROW]
+Mua xe cút kít ở tiệm để chở cây qua lại giữa các vườn!
+
+[AVAILABLE_IN_FULL_VERSION]
+Cây này chỉ có ở bản đầy đủ!
+
+[REPLAY_LEVEL_HEADER]
+Chơi lại màn này?
+
+[REPLAY_LEVEL_BODY]
+Chơi lại màn 3-4 chứ?
+
+[OPTIONS_MUSIC_LABEL]
+Nhạc
+
+[OPTIONS_SOUNDFX]
+Âm thanh
+
+[OPTIONS_3D_ACCELERATION]
+Tăng tốc phần cứng
+
+[OPTIONS_FULL_SCREEN]
+Toàn màn hình
+
+[STORE]
+Tiệm Dave Điên
+
+[NOT_ENOUGH_MONEY]
+Thiếu xu
+
+[CANNOT_AFFORD_ITEM]
+Bạn chưa đủ xu mua món này. Hạ thêm zombie rồi nhặt xu nhé!
+
+[BUY_ITEM_HEADER]
+Xác nhận mua
+
+[BUY_ITEM]
+Mua món này chứ?
+
+[NOW_YOU_CAN_CHOOSE_X_SEEDS]
+Giờ bạn có thể mang %d gói hạt vào mỗi màn!
+
+[MORE_SLOTS]
+Thêm ô hạt giống!
+
+[RESTART_LABEL]
+Chơi lại
+
+[NOT_SUPPORTED]
+Không hỗ trợ
+
+[HARDWARE_ACCELERATION_NOT_SUPPORTED]
+Thiết bị này không hỗ trợ tăng tốc phần cứng nên không bật được tùy chọn này.
+
+[SLOW_PERFORMANCE]
+Card đồ họa có thể chỉ hỗ trợ một phần tính năng này. Nếu bật lên mà game giật hơn, hãy tắt tăng tốc phần cứng.
+
+[NO_WINDOWED_MODE]
+Không dùng được chế độ cửa sổ
+
+[INVALID_WINDOWS_MODE]
+Chế độ hiển thị hiện tại không hỗ trợ chơi trong cửa sổ. Kiểm tra cài đặt màn hình rồi khởi động lại game.
+
+[LEAVE_GAME_HEADER]
+Về menu chính?
+
+[LEAVE_GAME]
+Quay về menu chính chứ?
+Tiến trình hiện tại sẽ được lưu.
+
+[CONTINUE_GAME_HEADER]
+Chơi tiếp?
+
+[CONTINUE_GAME_OR_RESTART]
+Chơi tiếp từ chỗ đã dừng hay chơi lại màn này?
+
+[CONTINUE_GAME]
+Chơi tiếp từ chỗ đã dừng hay bắt đầu ván mới?
+
+[NEW_GAME_HEADER]
+Bắt đầu ván mới?
+
+[NEW_GAME]
+Bạn chắc chắn muốn bắt đầu ván mới chứ?
+
+[GAME_PAUSED]
+Đã tạm dừng
+
+[CLICK_TO_RESUME]
+Bấm để chơi tiếp
+
+[RESUME_GAME]
+Chơi tiếp
+
+[BUTTON_YES]
+Có
+
+[BUTTON_NO]
+Không
+
+[BUTTON_OK]
+OK
+
+[BUTTON_CANCEL]
+Hủy
+
+[ALMANAC_HEADER]
+Bách khoa
+
+[ACHIEVEMENTS_TITLE]
+Thành tựu
+
+[ACHIEVEMENT_UNLOCKED]
+Mở khóa thành tựu: %s!
+
+[LIMBO_PAGE_BUTTON]
+Màn ẩn
+
+[ZOMBATAR_PAGE]
+Trang %d/%d
+
+[RENAME_USER]
+Đổi tên người chơi
+
+[NEW_USER]
+Người chơi mới
+
+[PLEASE_ENTER_NAME]
+Nhập tên của bạn:
+
+[WHO_ARE_YOU]
+Chọn người chơi
+
+[RENAME_BUTTON]
+Đổi tên
+
+[DELETE_BUTTON]
+Xóa
+
+[CREATE_NEW_USER]
+(Người chơi mới)
+
+[ENTER_YOUR_NAME]
+Nhập tên
+
+[USER_ERROR_MESSAGE]
+Nhập tên để tạo hồ sơ lưu điểm số và tiến trình.
+
+[NAME_CONFLICT]
+Tên đã có người dùng
+
+[ENTER_UNIQUE_PLAYER_NAME]
+Hãy chọn một tên khác.
+
+[ARE_YOU_SURE]
+Bạn chắc chứ?
+
+[DELETE_USER_WARNING]
+Thao tác này sẽ xóa vĩnh viễn người chơi “%s” và mọi dữ liệu chơi!
+
+[OPEN_URL]
+Mở địa chỉ sau trong trình duyệt:
+%s
+Đã sao chép địa chỉ vào bộ nhớ tạm.
+
+[OPEN_BROWSER]
+Mở trình duyệt
+
+[OPENING_BROWSER]
+Đang mở trình duyệt...
+
+[ZOMBATAR_DELETE]
+Xóa?
+
+[ZOMBATAR_DELETE_HEADER]
+Xóa ảnh đại diện zombie?
+
+[ZOMBATAR_DELETE_BODY]
+Xóa ảnh đại diện zombie này vĩnh viễn?
+
+[ZOMBATAR_DELETE_BUTTON]
+Xóa
+
+[ZOMBATAR_START_TEXT]
+Tự tạo zombie của bạn! Chọn phụ kiện bên trái rồi chọn kiểu và màu bạn thích.
+
+[ZOMBATAR_COLOR_ITEM_NOT_CHOSEN]
+Chọn phụ kiện trước
+
+[ZOMBATAR_COLOR_NOT_APPLICABLE]
+Phụ kiện này không đổi màu được
+
+[ZOMBATAR_FINISHED_WARNING_HEADER]
+Lưu ảnh đại diện zombie?
+
+[ZOMBATAR_FINISHED_WARNING_TEXT]
+Lưu tạo hình này chứ? Bạn có thể quay lại chỉnh tiếp.
+
+[ZOMBATAR_FINISHED_BUTTON_TEXT]
+Lưu
+
+[ZOMBATAR_BACK_BUTTON_TEXT]
+Quay lại
+
+[OPTIONS_TITLE]
+Tùy chọn
+
+[UNABLE_OPEN_PROPERTIES]
+Không mở được tệp cấu hình:
+
+[INVALID_COMMANDLINE_PARAM]
+Không nhận ra tham số khởi chạy:
+
+[ZOMBATAR_LIMIT_HEADER]
+Đã đầy ô ảnh đại diện
+
+[ZOMBATAR_LIMIT_BODY]
+Hồ sơ này đã lưu tối đa số ảnh đại diện zombie. Xóa một ảnh cũ trước khi tạo ảnh mới.
+
+[Home Lawn Security]
+An Ninh Bãi Cỏ
+
+[Complete Adventure Mode.]
+Hoàn thành chế độ Thám hiểm.
+
+[Nobel Peas Prize]
+Giải Nobel Hòa Đậu
+
+[Get the golden sunflower trophy.]
+Giành cúp Hướng Dương Vàng.
+
+[Better Off Dead]
+Chết Lại Khỏe
+
+[Get to a streak of 10 in I, Zombie Endless]
+Vượt 10 vòng liên tiếp trong Tôi Là Zombie Vô Tận.
+
+[China Shop]
+Sát Thủ Đồ Sứ
+
+[Get to a streak of 15 in Vasebreaker Endless]
+Vượt 15 vòng liên tiếp trong Đập Bình Vô Tận.
+
+[SPUDOW!]
+KHOAI NỔ ĐÙNG!
+
+[Blow up a zombie using a Potato Mine.]
+Dùng Mìn Khoai Tây cho một zombie nổ tung.
+
+[Explodonator]
+Chuyên Gia Nổ
+
+[Take out 10 full-sized zombies with a single Cherry Bomb.]
+Dùng một Quả Anh Đào Nổ hạ 10 zombie cỡ thường trở lên.
+
+[Morticulturalist]
+Nhà Vườn Tử Chiến
+
+[Collect all 49 plants (including plants from Crazy Dave's shop).]
+Sưu tập đủ 49 loại cây, kể cả cây bán ở tiệm Dave Điên.
+
+[Don't Pea in the Pool]
+Cấm Đậu Dưới Hồ
+
+[Complete a daytime pool level without using pea shooters of any kind.]
+Qua một màn Hồ Bơi ban ngày mà không dùng bất kỳ cây bắn đậu nào.
+
+[Roll Some Heads]
+Lăn Rụng Đầu
+
+[Bowl over 5 zombies with a single Wall-Nut.]
+Lăn một Hạt Dẻ hạ 5 zombie.
+
+[Grounded]
+Cấm Ném Trên Mái
+
+[Defeat a normal roof level without using any catapult plants.]
+Qua một màn Mái Nhà thường mà không dùng cây bắn đạn theo đường vòng cung.
+
+[Zombologist]
+Nhà Zombie Học
+
+[Discover the Yeti zombie.]
+Phát hiện Zombie Người Tuyết.
+
+[Penny Pincher]
+Nhặt Nhạnh Từng Xu
+
+[Pick up 30 coins in a row on a single level without letting any disappear.]
+Nhặt liên tiếp 30 đồng xu trong một màn, đừng để đồng nào biến mất.
+
+[Sunny Days]
+Nắng Đầy Kho
+
+[Get 8000 sun during a single level.]
+Thu được 8.000 điểm nắng trong một màn.
+
+[Popcorn Party]
+Tiệc Bắp Rang
+
+[Defeat 2 Gargantuars with Corn Cob missiles in a single level.]
+Dùng Pháo Bắp hạ 2 Zombie Khổng Lồ trong một màn.
+
+[Good Morning]
+Chào Buổi Sáng, Nấm!
+
+[Complete a daytime level by planting only Mushrooms and Coffee Beans.]
+Qua một màn ban ngày mà chỉ trồng nấm và Hạt Cà Phê.
+
+[No Fungus Among Us]
+Đêm Nay Vắng Nấm
+
+[Complete a nighttime level without planting any Mushrooms.]
+Qua một màn ban đêm mà không trồng cây nấm nào.
+
+[Beyond the Grave]
+Trùm Trò Chơi Nhỏ
+
+[Beat all 20 mini games.]
+Phá đảo cả 20 trò chơi nhỏ.
+
+[Immortal]
+Bất Tử
+
+[Survive 20 waves of pure zombie ferocity.]
+Trụ vững qua 20 đợt zombie đói meo tấn công.
+
+[Towering Wisdom]
+Trí Tuệ Chọc Trời
+
+[Grow the Tree of Wisdom to 100 feet.]
+Nuôi Cây Trí Tuệ cao tới 100 foot.
+
+[Mustache Mode]
+Chế Độ Ria Mép
+
+[Enable Mustache Mode]
+Bật Chế độ Ria mép.
+
+[UPDATE_CHECK_TITLE]
+Kiểm tra cập nhật
+
+[UPDATE_CHECK_BODY]
+Đang kiểm tra cập nhật...
+
+[UP_TO_DATE_TITLE]
+Đã là bản mới nhất
+
+[UP_TO_DATE_BODY]
+Hiện chưa có bản cập nhật.
+
+[NEW_VERSION_TITLE]
+Có bản mới
+
+[NEW_VERSION_BODY]
+Có bản cập nhật mới. Mở trang web để tải về chứ?
+
+[SAVE_COMPATIBILITY_ERROR_HEADER]
+Không tải được bản lưu
+
+[SAVE_COMPATIBILITY_ERROR_BODY]
+Bản lưu gốc vẫn còn nguyên và game chưa bắt đầu ván mới.
+Hãy thử lại với đúng phiên bản game hoặc xuất nhật ký để tìm lỗi.
+
+[ALMANAC_PREVIOUS_PAGE]
+Trang trước
+
+[ALMANAC_NEXT_PAGE]
+Trang sau
+
+[BATTLE_GLOVE_TOOLTIP]
+Găng Hoàn Hảo (E): Dời một cây
+
+[BATTLE_GLOVE_COOLDOWN]
+Găng tay đang hồi chiêu.
+
+[OPTIONS_FPS_60]
+60 FPS
+
+[OPTIONS_FPS_120]
+120 FPS
+
+[BATTLE_SPEED_DOUBLE]
+Tốc độ x2
+
+[BATTLE_SPEED_NORMAL]
+Tốc độ thường
+
+[LIMBO_TREE_OF_WISDOM]
+Cây Trí Tuệ
+
+[LIMBO_UPSELL]
+Xem bản chơi thử
+
+[LIMBO_INTRO]
+Mở đầu
+
+[SEED_CHOOSER_CLEAR]
+Bỏ chọn hết
+
+[SEED_CHOOSER_AUTO]
+Chọn nhanh
+
+[LECTURER_ZOMBIE]
+Zombie Giảng Viên
+
+[LECTURER_ZOMBIE_DESCRIPTION]
+Đến ô thứ tám, hắn gọi ba zombie tới nghe giảng. Sau 15 giây, hắn chỉ huy cả nhóm tấn công những cây có khả năng gây sát thương.
+

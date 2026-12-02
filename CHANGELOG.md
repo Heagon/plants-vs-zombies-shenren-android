@@ -1,0 +1,20 @@
+# Changelog / Lịch Sử Phát Hành
+
+## `v2026.10.30-B.0.1` (2026-12-03)
+
+- **Upstream Base:** `植物大战僵尸神人版-手机版-arm64-2026.10.30-手机版.apk.1` by **灵风-_-** ([Bilibili](https://space.bilibili.com/1790214341) · [Official Quark](https://pan.quark.cn/s/5179317f2d73)), SHA-256 `e47376eead7842a9f9630c7516ce384f08503e6c109599defda8eb17634780de`.
+- **Full Localization (`EN` & `VI`):**
+  - 100% translation of all `1,003` `properties/LawnStrings.txt` keys (`0` missing keys, `0` tag/placeholder mismatches, `0` CJK leaks).
+  - Safe in-place `.rodata` string localization in `lib/arm64-v8a/libmain.so` (preserving engine identifiers).
+  - Extended `font/Unicode.png` (`4096×4096`, `LA`) + `font/Unicode.txt` with `161` crisp proportional Vietnamese & Latin-Extended glyphs (`0` uncovered codepoints).
+  - Rebuilt `53` UI textures per language (`ShenrenPlayNotice.png` keeping clickable **`灵风-_-`** badge intact, `PvZ_Logo`, Main Menu wooden signs & carved tombstone mode buttons with corrected PopCap slot mapping, Options header, Shop sign, Almanac Index legend, Flag Meter, battle banners, dark-ink Zombie Notes, and cleaned opaque black ASCII boxes in `data/HouseofTerror28.png`).
+- **Unified Signature & Auto Cache Invalidation:**
+  - All 3 APKs (`CN-Raw`, `EN`, `VI`) signed with Heagon's unified release certificate and aligned (4 B `STORED`, 4096 B `.so`).
+  - Updated `archive_sha256` inside `classes.dex` (keeping DEX `string_ids` strictly sorted + recomputing SHA-1 & Adler-32) for seamless in-place `CN-Raw ↔ EN ↔ VI` switching with save preservation.
+- **Real-Device Verified (`TECNO LG8n`, `arm64-v8a`):** Tested Title, Play Notice, Main Menu, Options, Help, Almanac (Plants & Zombies), Shop, Adventure, Mini-Games, Puzzle, Survival, and `CN-Raw → VI → EN → CN-Raw` round-trip with `0` fatal crashes.
+
+### Release Artifacts (`SHA-256`)
+
+- `PvZ-Shenren-2026.10.30-EN-B.0.1.apk` (`59,747,697` B) — `b5941eb23ffc355b029ded53c6f83a26748b3b10e0020f20f3adb4c2118c4a00`
+- `PvZ-Shenren-2026.10.30-VI-B.0.1.apk` (`59,776,374` B) — `22a9e2405b291a85b278cf19f2486ed89840295e20d2e4c6b8e66a57d312e18c`
+- `PvZ-Shenren-2026.10.30-CN-Raw-B.0.1.apk` (`60,865,905` B) — `13b6b044e628e88acdf34be9175220321c5fbbb0b8d0a87e36307934d958f92e`

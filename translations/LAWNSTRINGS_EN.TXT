@@ -1,0 +1,3956 @@
+﻿[PEASHOOTER]
+Peashooter
+
+[PEASHOOTER_TOOLTIP]
+Pelts enemies with peas.
+
+[SUNFLOWER]
+Sunflower
+
+[SUNFLOWER_TOOLTIP]
+Makes extra sun for you.
+
+[CHERRY_BOMB]
+Cherry Bomb
+
+[CHERRY_BOMB_TOOLTIP]
+Blows up every zombie in the blast zone.
+
+[WALL_NUT]
+Wall-nut
+
+[WALL_NUT_TOOLTIP]
+Holds up zombies so your other plants don't become lunch.
+
+[REPEATER]
+Repeater 
+
+[REPEATER_TOOLTIP]
+Planting instantly deducts 500 sun, even into the negatives, and starts its theme song. Never attacks zombies.
+
+[POTATO_MINE]
+Potato Mine 
+
+[POTATO_MINE_TOOLTIP]
+Takes time to arm. Once ready, it blows up on contact.
+
+[SNOW_PEA]
+Snow Pea
+
+[SNOW_PEA_TOOLTIP]
+Fires bursts of icy peas that damage and slow enemies.
+
+[CHOMPER]
+Chomper
+
+[CHOMPER_TOOLTIP]
+Gulps down a zombie whole. Easy prey while chewing.
+
+[PUFF_SHROOM]
+Stray Dog Puff-shroom
+
+[PUFF_SHROOM_TOOLTIP]
+Never attacks on its own. Plays soccer with Sunflower and regular zombies.
+
+[SUN_SHROOM]
+Sun-shroom
+
+[SUN_SHROOM_TOOLTIP]
+Makes a little sun at first, then makes full-sized sun once it grows up.
+
+[FUME_SHROOM]
+Fume-shroom
+
+[FUME_SHROOM_TOOLTIP]
+Blasts fumes straight through screen doors.
+
+[GRAVE_BUSTER]
+Grave Buster
+
+[GRAVE_BUSTER_TOOLTIP]
+Plant it on a gravestone and watch it chow down.
+
+[HYPNO_SHROOM]
+Hypno-shroom
+
+[HYPNO_SHROOM_TOOLTIP]
+Convinces a zombie to fight for your side.
+
+[SCAREDY_SHROOM]
+Scaredy-shroom
+
+[SCAREDY_SHROOM_TOOLTIP]
+Shoots from afar. Curls up and stops shooting when enemies get close.
+
+[ICE_SHROOM]
+Ice-shroom
+
+[ICE_SHROOM_TOOLTIP]
+Puts every enemy on screen on ice for a little while.
+
+[DOOM_SHROOM]
+Doom-shroom
+
+[DOOM_SHROOM_TOOLTIP]
+Deals massive damage and leaves a crater you can't plant in.
+
+[LILY_PAD]
+Lily Pad
+
+[LILY_PAD_TOOLTIP]
+Gives land plants a place to sit in the pool.
+
+[SQUASH]
+Squash
+
+[SQUASH_TOOLTIP]
+Flattens zombies that get too close.
+
+[THREEPEATER]
+Threepeater
+
+[THREEPEATER_TOOLTIP]
+Fires peas down three lanes at once.
+
+[TANGLE_KELP]
+Tangle Kelp
+
+[TANGLE_KELP_TOOLTIP]
+Lives in water and drags zombies to the bottom.
+
+[JALAPENO]
+Jalapeno
+
+[JALAPENO_TOOLTIP]
+Toasts every enemy in its lane.
+
+[SPIKEWEED]
+Spikeweed
+
+[SPIKEWEED_TOOLTIP]
+Pops tires and hurts zombies that walk over it.
+
+[TORCHWOOD]
+Torchwood
+
+[TORCHWOOD_TOOLTIP]
+Turns peas that pass through it into fireballs.
+
+[TALL_NUT]
+Tall-nut
+
+[TALL_NUT_TOOLTIP]
+A sturdy wall that's too tall for zombies to vault over.
+
+[SEA_SHROOM]
+Sea-shroom
+
+[SEA_SHROOM_TOOLTIP]
+Lives in water and fires short-range spores.
+
+[PLANTERN]
+Plantern
+
+[PLANTERN_TOOLTIP]
+Lights up the area so you can see through the fog.
+
+[CACTUS]
+Cactus
+
+[CACTUS_TOOLTIP]
+Fires spikes that pop balloons.
+
+[BLOVER]
+Blover
+
+[BLOVER_TOOLTIP]
+Blows away all balloons and fog in one gust.
+
+[SPLIT_PEA]
+Split Pea
+
+[SPLIT_PEA_TOOLTIP]
+Shoots peas in front and behind.
+
+[STARFRUIT]
+Starfruit
+
+[STARFRUIT_TOOLTIP]
+Fires little stars in five directions.
+
+[PUMPKIN]
+Pumpkin
+
+[PUMPKIN_TOOLTIP]
+Wraps the plant inside in pumpkin armor.
+
+[MAGNET_SHROOM]
+Magnet-shroom
+
+[MAGNET_SHROOM_TOOLTIP]
+Yanks buckets and other metal gear off zombies.
+
+[CABBAGE_PULT]
+Cabbage-pult
+
+[CABBAGE_PULT_TOOLTIP]
+Lobs cabbages at enemies.
+
+[FLOWER_POT]
+Flower Pot
+
+[FLOWER_POT_TOOLTIP]
+Lets you grow plants on the roof.
+
+[KERNEL_PULT]
+Kernel-pult
+
+[KERNEL_PULT_TOOLTIP]
+Lobs corn kernels or pats of butter at enemies.
+
+[GARLIC]
+Garlic
+
+[GARLIC_TOOLTIP]
+One bite sends zombies looking for another lane.
+
+[UMBRELLA_LEAF]
+Umbrella Leaf
+
+[UMBRELLA_LEAF_TOOLTIP]
+Shields nearby plants from Bungee and Catapult Zombies.
+
+[MARIGOLD]
+Marigold
+
+[MARIGOLD_TOOLTIP]
+Grows gold and silver coins.
+
+[MELON_PULT]
+Melon-pult
+
+[MELON_PULT_TOOLTIP]
+Smashes groups of zombies for heavy damage.
+
+[GATLING_PEA]
+Gatling Pea
+
+[GATLING_PEA_TOOLTIP]
+Fires four peas at once.
+(Requires Repeater)
+
+[TWIN_SUNFLOWER]
+Twin Sunflower
+
+[TWIN_SUNFLOWER_TOOLTIP]
+Makes twice as much sun as a Sunflower each time.
+(Requires Sunflower)
+
+[GLOOM_SHROOM]
+Gloom-shroom
+
+[GLOOM_SHROOM_TOOLTIP]
+Belches thick fumes in every direction.
+(Requires Fume-shroom)
+
+[CATTAIL]
+Cattail
+
+[CATTAIL_TOOLTIP]
+Targets zombies in any lane, Balloon Zombies included.
+(Requires Lily Pad)
+
+[WINTER_MELON]
+Winter Melon
+
+[WINTER_MELON_TOOLTIP]
+Deals heavy splash damage and slows zombies.
+(Requires Melon-pult)
+
+[GOLD_MAGNET]
+Gold Magnet
+
+[GOLD_MAGNET_TOOLTIP]
+Scoops up coins and diamonds for you.
+(Requires Magnet-shroom)
+
+[SPIKEROCK]
+Spikerock
+
+[SPIKEROCK_TOOLTIP]
+Pops several tires and hurts zombies that walk over it. (Requires Spikeweed)
+
+[COB_CANNON]
+Cob Cannon
+
+[COB_CANNON_TOOLTIP]
+Click to launch a lethal cob of corn.
+(Requires 2 Kernel-pults)
+
+[IMITATER]
+Imitater
+
+[IMITATER_TOOLTIP]
+Lets you bring two copies of one plant, each with its own refill timer. 
+
+[COFFEE_BEAN]
+Coffee Bean
+
+[COFFEE_BEAN_TOOLTIP]
+Wakes mushrooms that sleep during the day.
+
+[EXPLODE_O_NUT]
+Explode-o-nut
+
+[EXPLODE_O_NUT_TOOLTIP]
+Explodes when a zombie gets close.
+
+[GIANT_WALLNUT]
+Giant Wall-nut
+
+[SPROUT]
+Sprout
+
+[MARIGOLD_SPROUT]
+Marigold Sprout
+
+[ZOMBIE]
+Zombie
+
+[FLAG_ZOMBIE]
+Flag Zombie
+
+[CONEHEAD_ZOMBIE]
+Conehead Zombie
+
+[BUCKETHEAD_ZOMBIE]
+Buckethead Zombie
+
+[POLE_VAULTING_ZOMBIE]
+Pole Vaulting Zombie
+
+[NEWSPAPER_ZOMBIE]
+Newspaper Zombie
+
+[SCREEN_DOOR_ZOMBIE]
+Screen Door Zombie
+
+[FOOTBALL_ZOMBIE]
+Football Zombie
+
+[DANCING_ZOMBIE]
+Dancing Zombie
+
+[BACKUP_DANCER]
+Backup Dancer
+
+[DUCKY_TUBE_ZOMBIE]
+Ducky Tube Zombie
+
+[SNORKEL_ZOMBIE]
+Snorkel Zombie
+
+[ZOMBONI]
+Zomboni
+
+[ZOMBIE_BOBSLED_TEAM]
+Zombie Bobsled Team
+
+[DOLPHIN_RIDER_ZOMBIE]
+Dolphin Rider Zombie
+
+[JACK_IN_THE_BOX_ZOMBIE]
+Jack-in-the-Box Zombie
+
+[BALLOON_ZOMBIE]
+Balloon Zombie
+
+[DIGGER_ZOMBIE]
+Digger Zombie
+
+[POGO_ZOMBIE]
+Pogo Zombie
+
+[ZOMBIE_YETI]
+Zombie Yeti
+
+[BUNGEE_ZOMBIE]
+Bungee Zombie
+
+[LADDER_ZOMBIE]
+Ladder Zombie
+
+[CATAPULT_ZOMBIE]
+Catapult Zombie
+
+[GARGANTUAR]
+Gargantuar
+
+[REDEYED_GARGANTUAR]
+Giga-gargantuar
+
+[IMP]
+Imp
+
+[BOSS]
+Dr. Zomboss
+
+[DOG_WALKING_ZOMBIE]
+Dog Walker Zombie
+
+[DOG_ZOMBIE]
+Zombie Dog
+
+[PROPELLER_ZOMBIE]
+Propeller Zombie
+
+[PEASHOOTER_DESCRIPTION]
+Peashooter is your first line of defense.
+He fires peas at zombies.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}Entire lane ahead
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}How does one plant grow so fast and fire so
+many peas? “Hard work, dedication, and a balanced
+breakfast of sun, fiber, and carbon dioxide.”
+
+[SUNFLOWER_DESCRIPTION]
+Sunflower is your cash crop for extra sun.
+Plant as many as you can!
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}Makes 25 sun every 24s
+{SHORTLINE}
+{FLAVOR}
+Sunflower can't help dancing to the beat. What
+beat? The Earth's own jazz groove, of course.
+It keeps the planet awake, and only she hears it.
+
+[WALL_NUT_DESCRIPTION]
+Wall-nut's hard shell shields your other plants.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}4000
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}“People ask what it's like getting chewed on
+all day,” says Wall-nut. “With my lousy sense
+of touch, all I feel is a little tingle.
+It's basically a free back rub.”
+
+[CHERRY_BOMB_DESCRIPTION]
+Cherry Bomb blows up zombies in an area.
+It goes off on planting, so plant it next to them.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}1800
+{KEYWORD}Range: {STAT}1.5-tile radius around itself
+{KEYWORD}Special: {STAT}Instant activation
+{SHORTLINE}
+{FLAVOR}“We're gonna blow!” says Cherry One.
+“Up!” adds his big brother, Cherry Two.
+After a heated debate, they settle on “blow up.”
+
+[POTATO_MINE_DESCRIPTION]
+Potato Mine packs a punch once it's armed.
+Plant it in a zombie's path and it'll go off
+as soon as the zombie touches it.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}1800
+{KEYWORD}Range: {STAT}Its own tile
+{KEYWORD}Special: {STAT}Single use. Arms in 15s.
+{SHORTLINE}
+{FLAVOR}Some call Potato Mine lazy because he leaves
+everything until the last minute. He's too busy
+working on his investment strategy to care.
+
+[REPEATER_DESCRIPTION]
+The packet says 0 sun. Planting Repeater instantly
+deducts 500 sun, even if that puts you below zero,
+and plays his signature track.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}Doesn't attack zombies
+{KEYWORD}Special: {STAT}Instantly deducts 500 sun on
+planting. Your sun balance can go negative.
+{SHORTLINE}
+{FLAVOR}Repeater has retired from pea duty. Plant him
+and his one-plant concert starts right away.
+
+[SNOW_PEA_DESCRIPTION]
+Snow Pea fires three shots per burst, each dealing
+25 damage. The first burst is at normal speed.
+The second burst moves and fires at half speed.
+The two speeds alternate.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}25 × 3
+{KEYWORD}Range: {STAT}Entire lane ahead
+{KEYWORD}Special: {STAT}Slows one target to 1/2 speed
+for 15s
+{SHORTLINE}
+{FLAVOR}
+People call Snow Pea cold. They tell him to chill
+out, keep his cool, put his temper on ice. He just
+rolls his eyes. He's heard them all.
+
+[CHOMPER_DESCRIPTION]
+Chomper swallows a whole zombie in one bite.
+He's vulnerable while digesting it.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}40 to Gargantuars. Instantly
+kills zombies it can swallow.
+{KEYWORD}Range: {STAT}1.5 tiles ahead
+{KEYWORD}Special: {STAT}Takes 42s to digest
+{SHORTLINE}
+{FLAVOR}Chomper nearly landed a gig in Little Shop of
+Horrors, but his agent took too big a cut.
+Chomper took it in stride. “That's showbiz.”
+
+[PUFF_SHROOM_DESCRIPTION]
+Stray Dog Puff-shroom never attacks zombies on
+his own.
+{SHORTLINE}
+{KEYWORD}Special: {STAT}Plant 1 or 2 tiles ahead of
+Sunflower in the same lane to start a soccer match.
+{KEYWORD}Distance: {STAT}3 tiles. Regular Zombies only.
+{KEYWORD}Match: {STAT}When the second Regular Zombie
+joins, they swap heads and kick Sunflower away.
+They play for 45 seconds, then go their separate ways.
+{KEYWORD}Protection: {STAT}Other attacking plants
+can't hurt the zombies during the match.
+
+[SUN_SHROOM_DESCRIPTION]
+Sun-shroom starts out making small sun and
+produces regular sun once grown.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}Makes 15 sun every 24s. After
+growing up at 120s, makes 25 sun every 24s.
+{SHORTLINE}
+{FLAVOR}Sun-shroom hates sun. The second he makes any,
+he spits it out as fast as he can. Can't stand
+the stuff. Absolutely disgusting.
+
+[FUME_SHROOM_DESCRIPTION]
+Fume-shroom's fumes pass right through
+screen doors.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}All zombies up to 4 tiles ahead
+{KEYWORD}Special: {STAT}Piercing attack
+{SHORTLINE}
+{FLAVOR}“I had a dead-end job making yeast spores for
+a bakery,” says Fume-shroom. “Then Puff-shroom,
+bless him, told me I could spray zombies for a
+living. I feel like a whole new mushroom.”
+
+[GRAVE_BUSTER_DESCRIPTION]
+Grave Buster chomps up graves.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}Must be planted on a grave
+{SHORTLINE}
+{FLAVOR}Grave Buster may look scary, but he loves
+kittens and spends his free time volunteering
+at a zombie rehab center.
+“Just doing the right thing,” he says.
+
+[HYPNO_SHROOM_DESCRIPTION]
+A zombie that eats Hypno-shroom turns around
+and fights for you.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}One zombie
+{KEYWORD}Special: {STAT}Hypnotizes the zombie that eats
+it, making it fight for you.
+{SHORTLINE}
+{FLAVOR}“Zombies are our friends,” says Hypno-shroom.
+“They're terribly misunderstood and vital to
+the ecosystem. We really ought to help them
+learn to think like us.”
+
+[SCAREDY_SHROOM_DESCRIPTION]
+Scaredy-shroom shoots from afar and hides
+when zombies get close.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}Entire lane ahead
+{KEYWORD}Special: {STAT}Hides and stops firing when a
+zombie comes within about 1.5 tiles.
+{SHORTLINE}
+{FLAVOR}“Who's there?” whispers Scaredy-shroom, barely
+loud enough to hear. “Go away! I'm not seeing
+anyone. Unless... are you with the circus?”
+
+[ICE_SHROOM_DESCRIPTION]
+Ice-shroom briefly freezes zombies across
+the screen.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20
+{KEYWORD}Range: {STAT}All zombies on screen
+{KEYWORD}Special: {STAT}Freezes susceptible targets for
+4s and slows them for 15s.
+{SHORTLINE}
+{FLAVOR}Ice-shroom's frown comes from facial paralysis
+after a childhood injury. He's actually having
+a perfectly good day.
+
+[DOOM_SHROOM_DESCRIPTION]
+Doom-shroom blasts zombies over a wide area
+and leaves a crater where plants can't grow.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}1800
+{KEYWORD}Range: {STAT}About a 3.5-tile radius
+{KEYWORD}Special: {STAT}Leaves a crater on its tile
+that blocks planting for 180s.
+{SHORTLINE}
+{FLAVOR}“Lucky for you I'm on your side,” says
+Doom-shroom. “Name your worst fear.
+I'll blow it up. Piece of cake.”
+
+[LILY_PAD_DESCRIPTION]
+Lily Pad lets you grow land plants on water.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}Floats on water and supports
+other plants.
+{SHORTLINE}
+{FLAVOR}Lily Pad never complains or asks questions.
+Put a plant on his back and he won't say a
+word. A brilliant idea? A terrible secret?
+Whatever it is, Lily Pad keeps it to himself.
+
+[SQUASH_DESCRIPTION]
+Squash flattens the first zombie that gets close.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}1800
+{KEYWORD}Range: {STAT}Just behind it and about 1.5
+tiles straight ahead
+{KEYWORD}Special: {STAT}
+{SHORTLINE}
+{FLAVOR}“I'm ready!” Squash roars. “Let's go! Put me
+in! Nobody does it better! I'm your guy!
+Come on! What's the holdup? This is it!”
+
+[THREEPEATER_DESCRIPTION]
+Threepeater fires peas into three lanes at once.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}3 lanes: its own and the ones
+above and below
+{KEYWORD}Special: {STAT}
+{SHORTLINE}
+{FLAVOR}Threepeater likes books, chess, loafing in
+the park, and live shows, especially modern
+jazz. “I'm looking for my other half,” he says.
+His favorite number is 5.
+
+[TANGLE_KELP_DESCRIPTION]
+Tangle Kelp is an aquatic plant that pulls a
+nearby zombie underwater.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}Instant kill
+{KEYWORD}Range: {STAT}A short distance to either side
+{KEYWORD}Special: {STAT}Pulls 1 zombie underwater
+{SHORTLINE}
+{FLAVOR}“I'm completely invisible,” thinks Tangle Kelp.
+“I'm under the water. Nobody can see me.” His
+friends tell him they can see him just fine.
+Tangle Kelp stands by his theory.
+
+[JALAPENO_DESCRIPTION]
+Jalapeno torches enemies across an entire lane.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}1800
+{KEYWORD}Range: {STAT}Its entire lane
+{KEYWORD}Special: {STAT}Melts ice trails and cancels
+ice slowdown.
+{SHORTLINE}
+{FLAVOR}“Heh heh heh!” Jalapeno cackles. “I'm not going
+to blow just yet.” Soon, though. Oh, so soon.
+He knows it. He feels it. He's been waiting
+his whole life for this!
+
+[SPIKEWEED_DESCRIPTION]
+Spikeweed pops tires and hurts zombies that
+step on it.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1s
+{KEYWORD}Range: {STAT}Its own tile
+{KEYWORD}Special: {STAT}Pops tires
+{SHORTLINE}
+{FLAVOR}Spikeweed's a hockey fanatic. He's got season
+tickets in a suite, follows his favorite players,
+and helps clean the rink after every game.
+One little problem: he's scared of the puck.
+
+[TORCHWOOD_DESCRIPTION]
+Torchwood turns passing peas into fireballs
+that deal double damage.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}Ignites passing peas. Fireballs
+deal 40 damage, cancel ice slowdown, and deal
+13 splash damage to zombies behind the target.
+{KEYWORD}Special: {STAT}Clears fog in a small cross
+centered on itself.
+{SHORTLINE}
+{FLAVOR}Everyone loves Torchwood. He's honest, he's
+loyal, and he gives peas a little extra kick.
+He's got one secret: he can't read.
+
+[TALL_NUT_DESCRIPTION]
+Tall-nut is a heavy-duty wall that zombies
+can't vault over.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}8000
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}People ask whether Tall-nut and Wall-nut are
+rivals. Tall-nut lets out a deep laugh.
+“Rivals? We're pals. You know what Wall-nut
+did for me?” He trails off with a sly grin.
+
+[SEA_SHROOM_DESCRIPTION]
+Sea-shroom is an aquatic plant that fires
+short-range spores.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}3 tiles straight ahead
+{KEYWORD}Special: {STAT}Aquatic plant
+{SHORTLINE}
+{FLAVOR}Sea-shroom has never seen the sea. So far it
+only exists in his name and in stories he's
+heard. He's never found the time. One day,
+though, he'll see it with his own eyes.
+
+[PLANTERN_DESCRIPTION]
+Plantern lights up the lawn so you can see
+through the fog.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}7 × 5 tiles centered on itself
+{KEYWORD}Special: {STAT}Clears fog
+{SHORTLINE}
+{FLAVOR}Plantern doesn't have much use for science.
+Other plants eat light and give off oxygen.
+He eats darkness and gives off light. Ask how
+and he gets cagey. “I wouldn't call it magic.
+And dark powers? I... I've said enough.”
+
+[CACTUS_DESCRIPTION]
+Cactus fires piercing spikes at targets on
+the ground and in the air.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}Its own lane
+{KEYWORD}Special: {STAT}Pops balloons first
+{SHORTLINE}
+{FLAVOR}Cactus is prickly, sure, but under those spines
+she's a sweetheart. All she wants is a hug.
+Most folks can't manage one, and that's fine.
+She's been eyeing an armadillo. This could work.
+
+[BLOVER_DESCRIPTION]
+Blover blows away every Balloon Zombie and
+clears the fog.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}Entire screen
+{KEYWORD}Special: {STAT}Blows away all balloons and
+clears fog for 24s.
+{SHORTLINE}
+{FLAVOR}On his fifth birthday, Blover got a cake that
+practically sparkled. He made a wish, took a
+deep breath, and blew out just 60% of the candles.
+He's been training ever since.
+
+[SPLIT_PEA_DESCRIPTION]
+Split Pea shoots peas forward and backward.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}Front: 20 × 1 every 1.4s
+         Back: 20 × 2 every 1.4s
+{KEYWORD}Range: {STAT}Its own lane
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}“Yep, I'm a Gemini. Shocking, I know.
+Having two heads helps cover my lane. Well,
+one head and whatever that thing on my back is.”
+
+[STARFRUIT_DESCRIPTION]
+Starfruit fires little stars in five directions.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}20 × 1 every 1.4s
+{KEYWORD}Range: {STAT}Five directions
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}“Dude, my dentist said I had four cavities.
+I counted my teeth. I've got one. Four holes
+in one tooth? How does that even happen?”
+
+[PUMPKIN_DESCRIPTION]
+Pumpkin wraps other plants in a protective shell.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}4000
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}---
+{KEYWORD}Special: {STAT}---
+{SHORTLINE}
+{FLAVOR}Pumpkin hasn't heard from his cousin Renfield
+in a while. Big sports star. What sport was it?
+Peggle master, maybe? Something with bouncing
+balls and pegs. Pumpkin can't make heads or
+tails of it. He's just trying to do his job.
+
+[MAGNET_SHROOM_DESCRIPTION]
+Magnet-shroom pulls helmets and other metal
+gear off zombies.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}---
+{KEYWORD}Range: {STAT}3-tile radius around itself
+{KEYWORD}Special: {STAT}Strips metal gear from zombies
+{SHORTLINE}
+{FLAVOR}Magnetism is a mighty force. Mighty enough to
+scare Magnet-shroom sometimes. With great
+power comes great responsibility. He's still
+working out if he's up to it.
+
+[CABBAGE_PULT_DESCRIPTION]
+Cabbage-pult lobs cabbages at zombies.
+{SHORTLINE}
+{KEYWORD}Toughness: {STAT}300
+{KEYWORD}Damage: {STAT}40 × 1 every 2.9s
+{KEYWORD}Range: {STAT}Entire lane straight ahead
+{KEYWORD}Special: {STAT}Lobs over the roof slope
+{SHORTLINE}
+{FLAVOR}Cabbage-pult makes a living beaning zombies
+with cabbages. He's good at it, after all.
+He just can't figure out how the zombies got
+onto the roof in the first place.
+
+[FLOWER_POT_DESCRIPTION]
+Flower Pots let you plant on the roof.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Lets you plant on the roof.
+{SHORTLINE}
+{FLAVOR}"I'm a pot for planting. Yet I'm also a plant. HAS YOUR MIND EXPLODED YET?"
+
+[KERNEL_PULT_DESCRIPTION]
+Kernel-pult flings corn kernels and butter at zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} Butter: 40x1/2.9s (stuns 4s)
+Kernel: 20x1/2.9s
+{KEYWORD}Range:{STAT} Full lane ahead
+{KEYWORD}Special:{STAT} Lobbed shots ignore roof slope
+{SHORTLINE}
+{FLAVOR}Kernel-pult is the eldest of the Pult brothers. Of the three, he's the only one who remembers everyone else's birthdays, even if he never gets the dates right.
+
+[COFFEE_BEAN_DESCRIPTION]
+Use Coffee Beans to wake up sleeping mushrooms.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Plant on a sleeping mushroom to wake it up
+{SHORTLINE}
+{FLAVOR}"Hey guys! Hey! What's up? Who's there? Hey! Didja see that thing? What thing? Whoa. Lions!" Yep, Coffee Bean sure does get excited.
+
+[GARLIC_DESCRIPTION]
+Garlic diverts zombies into other lanes.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 400
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Forces any zombie that bites it to switch to an adjacent lane
+{SHORTLINE}
+{FLAVOR}Lane redirection isn't just Garlic's profession, it's his passion. He got his Doctorate in Redirection from the Brussels University. He can talk all day about lane vectors and repulse arrays. He even pushes things into the street at home. Somehow his wife puts up with it.
+
+[UMBRELLA_LEAF_DESCRIPTION]
+Umbrella Leaf protects nearby plants from bungees and catapults.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} Self and surrounding 8 tiles
+{KEYWORD}Special:{STAT} Protects nearby plants from Bungee and Catapult Zombies.
+{SHORTLINE}
+{FLAVOR}"SPROING!" says Umbrella Leaf. "Didja like that? I can do it again. SPROING! Whoa! That's me popping up to protect stuff around me. Yeah. Just like that. Exactamundo. Believe it."
+
+[MARIGOLD_DESCRIPTION]
+Marigold gives you silver and gold coins.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Produces a silver or gold coin every 24s
+{SHORTLINE}
+{FLAVOR}Marigold spends a lot of time deciding whether to spit out a silver coin or a gold one. She thinks about it, weighs the angles. She does solid research and keeps up with current publications. That's how winners stay ahead.
+
+[MELON_PULT_DESCRIPTION]
+Melon-pult does heavy damage to groups of zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 80x1/2.9s, plus 26 splash damage to nearby zombies
+{KEYWORD}Range:{STAT} Full lane ahead
+{KEYWORD}Special:{STAT} Lobbed shots ignore roof slope
+{SHORTLINE}
+{FLAVOR}There's no false modesty with Melon-pult. "I'm the hardest hitter on the lawn," he says. "I'm not bragging. Check my stats. You'll see."
+
+[GATLING_PEA_DESCRIPTION]
+Gatling Peas shoot four peas at a time.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 20x4/1.4s
+{KEYWORD}Range:{STAT} Full lane ahead
+{KEYWORD}Special:{STAT} Must be planted on a Repeater
+{SHORTLINE}
+{FLAVOR}Gatling Pea's parents were concerned when he announced his intention to join the military. "But honey, it's so dangerous!" they said in unison. Gatling Pea refused to budge. "Life is dangerous," he replied, eyes glinting with steely conviction.
+
+[TWIN_SUNFLOWER_DESCRIPTION]
+Twin Sunflowers give twice as much sun as a normal sunflower.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Produces 50 sun every 24s
+{KEYWORD}Special:{STAT} Must be planted on a Sunflower
+{SHORTLINE}
+{FLAVOR}It was a crazy night of forbidden science that brought Twin Sunflower into existence. Thunder crashed overhead, strange lights glowed, even the very wind seemed to hiss its anger. But to no avail. Twin Sunflower was alive, ALIVE!
+
+[GLOOM_SHROOM_DESCRIPTION]
+Gloom-shrooms release heavy fumes in an area around themselves.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 20x4/1.9s
+{KEYWORD}Range:{STAT} Surrounding 8 tiles
+{KEYWORD}Special:{STAT} Must be planted on a Fume-shroom
+{SHORTLINE}
+{FLAVOR}"I've always enjoyed releasing heavy fumes," says Gloom-shroom. "I know a lot of people aren't cool with that. They say it's rude or that it smells bad. All I can say is, would you rather have your brain eaten by zombies?"
+
+[CATTAIL_DESCRIPTION]
+Cattails can attack any lane and shoot down balloon zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 20x2/1.4s
+{KEYWORD}Range:{STAT} Full screen
+{KEYWORD}Special:{STAT} Must be planted on a Lily Pad
+Fires two homing spikes per attack (can hit different targets)
+Targets nearest zombie; prioritizes Balloon Zombies
+{SHORTLINE}
+{FLAVOR}"Woof!" says Cattail. "Woof woof woof! Does this confuse you? Do you expect me to say 'Meow' like a cat just because the word 'cat' is in my name and I also look like a cat? That's not how things work around here. I refuse to be pigeonholed."
+
+[WINTER_MELON_DESCRIPTION]
+Winter Melons do heavy damage and slow groups of zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 80x1/2.9s
+{KEYWORD}Range:{STAT} Full lane ahead
+{KEYWORD}Special:{STAT} Must be planted on a Melon-pult
+Deals 26 splash damage and chills groups of zombies.
+{SHORTLINE}
+{FLAVOR}Winter Melon tries to calm his nerves. He hears the zombies approach. Will he make it? Will anyone make it?
+
+[GOLD_MAGNET_DESCRIPTION]
+Gold Magnets collect coins and diamonds for you.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} Full screen
+{KEYWORD}Special:{STAT} Must be planted on a Magnet-shroom
+{SHORTLINE}
+{FLAVOR}"How did I end up here?" asks Gold Magnet. "I was on the fast track - corner office, full benefits, stock options. I was gonna be Vice President of North American Operations. Now I'm here, on this lawn, in serious danger of being eaten to death. Ooh! A coin!"
+
+[COB_CANNON_DESCRIPTION]
+Click on the Cob Cannon to launch deadly cobs of corn.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} 1800
+{KEYWORD}Range:{STAT} Manual aim; destroys zombies in target area
+{KEYWORD}Blast:{STAT} 1.5-tile radius around crosshair.
+{KEYWORD}Special:{STAT} Must be planted on 2 side-by-side Kernel-pults
+Reload time: 35s
+{SHORTLINE}
+{FLAVOR}What's the deal with Cob Cannon, anyway? He went to Harvard. He practices law in a prestigious New York firm. He can explode whole areas of zombies with a single corn launch. All this is common knowledge. But deep inside, what really makes him tick?
+
+[IMITATER_DESCRIPTION]
+Imitaters let you use two of the same plant during a level!
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300
+{KEYWORD}Damage:{STAT} ---
+{KEYWORD}Range:{STAT} ---
+{KEYWORD}Special:{STAT} Transforms in 3.2s
+Inherits all traits of the copied plant
+{FLAVOR}"I remember the Zombie Wars back in '76," says Imitater in a raspy, old-man's voice. "Back then, we didn't have all these fancy peashooters and jalapenos. All we had was guts. Guts and a spoon."
+
+[SPIKEROCK_DESCRIPTION]
+Spikerocks pop multiple tires and damage zombies that walk over them.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 450
+{KEYWORD}Damage:{STAT} 20x2/1s
+{KEYWORD}Range:{STAT} Its own tile
+{KEYWORD}Special:{STAT} Resists instant-kill crushes
+{KEYWORD}Special:{STAT} Must be planted on a Spikeweed
+Cannot be flattened instantly
+{FLAVOR}Spikerock just got back from a trip to Europe. He had a great time, met some wonderful people, really broadened his horizons. He never knew they made museums so big, or put so many paintings in them. That was a big surprise for him.
+
+[ZOMBIE_DESCRIPTION]
+Regular Garden-variety Zombie
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 270
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{SHORTLINE}
+{FLAVOR}This zombie loves brains. Can't get enough. Brains, brains, brains, day in and night out. Old and stinky brains? Rotten brains? Brains clearly past their prime? Doesn't matter. Regular zombie wants 'em.
+
+[FLAG_ZOMBIE_DESCRIPTION]
+Flag Zombie marks the arrival of a huge pile or "wave" of zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 270
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~3.7s/tile
+{SHORTLINE}
+{FLAVOR}Make no mistake, Flag Zombie loves brains. In fact, he loves them so much he also secretly loves flags. Maybe it's because flags also have brains painted on them. Hard to say.
+
+[CONEHEAD_ZOMBIE_DESCRIPTION]
+His traffic cone headpiece makes him tougher than normal zombies.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 370+270
+{KEYWORD}Armor:{STAT} Traffic Cone (Type I)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{SHORTLINE}
+{FLAVOR}Conehead Zombie shuffled mindlessly forward like every other zombie. But something made him stop, made him pick up a traffic cone and put it on his head. Oh yeah. He likes to party.
+
+[BUCKETHEAD_ZOMBIE_DESCRIPTION]
+His bucket hat makes him extremely resistant to damage.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 1100+270
+{KEYWORD}Armor:{STAT} Bucket (Type I)
+{KEYMETAL}Weakness:{METAL} Magnet-shroom
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{SHORTLINE}
+{FLAVOR}Buckethead Zombie always wore a bucket. Part of it was to assert his uniqueness in an uncaring world. Mostly he just forgot it was there in the first place.
+
+[POLE_VAULTING_ZOMBIE_DESCRIPTION]
+Pole Vaulting Zombie vaults with a pole.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 500
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~2.5s/tile before vault, ~4-7s/tile after
+{KEYWORD}Special:{STAT} Jumps the first plant he runs into
+{SHORTLINE}
+{FLAVOR}Some zombies take it further, aspire more, push themselves beyond the normal into greatness. That's Pole Vaulting Zombie right there. That is so him.
+
+[NEWSPAPER_ZOMBIE_DESCRIPTION]
+His newspaper provides limited defense.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 150+270
+{KEYWORD}Armor:{STAT} Newspaper (Type II)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile, 1.8s/tile after losing paper
+{SHORTLINE}
+{FLAVOR}Newspaper Zombie was *this* close to finishing his sudoku puzzle. No wonder he's freaking out.
+
+[SCREEN_DOOR_ZOMBIE_DESCRIPTION]
+His screen door is an effective shield.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 1100+270
+{KEYWORD}Armor:{STAT} Screen Door (Type II)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{KEYWORD}Weakness:{STAT} Fume-shroom{METAL} and Magnet-shroom{KEYWORD}
+{SHORTLINE}
+{FLAVOR}He got his screen door from the last inexpertly defended home he visited, after he ATE THE HOMEOWNER'S BRAINS.
+
+[FOOTBALL_ZOMBIE_DESCRIPTION]
+Football Zombie makes the big plays.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 1400+270
+{KEYWORD}Armor:{STAT} Helmet (Type I)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~2.5s/tile
+{KEYMETAL}Weakness:{METAL} Hypno-shroom, Magnet-shroom
+{SHORTLINE}
+{SHORTLINE}
+{FLAVOR}Football Zombie gives 110 percent whenever he's on the field. He's a team player who delivers both offensively and defensively. He has no idea what a football is.
+
+[DANCING_ZOMBIE_DESCRIPTION]
+Any resemblance between Dancing Zombie and persons living or dead is purely coincidental.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 500
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~1.2s/tile moonwalk, ~5.5s/tile after summoning
+{KEYWORD}Special:{STAT} Summons Backup Dancers
+{SHORTLINE}
+{FLAVOR}Dancing Zombie's latest album, "GrarrBRAINSarblarbl," is already rocketing up the undead charts.
+
+[BACKUP_DANCER_DESCRIPTION]
+These zombies appear in sets of four whenever Dancing Zombie rocks out.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 270
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~5.5s/tile
+{SHORTLINE}
+{FLAVOR}Backup Dancer Zombie spent six years perfecting his art at the Chewliard Performing Arts School in Zombie New York City.
+
+[DUCKY_TUBE_ZOMBIE_DESCRIPTION]
+The ducky tube allows this zombie to float on water.
+{KEYWORD}Toughness:{STAT} 270
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{AQUATIC}Appears only in pool levels
+{FLAVOR}It takes a certain kind of zombie to be a Ducky Tuber. Not every zombie can handle it. Some crack. They can't take it. They walk away and give up on brains forever.
+
+[SNORKEL_ZOMBIE_DESCRIPTION]
+Snorkel zombies can swim underwater.
+{KEYWORD}Toughness:{STAT} 270
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4s/tile
+{KEYWORD}Special:{STAT} Submerges to avoid attacks
+{AQUATIC}Appears only in pool levels
+{FLAVOR}Zombies don't breathe. They don't need air. So why does Snorkel Zombie need a snorkel to swim underwater?{KEYWORD}
+{FLAVOR}Answer: peer pressure.
+
+[ZOMBONI_DESCRIPTION]
+The Zomboni applies ice, steam and pressure to your plants.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 1350
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Special:{STAT} Crushes plants, leaves an ice trail
+{KEYWORD}Crush Damage:{STAT} 50 (instant kill)
+{KEYWORD}Speed:{STAT} ~3-8s/tile
+{SHORTLINE}
+{FLAVOR}Often mistaken for a zombie driving an ice machine, the Zomboni is a totally different life-form more closely related to a space ogre than a zombie.
+
+[ZOMBIE_BOBSLED_TEAM_DESCRIPTION]
+These zombies appear in teams of four.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 300+270x4
+{KEYWORD}Armor:{STAT} Bobsled (Type I)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~1.2s/tile sliding, ~4-7s/tile on foot
+{KEYWORD}Special:{STAT} Only appears on ice
+{SHORTLINE}
+{FLAVOR}Zombie Bobsled Team worked hard to get where they are. They live together, eat brains together and train together to become a cohesive zombie unit.
+
+[DOLPHIN_RIDER_ZOMBIE_DESCRIPTION]
+Dolphin Riders exploit weaknesses in your pool defense.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 500
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~0.8s/tile riding, ~4-7s/tile after jump
+{KEYWORD}Special:{STAT} Jumps over the first plant he runs into
+{KEYMETAL}Weakness:{METAL} Tall-nut
+{AQUATIC}Appears only in pool levels
+{SHORTLINE}
+{FLAVOR}The dolphin is also a zombie.
+
+[ZOMBIE_YETI_DESCRIPTION]
+A rare and curious creature.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 1350
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~5s/tile entering, ~2.1s/tile fleeing
+{KEYWORD}Special:{STAT} Runs away after a short while
+{SHORTLINE}
+{FLAVOR}Little is known about the Zombie Yeti other than his name, birth date, social security number, educational history, past work experience and sandwich preference (roast beef and Swiss).
+
+[JACK_IN_THE_BOX_ZOMBIE_DESCRIPTION]
+This zombie carries an explosive surprise.
+{KEYWORD}Toughness:{STAT} 500
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Special:{STAT} Jack-in-the-box explodes
+{KEYWORD}Damage:{STAT} 1800 (instant kill)
+{KEYWORD}Range:{STAT} 1.5-tile radius
+{KEYWORD}Speed:{STAT} ~2.2s/tile
+{FLAVOR}This zombie shivers, not because he's cold but because he's crazy.
+
+[BALLOON_ZOMBIE_DESCRIPTION]
+Balloon Zombie floats above the fray, immune to most attacks.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 20+270
+{KEYWORD}Armor:{STAT} Balloon (Type I)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Special:{STAT} Flying
+{KEYWORD}Speed:{STAT} ~2.5s/tile flying, ~4-7s/tile on foot
+{KEYWORD}Weakness:{STAT} Cactus, Blover, Cattail
+{SHORTLINE}
+{FLAVOR}Balloon Zombie really lucked out. The balloon thing really works and none of the other zombies have picked up on it.
+
+[DIGGER_ZOMBIE_DESCRIPTION]
+This zombie digs to bypass your defenses.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 100+270
+{KEYWORD}Armor:{STAT} Hard Hat (Type I)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~1.2s/tile digging, ~7s/tile surfaced
+{KEYWORD}Special:{STAT} Tunnels underground and appears on the left side of the lawn
+{KEYWORD}Weakness:{STAT} Split Pea{METAL} and Magnet-shroom{KEYWORD}
+{SHORTLINE}
+{FLAVOR}Digger Zombie spends three days a week getting his excavation permits in order.
+
+[POGO_ZOMBIE_DESCRIPTION]
+Pogo Zombie hops to bypass your defenses.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 500
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~1.9s/tile hopping, ~3.8s/tile walking
+{KEYWORD}Special:{STAT} Hops over plants
+{KEYMETAL}Weakness:{METAL} Magnet-shroom, Tall-nut
+{SHORTLINE}
+{FLAVOR}Sproing! Boing! Bounce! That's the sound of a powerful and effective zombie doing what he does best.
+
+[BUNGEE_ZOMBIE_DESCRIPTION]
+Bungee Zombie attacks from above.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 450
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Special:{STAT} Descends from the sky and steals a plant
+{SHORTLINE}
+{FLAVOR}Bungee Zombie loves to take risks. After all, what's the point of being dead if you don't live a little?
+
+[LADDER_ZOMBIE_DESCRIPTION]
+Ladder Zombie climbs over obstacles.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 500+500
+{KEYWORD}Armor:{STAT} Metal Ladder (Type II)
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~2s/tile with ladder, ~4-7s/tile without
+{KEYWORD}Weakness:{STAT} Fume-shroom{METAL} and Magnet-shroom{KEYWORD}
+{SHORTLINE}
+{FLAVOR}He picked the ladder up for $8.99.
+
+[CATAPULT_ZOMBIE_DESCRIPTION]
+Catapult Zombie operates heavy machinery.
+{KEYWORD}Toughness:{STAT} 850
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Special:{STAT} Lobs basketballs at your plants
+{KEYWORD}Speed:{STAT} ~2.5s/tile
+{KEYWORD}Crush Damage:{STAT} 50 (instant kill)
+{KEYWORD}Basketball Damage:{STAT} 75
+{KEYWORD}Target:{STAT} Leftmost non-spike plant in the lane
+{SHORTLINE}
+{FLAVOR}Of all the things Catapult Zombie could launch with his catapult, basketballs seemed like the best and most obvious choice.
+
+[GARGANTUAR_DESCRIPTION]
+Gargantuar is a gigantic zombie.
+{KEYWORD}Toughness:{STAT} 3000
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Smash Damage:{STAT} 50 (instant kill)
+{KEYWORD}Speed:{STAT} ~4-7s/tile
+{KEYWORD}Special:{STAT} Throws an Imp when below half health
+{FLAVOR}When Gargantuar walks, the earth trembles. When he moans, other zombies fall silent. He is the zombie other zombies dream they could be. But he still can't find a girlfriend.
+
+[IMP_DESCRIPTION]
+Imps are tiny zombies hurled by Gargantuar deep into your defenses.
+{KEYWORD}Toughness:{STAT} 270 (70 in I, Zombie)
+{KEYWORD}Armor:{STAT} ---
+{KEYWORD}Bite Damage:{STAT} 100/s
+{KEYWORD}Speed:{STAT} ~4-7s/tile (~1.9s/tile in I, Zombie)
+{KEYWORD}Throw Landing:{STAT} Ground: cols 2-4 from left
+Roof: cols 2-5 from left
+{FLAVOR}The Imp may be small, but he's wiry. He's proficient in zombie judo, zombie karate and zombie bare-knuckle brawling. He also plays the melodica.
+
+[BOSS_DESCRIPTION]
+Dr. Zomboss rules them all.
+{SHORTLINE}
+{KEYWORD}Toughness:{STAT} 40000 (60000 in Dr. Zomboss's Revenge)
+{KEYWORD}Attacks:{STAT} Deploys zombies,
+Ice/Fireball (full lane, instant kill) - counter with Jalapeno/Ice-shroom
+Van Throw (2x3 area, instant kill) - unblockable, crushes front plants
+{SHORTLINE}
+{FLAVOR}Edgar George Zomboss achieved his Doctorate in Thanatology in only two years. Quickly mastering thanatological technology, he built his fearsome Zombot and set about establishing absolute dominance of his local subdivision.
+
+[DOG_WALKING_ZOMBIE_DESCRIPTION]
+Dog Walking Zombie description
+
+[DOG_ZOMBIE_DESCRIPTION]
+Zombie Dog description
+
+[PROPELLER_ZOMBIE_DESCRIPTION]
+Propeller Zombie description
+
+[CRAZY_DAVE_201]
+Good evening, {PLAYER_NAME}.
+
+[CRAZY_DAVE_202]
+Those zombies just won't let up, will they?
+
+[CRAZY_DAVE_203]
+You'll notice that fighting zombies at night is different than in the day.
+
+[CRAZY_DAVE_204]
+First, you don't get any sun falling from the sky.
+
+[CRAZY_DAVE_205]
+You can still get sun from sunflowers though.
+
+[CRAZY_DAVE_206]
+And lucky for you, you got yourself some puff-shrooms.
+
+[CRAZY_DAVE_207]
+Plant plenty of those guys and you'll pull through.
+
+[CRAZY_DAVE_301]
+Hey, you found my car keys!
+
+[CRAZY_DAVE_302]
+You know what that means...
+
+[CRAZY_DAVE_303]
+Crazy Dave's Twiddydinkies is now open for business! {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_304]
+Look around! See if anything catches your eye! {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_401]
+Ever played Whack-a-Zombie?
+
+[CRAZY_DAVE_402]
+It's like whack-a-mole.
+
+[CRAZY_DAVE_403]
+You know those furry little critters
+that dig holes in your lawn?
+
+[CRAZY_DAVE_404]
+Yeah, like that. Only the moles
+are zombies.
+
+[CRAZY_DAVE_405]
+{SHOW_HAMMER}And you use a mallet instead of a shovel.
+
+[CRAZY_DAVE_406]
+And who's doing the whacking? YOU!{MOUTH_BIG_SMILE} {SCREAM}
+
+[CRAZY_DAVE_501]
+Looks like the zombies are giving up
+on your front yard.
+
+[CRAZY_DAVE_502]
+Now they wanna try your backyard.
+
+[CRAZY_DAVE_503]
+Big problem: you can't use your
+mushrooms!
+
+[CRAZY_DAVE_504]
+They sleep all day!
+
+[CRAZY_DAVE_505]
+Bunch of little party animals, huh?
+
+[CRAZY_DAVE_601]
+You found my magic gizmo!! {SCREAM2}
+
+[CRAZY_DAVE_602]
+{SHOW_MONEYBAG}I gotta have it! I'll give you $1000!
+
+[CRAZY_DAVE_603]
+Great! The gizmo's mine now! {SCREAM}
+
+[CRAZY_DAVE_604]
+Why'd I pay you so much
+for a gizmo?
+[CRAZY_DAVE_605] {SHAKE}
+Because I'm craaaazy!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_606]
+Come by my shop! I've got
+some new stuff in stock!
+
+[CRAZY_DAVE_701]
+Zombies have some funny ideas about
+attacking. Sometimes they go tiny.
+
+[CRAZY_DAVE_702]
+Tiny! What a bargain!
+
+[CRAZY_DAVE_703]
+Guard your shins! {SCREAM}
+
+[CRAZY_DAVE_801]
+You know, they used to call me
+‘Fog Man.’
+
+[CRAZY_DAVE_802]
+I'd hide in the fog, then jump out
+and scare the pants off people!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_803]
+Ah, those were the days. {MOUTH_SMALL_SMILE}
+
+[CRAZY_DAVE_1101]
+Why'd it get so dark all of a sudden?
+
+[CRAZY_DAVE_1102]
+Oh, that can't be good.
+
+[CRAZY_DAVE_1103]
+Well, good luck surviving the night!
+
+[CRAZY_DAVE_1201]
+Whoa! They even found a way
+onto your roof!
+
+[CRAZY_DAVE_1202]
+Gotta hand it to 'em. They're persistent.
+
+[CRAZY_DAVE_1203]
+With a roof that steep,
+you'll want Cabbage-pults.
+
+[CRAZY_DAVE_1204]
+Remember that and you'll be fine!
+
+[CRAZY_DAVE_1301]
+Nice Zen Garden, huh?
+
+[CRAZY_DAVE_1302]
+You can visit it any time
+from the main menu.
+
+[CRAZY_DAVE_1303]
+Enough gardening! Time to
+defend your house!
+
+[CRAZY_DAVE_1304]
+I gotta warn you...
+
+[CRAZY_DAVE_1305]
+You're gonna hate the next level.
+
+[CRAZY_DAVE_1306]
+Why? Because it's Bungee Zombie
+after Bungee Zombie.
+
+[CRAZY_DAVE_1307]
+I HATE those confounded Bungee Zombies!!!
+ {SCREAM2}
+
+[CRAZY_DAVE_1308]
+I hate 'em!
+
+[CRAZY_DAVE_1309]
+I hate 'em with a passion!
+
+[CRAZY_DAVE_1310]
+And I'm out for revenge!
+
+[CRAZY_DAVE_1311]
+Whoa! Here comes their
+elite squad!
+
+[CRAZY_DAVE_1401]
+Hey, you've collected
+{MONEY} in coins so far!
+
+[CRAZY_DAVE_1402]
+Save up {UPGRADE_COST}
+and I'll sell you something handy!
+
+[CRAZY_DAVE_1501]
+Hey! Want an extra
+seed slot?
+
+[CRAZY_DAVE_1502]
+For {UPGRADE_COST}, you can pick 7 plants
+per level instead of 6!
+
+[CRAZY_DAVE_1503]
+ {NO_CLICK}
+How's that sound?
+
+[CRAZY_DAVE_1510]
+Great! Save up {UPGRADE_COST}
+and I'll bump you up to 8 seed slots!
+
+[CRAZY_DAVE_1511]
+Hang on a sec...
+
+[CRAZY_DAVE_1520]
+You're no fun, pal!
+
+[CRAZY_DAVE_1551]
+Hey! Want another seed slot?
+
+[CRAZY_DAVE_1552]
+For {UPGRADE_COST}, you can pick 8 plants
+per level instead of 7!
+[CRAZY_DAVE_1553] {NO_CLICK}
+How's that sound?
+
+[CRAZY_DAVE_1560]
+Alright!
+
+[CRAZY_DAVE_1570]
+You're no fun, pal!
+
+[UPGRADE_DIALOG_BODY]
+Upgrade to {SLOTS} seed slots?
+
+[CRAZY_DAVE_1601]
+Buddy, those zombies just
+keep on coming!
+
+[CRAZY_DAVE_1602]
+This time, I'm picking some plants for you!
+
+[CRAZY_DAVE_1603]
+I pick... these three!
+
+[CRAZY_DAVE_1700]
+{NO_CLICK}I'll give you ${SELL_PRICE}0
+for your {PLANT_TYPE}!
+
+[CRAZY_DAVE_2000]
+{NO_SOUND}{NO_CLICK}Plant this on a Repeater
+to turn it into a Gatling Pea.
+That's 4 peas per volley!
+
+[CRAZY_DAVE_2001]
+{NO_SOUND}{NO_CLICK}Plant this on a Sunflower
+to turn it into a Twin Sunflower.
+It makes twice the sun!
+
+[CRAZY_DAVE_2002]
+{NO_SOUND}{NO_CLICK}Plant this on a Fume-shroom
+to turn it into a Gloom-shroom.
+It blasts nearby zombies in quick bursts!
+
+[CRAZY_DAVE_2003]
+{NO_SOUND}{NO_CLICK}Plant this on a Lily Pad
+to turn it into a Cattail. It can hit
+any lane and pop a Balloon Zombie's balloon!
+
+[CRAZY_DAVE_2004]
+{NO_SOUND}{NO_CLICK}Plant this on a Melon-pult
+to turn it into a Winter Melon.
+It hits hard and slows
+nearby zombies!
+
+[CRAZY_DAVE_2005]
+{NO_SOUND}{NO_CLICK}Plant this on a Magnet-shroom
+to turn it into a Gold Magnet.
+It scoops up coins and diamonds for you!
+
+[CRAZY_DAVE_2006]
+{NO_SOUND}{NO_CLICK}Plant this on a Spikeweed
+to turn it into a Spikerock.
+It does twice the damage and lasts a whole lot longer!
+
+[CRAZY_DAVE_2007]
+{NO_SOUND}{NO_CLICK}Plant this on a pair of Kernel-pults
+to make a Cob Cannon.
+Click the cannon to launch a deadly cob!
+
+[CRAZY_DAVE_2008]
+{NO_SOUND}{NO_CLICK}The Imitater lets you bring
+two seed packets for the same plant!
+
+[CRAZY_DAVE_2009]
+{NO_SOUND}{NO_CLICK}This extra lawn mower keeps
+a lane covered after its first
+mower has been used up!
+
+[CRAZY_DAVE_2010]
+{NO_SOUND}{NO_CLICK}This Marigold sprout goes in your
+Zen Garden. Raise it to maturity
+and it'll pay you back handsomely!
+
+[CRAZY_DAVE_2011]
+{NO_SOUND}{NO_CLICK}An extra seed slot lets you
+pick 7 plants per level!
+
+[CRAZY_DAVE_2012]
+{NO_SOUND}{NO_CLICK}An extra seed slot lets you
+pick 8 plants per level!
+
+[CRAZY_DAVE_2013]
+{NO_SOUND}{NO_CLICK}An extra seed slot lets you
+pick 9 plants per level!
+
+[CRAZY_DAVE_2014]
+{NO_SOUND}{NO_CLICK}An extra seed slot lets you
+pick 10 plants per level!
+
+[CRAZY_DAVE_2015]
+{NO_CLICK}Fancy doodads! Every one comes
+with its very own price tag!!
+
+[CRAZY_DAVE_2016]
+{NO_CLICK} {SCREAM}Come on down! I've gone craaaazy!!
+
+[CRAZY_DAVE_2017]
+{NO_CLICK}Our prices are unbelievably HIGH!!!
+
+[CRAZY_DAVE_2018]
+{NO_CLICK}I eat stuff off the ground.
+
+[CRAZY_DAVE_2019]
+{NO_SOUND}{NO_CLICK}The Gold Watering Can waters
+four potted plants at once.
+
+[CRAZY_DAVE_2020]
+{NO_SOUND}{NO_CLICK}Your Zen Garden plants need fertilizer!
+
+[CRAZY_DAVE_2021]
+{NO_SOUND}{NO_CLICK}This Phonograph plays music.
+Put on a record for your plants
+and they'll be happy all day!
+
+[CRAZY_DAVE_2022]
+{NO_SOUND}{NO_CLICK}Zen Garden plants need a spritz
+of bug spray now and then.
+It keeps 'em happy all day!
+
+[CRAZY_DAVE_2023]
+{NO_SOUND}{NO_CLICK}Use the Gardening Glove to move pots around!
+
+[CRAZY_DAVE_2024]
+{NO_SOUND}{NO_CLICK}You'll need this Wheelbarrow
+to move plants between gardens!
+
+[CRAZY_DAVE_2025]
+{NO_SOUND}{NO_CLICK}Stinky the Snail picks up coins
+in your Zen Garden for you!
+
+[CRAZY_DAVE_2026]
+{NO_SOUND}
+{NO_CLICK}Get a Pool Cleaner
+to beef up your pool defenses!
+
+[CRAZY_DAVE_2027]
+{NO_SOUND}{NO_CLICK}Get a Roof Cleaner
+to beef up your roof defenses!
+
+[CRAZY_DAVE_2028]
+{NO_SOUND}{NO_CLICK}This Rake buries the first zombie!
+
+[CRAZY_DAVE_2029]
+{NO_SOUND}{NO_CLICK}Raise aquatic plants in the Aquarium Garden!
+
+[CRAZY_DAVE_2030]
+{NO_SOUND}{NO_CLICK}Grow the Tree of Wisdom tall enough
+and it'll spill some zombie secrets!
+
+[CRAZY_DAVE_2031]
+{NO_SOUND}{NO_CLICK}Feed your Tree of Wisdom some Tree Food
+and watch it grow big and tall!
+
+[CRAZY_DAVE_2032]
+{NO_SOUND}{NO_CLICK}Raise night plants in the Mushroom Garden!
+
+[CRAZY_DAVE_2033]
+{NO_SOUND}{NO_CLICK}Wall-nut First Aid lets you plant a
+fresh Wall-nut over a damaged one.
+Works on Tall-nuts and Pumpkins too!
+
+[CRAZY_DAVE_2034]
+{NO_SOUND}{NO_CLICK}Beat more levels to get more
+plants and meet more kinds
+of zombies!
+
+[CRAZY_DAVE_2100]
+Hey, look at that! You found
+a watering can!
+
+[CRAZY_DAVE_2101]
+You've earned the highest honor
+I can bestow: the Zen Garden!
+
+[CRAZY_DAVE_2102]
+Hey, I'll even throw in two sprouts
+to get you started!
+
+[CRAZY_DAVE_2103]
+Raise 'em to maturity
+and they'll pay you back!
+
+[CRAZY_DAVE_2104]
+Have fun!
+
+[CRAZY_DAVE_2200]
+The zombies asked me to help them
+practice breaking into houses.
+
+[CRAZY_DAVE_2201]
+I said sure, as long as
+no plants get hurt.
+
+[CRAZY_DAVE_2202]
+So I set up cardboard plants
+on your lawn.
+
+[CRAZY_DAVE_2203]
+Have fun!
+
+[CRAZY_DAVE_2300]
+Uh-oh. He's here.
+
+[CRAZY_DAVE_2301]
+You'd better get ready.
+
+[CRAZY_DAVE_2302]
+This is gonna be one heck of a fight!
+
+[CRAZY_DAVE_2303]
+Listen up! I know where
+he's vulnerable...
+
+[CRAZY_DAVE_2304]
+Go for his pancreas!
+
+[CRAZY_DAVE_2305]
+Oh, wait. That was the other guy...
+
+[CRAZY_DAVE_2306]
+You gotta... uh... kick him in the...
+
+[CRAZY_DAVE_2307]
+Hmm...
+
+[CRAZY_DAVE_2308]
+You have to press up, up, down, down, left, right...
+
+[CRAZY_DAVE_2309]
+Uh...
+
+[CRAZY_DAVE_2310]
+Wait, I remember! It's...{MOUTH_SMALL_OH}
+
+[CRAZY_DAVE_2400]
+Howdy, neighbor!
+
+[CRAZY_DAVE_2401]
+My name's Crazy Dave.
+
+[CRAZY_DAVE_2402]
+But you can just call me Crazy Dave.
+
+[CRAZY_DAVE_2403]
+Listen up. I've got a surprise for you.
+
+[CRAZY_DAVE_2404]
+First, you've gotta clear off
+your lawn.
+
+[CRAZY_DAVE_2405]
+Use your shovel to dig up those plants!
+
+[CRAZY_DAVE_2406]
+Start digging!{MOUTH_SMALL_OH} {SCREAM}
+
+[CRAZY_DAVE_2410]
+Nice work! Now for that
+surprise...
+
+[CRAZY_DAVE_2411]
+We're going bowling!{MOUTH_SMALL_SMILE}
+[CRAZY_DAVE_2412] {SHOW_WALLNUT}
+Here, catch this Wall-nut!
+
+[CRAZY_DAVE_2413]
+Why am I giving you a nut?{MOUTH_SMALL_OH}
+[CRAZY_DAVE_2414] {SHAKE}
+Because I'm craaaazy!!!!!{MOUTH_BIG_SMILE}
+
+[CRAZY_DAVE_2415]
+Go on! Bring me back a trophy!{MOUTH_BIG_SMILE}
+ {SCREAM}
+
+[CRAZY_DAVE_2500]
+My buddy Flexo-Karst Harvey
+and I used to smash vases
+when we got bored.
+
+[CRAZY_DAVE_2501]
+Harvey's out of town, so you're
+with me, Harvey Number Two!
+
+[CRAZY_DAVE_2502]
+Smash 'em however you like,
+Harvey! {SCREAM}
+
+[CRAZY_DAVE_2600]
+Welcome to the Zen Garden aisle
+of my shop!
+
+[CRAZY_DAVE_2601]
+{SHOW_FERTILIZER}I'll throw in some fertilizer!
+
+[CRAZY_DAVE_2602]
+Look around and see if anything
+catches your eye!
+
+[CRAZY_DAVE_2700]
+Buddy, you smashed every last vase.
+Nice work!
+
+[CRAZY_DAVE_2701]
+Smash those old pots the way I
+smack my shovel against my rump!
+
+[CRAZY_DAVE_2702]
+Here, I'll set out some more vases.
+
+[CRAZY_DAVE_2703]
+Easy now. Don't smash 'em too fast.
+
+[CRAZY_DAVE_2704]
+You'll let out more zombies than
+you can handle. Ha!
+
+[CRAZY_DAVE_2800]
+Nice!
+
+[CRAZY_DAVE_2801]
+That should be the last batch.
+
+[CRAZY_DAVE_2802]
+Smash these and you're
+all done!
+
+[CRAZY_DAVE_3000]
+That's Vasebreaker!
+
+[CRAZY_DAVE_3001]
+Some of these levels are tough.
+
+[CRAZY_DAVE_3002]
+Good luck!
+
+[CRAZY_DAVE_3100]
+Hey, neighbor! I've got new stuff
+for sale!
+
+[CRAZY_DAVE_3200]
+{SHOW_TREE_FOOD}Hey, {PLAYER_NAME}! Here's your Tree of Wisdom!
+Have some Tree Food to get started.
+
+[CRAZY_DAVE_3300]
+{TIME_275}End of the road, buddy!{DELAY_50}
+
+[CRAZY_DAVE_3301]
+{TIME_275}Ah, you knew this talk was coming.{DELAY_50}
+
+[CRAZY_DAVE_3302]
+{TIME_325} Want more? Go grab yourself
+the full game.{DELAY_50}
+
+[CRAZY_DAVE_3303]
+{TIME_275}Yep, I'll be down there with...
+the tree roots...{DELAY_50}
+
+[CRAZY_DAVE_3304]
+{TIME_325}Get the full game and I'll give you
+more plants!{DELAY_25}
+
+[CRAZY_DAVE_3305]
+{TIME_175}{SCREAM}{HANDING}Like this one!{DELAY_50}
+
+[CRAZY_DAVE_3306]
+{TIME_175}{SCREAM}{HANDING}And this one!{DELAY_50}
+
+[CRAZY_DAVE_3307]
+{TIME_275}{HANDING}I'll even throw this one in later!{DELAY_50}
+
+[CRAZY_DAVE_3308]
+{TIME_125}{SHORT_SOUND}{HANDING}Why?{DELAY_50}
+
+[CRAZY_DAVE_3309]
+{TIME_225}{SHAKE}Because I'm CRA-ZY!!!!{MOUTH_BIG_SMILE}{DELAY_150}
+
+[CRAZY_DAVE_3310]
+{TIME_150}And hey...{DELAY_50}
+
+[CRAZY_DAVE_3311]
+{TIME_175}Want some action?{DELAY_50}
+
+[CRAZY_DAVE_3312]
+{TIME_200}{SCREAM}I'll give you more battles!{DELAY_300}
+
+[CRAZY_DAVE_3313]
+{TIME_300}{SCREAM2}25 more levels of battling!{DELAY_300}
+
+[CRAZY_DAVE_3314]
+{TIME_300}{SCREAM}40 minigames & puzzles!{DELAY_50}
+
+[CRAZY_DAVE_3315]
+{TIME_200}Great terra cotta!!!{DELAY_100}
+
+[CRAZY_DAVE_3316]
+{TIME_300}{SCREAM2}That'll blow your brains to Mars
+and back!{DELAY_300}
+
+[CRAZY_DAVE_3317]
+{TIME_150}Uh, what are you waiting for?
+
+[CRAZY_DAVE_3400]
+{NO_CLICK}Wall-nut first aid is easy.
+Plant a fresh Wall-nut right on top
+of the damaged one!
+
+[MENU_BUTTON]
+Menu
+
+[ADVICE_MORE_ZOMBIES]
+More zombies are coming!
+
+[ADVICE_MORE_SCARY_POTS]
+More vases incoming!
+Current streak: {STREAK}
+
+[ADVICE_SCARY_POTTER_TUTORIAL]
+Temp worker Dave put more vases on the lawn!
+{STREAK} after five waves.
+
+[ADVICE_3_IN_A_ROW]
+More vases incoming!
+{STREAK} after three waves.
+
+[LONGEST_STREAK]
+Best streak: {STREAK}
+
+[ADVICE_MORE_IZOMBIE]
+Nice work!
+Current streak: {STREAK}
+
+[ADVICE_CLICK_ON_SUN]
+Click falling sun to collect it!
+
+[ADVICE_GRAVEBUSTERS_ON_GRAVES]
+Grave Busters only go on graves.
+
+[ADVICE_LILYPAD_ON_WATER]
+Lily Pads only go in water.
+
+[ADVICE_TANGLEKELP_ON_WATER]
+Tangle Kelp only goes in water.
+
+[ADVICE_SEASHROOM_ON_WATER]
+Sea-shrooms only go in water.
+
+[ADVICE_POTATO_MINE_ON_LILY]
+Potato plants can't go on Lily Pads.
+
+[ADVICE_NOT_PASSED_LINE]
+Bowl Wall-nuts from left of the red line.
+
+[ADVICE_I_ZOMBIE_NOT_PASSED_LINE]
+Place zombies to the right of the line.
+
+[ADVICE_I_ZOMBIE_LEFT_OF_LINE]
+Place Bungee Zombies to the left of the line.
+
+[ADVICE_ONLY_ON_REPEATERS]
+Only plants on Repeaters.
+
+[ADVICE_ONLY_ON_MELONPULT]
+Only plants on Melon-pults.
+
+[ADVICE_ONLY_ON_SUNFLOWER]
+Only plants on Sunflowers.
+
+[ADVICE_ONLY_ON_SPIKEWEED]
+Only plants on Spikeweeds.
+
+[ADVICE_ONLY_ON_KERNELPULT]
+Needs a pair of Kernel-pults.
+
+[ADVICE_ONLY_ON_MAGNETSHROOM]
+Only plants on Magnet-shrooms.
+
+[ADVICE_ONLY_ON_FUMESHROOM]
+Only plants on Fume-shrooms.
+
+[ADVICE_ONLY_ON_LILYPAD]
+Only plants on Lily Pads.
+
+[ADVICE_WRONG_ART_TYPE]
+Plant a {SEED} there.
+
+[ADVICE_PLANT_NEED_POT1]
+Plant only in Flower Pots.
+
+[ADVICE_PLANT_NEED_POT2]
+Place a Flower Pot first.
+
+[ADVICE_PLANT_NOT_ON_GRAVE]
+You can't plant on a grave.
+
+[ADVICE_PLANT_NOT_ON_CRATER]
+You can't plant in a crater.
+
+[ADVICE_CANT_PLANT_THERE]
+You can't plant there.
+
+[ADVICE_PLANT_NOT_ON_WATER]
+Place a Lily Pad first.
+
+[ADVICE_PLANTING_NEED_SLEEPING]
+Coffee Beans only go on sleeping mushrooms.
+
+[ADVICE_PLANTING_NEEDS_GROUND]
+Spikeweeds need solid ground.
+
+[ADVICE_MORE_SUNFLOWERS]
+More Sunflowers mean more plants, faster!
+
+[ADVICE_SHOVEL_REFRESH]
+Shovel still recharging.
+
+[ADVICE_HUGE_WAVE]
+
+
+[ADVICE_CLICK_PEASHOOTER]
+Click the Peashooter packet to plant another!
+
+[ADVICE_PLANT_SUNFLOWER1]
+Sunflowers are essential!
+
+[ADVICE_PLANT_SUNFLOWER2]
+Plant at least three Sunflowers!
+
+[ADVICE_PLANT_SUNFLOWER3]
+Plant at least three Sunflowers to survive the zombie attack!
+
+[ADVICE_PLANT_SUNFLOWER4]
+Plant at least three Sunflowers!
+
+[ADVICE_PLANT_SUNFLOWER5]
+Plant Sunflowers to improve your odds against the zombies!
+
+[ADVICE_CLICK_SEED_PACKET]
+Click to pick up the seed packet!
+
+[ADVICE_ENOUGH_SUN]
+Great! You've got enough sun to plant!
+
+[ADVICE_CLICK_ON_GRASS]
+Click the lawn to plant your seed!
+
+[ADVICE_PLANTED_PEASHOOTER]
+Nicely done!
+
+[ADVICE_ZOMBIE_ONSLAUGHT]
+Keep the zombies away from your house!
+
+[ADVICE_CLICK_SHOVEL]
+Click to pick up the shovel!
+
+[ADVICE_CLICK_PLANT]
+Click a plant to dig it up!
+
+[ADVICE_KEEP_DIGGING]
+Keep digging until the lawn is clear!
+
+[ADVICE_SURVIVE_FLAGS]
+Can you survive {FLAGS} waves?
+
+[ADVICE_SURVIVE_ENDLESS]
+How many waves can you hold off?
+
+[ADVICE_FILL_IN_WALLNUTS]
+Fill the outlined tiles with Wall-nuts!
+
+[ADVICE_FILL_IN_SPACES]
+Fill all the outlined tiles!
+
+[ADVICE_FILL_IN_STARFRUIT]
+Fill the outlined tiles with Starfruit!
+
+[ADVICE_BEGHOULED_DRAG_TO_MATCH_3]
+Click and drag to match 3 plants.
+
+[ADVICE_BEGHOULED_TWIST_TO_MATCH_3]
+Click to twist and match 3 plants.
+
+[ADVICE_BEGHOULED_MATCH_3]
+Make {SCORE} matches to win.
+
+[ADVICE_BEGHOULED_NO_MOVES]
+No matches left!
+
+[ADVICE_BEGHOULED_USE_CRATER_1]
+A zombie ate one of your plants!
+
+[ADVICE_BEGHOULED_USE_CRATER_2]
+Spend sun to fill the crater!
+
+[ADVICE_BEGHOULED_SAVE_SUN]
+Save up sun to upgrade your plants!
+
+[ADVICE_SLOT_MACHINE_PULL]
+Pull the lever for new seeds!
+
+[ADVICE_SLOT_MACHINE_SPIN_AGAIN]
+Spin again!
+
+[ADVICE_SLOT_MACHINE_COLLECT_SUN]
+Collect {SCORE} sun to win.
+
+[SLOT_MACHINE_PULL_TOOLTIP]
+Spin for 25 sun
+
+[ADVICE_SLOT_MACHINE_3_OF_A_KIND]
+3 of a kind! 3 free plants!
+
+[ADVICE_SLOT_MACHINE_2_OF_A_KIND]
+2 of a kind! Free plant!
+
+[ADVICE_SLOT_MACHINE_2_SUNS]
+2 of a kind! Bonus sun!
+
+[ADVICE_SLOT_MACHINE_2_DIAMONDS]
+Two of a kind! A diamond!
+
+[ADVICE_SLOT_MACHINE_SUN_JACKPOT]
+Sun jackpot!
+
+[ADVICE_SLOT_MACHINE_DIAMOND_JACKPOT]
+Diamond jackpot!
+
+[SLOT_MACHINE_SUN_TOOLTIP]
+Sun
+
+[SLOT_MACHINE_DIAMOND_TOOLTIP]
+Diamond
+
+[ADVICE_BUNGEES_INCOMING]
+Bungee Zombies incoming!
+
+[ADVICE_CLICKED_ON_SUN]
+Keep collecting sun! You'll need it to plant more!
+
+[ADVICE_CLICKED_ON_COIN]
+Save your coins for cool stuff!
+
+[ADVICE_SEED_REFRESH]
+That seed packet is still recharging.
+
+[ADVICE_CANT_AFFORD_PLANT]
+You need more sun for that!
+
+[ADVICE_PLANT_NEEDS_REPEATER]
+Plant a Repeater first!
+
+[ADVICE_PLANT_NEEDS_MELONPULT]
+Plant a Melon-pult first!
+
+[ADVICE_PLANT_NEEDS_SUNFLOWER]
+Plant a Sunflower first!
+
+[ADVICE_PLANT_NEEDS_SPIKEWEED]
+Plant a Spikeweed first!
+
+[ADVICE_PLANT_NEEDS_KERNELPULT]
+Plant a pair of Kernel-pults first!
+
+[ADVICE_PLANT_NEEDS_MAGNETSHROOM]
+Plant a Magnet-shroom first!
+
+[ADVICE_PLANT_NEEDS_FUMESHROOM]
+Plant a Fume-shroom first!
+
+[ADVICE_PLANT_NEEDS_LILYPAD]
+Place a Lily Pad first!
+
+[PLAYERS_HOUSE]
+{PLAYER}'s House
+
+[PLAYERS_BACKYARD]
+{PLAYER}'s Backyard
+
+[PLAYERS_ROOF]
+{PLAYER}'s Roof
+
+[ADVICE_PORTAL_RELOCATING]
+Moving portals...
+
+[ZEN_SELL_HEADER]
+Sell plant?
+
+[ZEN_SELL_LINES]
+Sell this plant to Crazy Dave?
+
+[DIALOG_WARNING]
+Warning
+
+[DIALOG_ZEN_GARDEN_FULL]
+Uh-oh! Your garden is packed!
+
+[DIALOG_BUTTON_OK]
+OK
+
+[DIALOG_BUTTON_CANCEL]
+Cancel
+
+[DIALOG_BUTTON_YES]
+Yes
+
+[DIALOG_BUTTON_NO]
+No
+
+[NEW_PLANT]
+You got a new plant!
+
+[NEXT_LEVEL_BUTTON]
+Next Level!
+
+[CONTINUE_BUTTON]
+Continue
+
+[VIEW_ALMANAC_BUTTON]
+View Almanac
+
+[MAIN_MENU_BUTTON]
+Main Menu
+
+[AWARD_MAIN_MENU_BUTTON]
+Main Menu
+
+[REPICK_BUTTON]
+Pick Again
+
+[SHOVEL]
+Shovel
+
+[GOT_SHOVEL]
+You got a shovel!
+
+[SHOVEL_DESCRIPTION]
+Dig up a plant to make room for another.
+
+[FOUND_NOTE]
+You found a note:
+
+[SUBURBAN_ALMANAC]
+Suburban Almanac
+
+[FOUND_SUBURBAN_ALMANAC]
+You found the Suburban Almanac!
+
+[SUBURBAN_ALMANAC_DESCRIPTION]
+Catalogs every plant and zombie you meet.
+
+[KEYS]
+Crazy Dave's Car Keys
+
+[FOUND_KEYS]
+You found Crazy Dave's car keys!
+
+[KEYS_DESCRIPTION]
+You can now visit Crazy Dave's shop!
+
+[VASE]
+Mystery Vase
+
+[FOUND_VASE]
+You found a mystery vase!
+
+[VASE_DESCRIPTION]
+You can now play Vasebreaker!
+
+[WATERING_CAN]
+Watering Can
+
+[FOUND_WATERING_CAN]
+You found a watering can!
+
+[WATERING_CAN_DESCRIPTION]
+You can now visit the Zen Garden!
+
+[TACO]
+Taco
+
+[FOUND_TACO]
+You found a taco!
+
+[TACO_DESCRIPTION]
+What are you going to do with that taco?
+
+[WATERING_CAN_TOOLTIP]
+Water plants
+
+[FERTILIZER_TOOLTIP]
+Fertilize
+
+[TREE_FERTILIZER_TOOLTIP]
+Feed the tree
+
+[BUG_SPRAY_TOOLTIP]
+Bug spray
+
+[PHONOGRAPH_TOOLTIP]
+Play music
+
+[CHOCOLATE_TOOLTIP]
+Chocolate
+
+[GLOVE_TOOLTIP]
+Move a plant
+
+[MONEY_SIGN_TOOLTIP]
+Sell a plant
+
+[WHEELBARROW_TOOLTIP]
+Transport plants
+
+[NEXT_GARDEN_TOOLTIP]
+Visit another garden
+
+[SHOVEL_TOOLTIP]
+Dig up a plant
+
+[BEGHOULED_REPEATER_UPGRADE_TOOLTIP]
+Upgrade all Peashooters to Repeaters
+
+[BEGHOULED_FUMESHROOM_UPGRADE_TOOLTIP]
+Upgrade all Puff-shrooms to Fume-shrooms
+
+[BEGHOULED_TALLNUT_UPGRADE_TOOLTIP]
+Upgrade all Wall-nuts to Tall-nuts
+
+[BEGHOULED_SHUFFLE_TOOLTIP]
+Drag plants
+
+[BEGHOULED_CRATER_TOOLTIP]
+Fill a crater
+
+[BEGHOULED_SEED_ALREADY_PURCHASED]
+Already purchased
+
+[BEGHOULED_NO_CRATERS]
+No craters to fill
+
+[FREE_PLANTING_CHEAT]
+Cheat: Free Planting
+
+[WAITING_FOR_SEED]
+Recharging...
+
+[NOT_ENOUGH_SUN]
+Not enough sun
+
+[REQUIRES_REPEATER]
+Needs a Repeater
+
+[REQUIRES_MELONPULT]
+Needs a Melon-pult
+
+[REQUIRES_SUNFLOWER]
+Needs a Sunflower
+
+[REQUIRES_SPIKEWEED]
+Needs a Spikeweed
+
+[REQUIRES_KERNELPULTS]
+Needs a pair of Kernel-pults
+
+[REQUIRES_MAGNETSHROOM]
+Needs a Magnet-shroom
+
+[REQUIRES_FUMESHROOM]
+Needs a Fume-shroom
+
+[REQUIRES_LILY_PAD]
+Needs a Lily Pad
+
+[WAITING_TO_REFRESH]
+Recharging
+
+[CLICK_TO_VIEW]
+Click to view
+
+[LETS_ROCK_BUTTON]
+Let's Rock!
+
+[VIEW_LAWN]
+View Lawn
+
+[ALMANAC_BUTTON]
+Almanac
+
+[SHOP_BUTTON]
+Shop
+
+[CLOSE_BUTTON]
+Close
+
+[ALMANAC_INDEX]
+Almanac Index
+
+[VIEW_PLANTS]
+View Plants
+
+[VIEW_ZOMBIES]
+View Zombies
+
+[BACK_TO_MENU]
+Back to Menu
+
+[ROLL_CREDITS]
+Roll Credits
+
+[PAGE_X]
+Page {PAGE}
+
+[RESTART_BUTTON]
+Restart
+
+[NEW_GAME_BUTTON]
+New Game
+
+[LEAVE_BUTTON]
+Leave
+
+[QUIT_BUTTON]
+Quit Game
+
+[QUIT_MESSAGE]
+Are you sure you want to quit?
+
+[QUIT_HEADER]
+Quit
+
+[AWW_YEAH_BUTTON]
+Aww Yeah!
+
+[NAH_BUTTON]
+Nah!
+
+[MORE_SEEDS_HEADER]
+More Seeds?
+
+[MORE_SEEDS_BODY]
+Want to plant more kinds of seeds?
+
+[STORE_NEXT_LEVEL_BUTTON]
+Next Level
+
+[STORE_MAIN_MENU_BUTTON]
+Main Menu
+
+[STORE_BACK_TO_GAME]
+Back
+
+[STORE_BACK_TO_ZEN]
+Back
+
+[SEED_CHOOSER_UPGRADE_WARNING]
+Use {UPGRADE_TO} without {UPGRADE_FROM}?
+
+[SEED_CHOOSER_SEEING_STARS_WARNING]
+Start without Starfruit?
+
+[SEED_CHOOSER_LILY_WARNING]
+Start without Lily Pads?
+
+[SEED_CHOOSER_ART_WALLNUT_WARNING]
+Start without Wall-nuts?
+
+[SEED_CHOOSER_ART_2_WARNING]
+Start without Starfruit, Umbrella Leaves, or Wall-nuts?
+
+[SEED_CHOOSER_FLYER_WARNING]
+You have no plants that can take out Balloon Zombies. Continue?
+
+[SEED_CHOOSER_SUN_WARNING]
+You have no sun-producing plants. Continue?
+
+[SEED_CHOOSER_NIGHT_SUN_WARNING]
+You'll need more Sunflowers at night than by day. Start without them?
+
+[SEED_CHOOSER_PUFFSHROOM_WARNING]
+This level is tough without Puff-shrooms. Start anyway?
+
+[SEED_CHOOSER_POOL_WARNING]
+Start without any aquatic plants?
+
+[SEED_CHOOSER_ROOF_WARNING]
+Start without Flower Pots?
+
+[ADVICE_ALMOST_THERE]
+Almost there!
+
+[ADVICE_BEGHOULED_ALMOST_THERE]
+Just 5 more matches!
+
+[ZOMBIQUARIUM_SNORKEL_TOOLTIP]
+Buy a Snorkel Zombie
+
+[ZOMBIQUARIUM_TROPHY_TOOLTIP]
+Buy the trophy
+
+[ADVICE_ZOMBIQUARIUM_CLICK_TO_FEED]
+Click the tank to feed the zombies.
+
+[ADVICE_ZOMBIQUARIUM_COLLECT_SUN]
+Collect {SCORE} sun to win.
+
+[ZOMBIQUARIUM_DEATH_MESSAGE]
+All your pet zombies are dead!
+
+[I_ZOMBIE_DEATH_MESSAGE]
+You lost all your zombies!
+
+[ADVICE_ZOMBIQUARIUM_CLICK_TROPHY]
+Click the trophy to finish the level!
+
+[ADVICE_ZOMBIQUARIUM_BUY_SNORKEL]
+Click to buy more Snorkel Zombies!
+
+[TRY_AGAIN]
+Try Again
+
+[ONE_FLAG]
+1 flag
+
+[COUNT_FLAGS]
+{COUNT} flags
+
+[SURVIVAL_DEATH_MESSAGE]
+You survived {FLAGS}. Now meet your gruesome zombie doom!!!
+
+[ENDLESS_PUZZLE_DEATH_MESSAGE]
+You cleared {STREAK} levels in a row.
+
+[ENDLESS_STREAK]
+Streak: {STREAK}
+
+[LEVEL]
+Level
+
+[GAME_OVER]
+Game Over
+
+[PICK_AREA]
+Survival
+
+[PICK_CHALLENGE]
+Minigames
+
+[ONE_MORE_CHALLENGE_TOOLTIP]
+Beat 1 more minigame to unlock
+
+[ONE_MORE_SCARY_POTTER_TOOLTIP]
+Earn 1 more Vasebreaker trophy to unlock
+
+[ONE_MORE_IZOMBIE_TOOLTIP]
+Earn 1 more I, Zombie trophy to unlock
+
+[ONE_MORE_SURVIVAL_TOOLTIP]
+Earn 1 more Survival trophy to unlock
+
+[10_SURVIVAL_TOOLTIP]
+Earn 10 Survival trophies to unlock
+
+[FINISH_ADVENTURE_TOOLTIP]
+Finish Adventure to unlock
+
+[SURVIVAL_DAY_NORMAL]
+Survival: Day
+
+[SURVIVAL_NIGHT_NORMAL]
+Survival: Night
+
+[SURVIVAL_POOL_NORMAL]
+Survival: Pool
+
+[SURVIVAL_FOG_NORMAL]
+Survival: Fog
+
+[SURVIVAL_ROOF_NORMAL]
+Survival: Roof
+
+[SURVIVAL_DAY_HARD]
+Survival: Day (Hard)
+
+[SURVIVAL_NIGHT_HARD]
+Survival: Night (Hard)
+
+[SURVIVAL_POOL_HARD]
+Survival: Pool (Hard)
+
+[SURVIVAL_FOG_HARD]
+Survival: Fog (Hard)
+
+[SURVIVAL_ROOF_HARD]
+Survival: Roof (Hard)
+
+[SURVIVAL_DAY_ENDLESS]
+Survival: Day (Endless)
+
+[SURVIVAL_NIGHT_ENDLESS]
+Survival: Night (Endless)
+
+[SURVIVAL_POOL_ENDLESS]
+Survival: Pool (Endless)
+
+[SURVIVAL_FOG_ENDLESS]
+Survival: Fog (Endless)
+
+[SURVIVAL_ROOF_ENDLESS]
+Survival: Roof (Endless)
+
+[WAR_AND_PEAS]
+ZomBotany
+
+[SEEING_STARS]
+Seeing Stars
+
+[CAN_YOU_DIG_IT]
+Can You Dig It?
+
+[SCARY_POTTER_1]
+Vasebreaker
+
+[SCARY_POTTER_2]
+To the Left
+
+[SCARY_POTTER_3]
+Vase No. 3
+
+[SCARY_POTTER_4]
+Chain Reaction
+
+[SCARY_POTTER_5]
+M Is for Metal
+
+[SCARY_POTTER_6]
+Scary Potter
+
+[SCARY_POTTER_7]
+Hokey Pokey
+
+[SCARY_POTTER_8]
+Another Chain Reaction
+
+[SCARY_POTTER_9]
+Ace of Vase
+
+[SCARY_POTTER_10]
+Vasebreaker, Facebreaker
+
+[SCARY_POTTER_ENDLESS]
+Endless Trial
+
+[SCARY_POTTER]
+Puzzle
+
+[PORTAL_COMBAT]
+Portal Combat
+
+[BEGHOULED]
+Beghouled
+
+[BEGHOULED_TWIST]
+Beghouled Twist
+
+[WALL_NUT_BOWLING]
+Wall-nut Bowling
+
+[GRAVE_DANGER]
+Grave Danger
+
+[I_ZOMBIE]
+I, Zombie
+
+[WHACK_A_ZOMBIE]
+Whack a Zombie
+
+[SLOT_MACHINE]
+Slot Machine
+
+[ZOMBIQUARIUM]
+Zombiquarium
+
+[LITTLE_TROUBLE]
+Big Trouble Little Zombie
+
+[BOBSLED_BONANZA]
+Bobsled Bonanza
+
+[ITS_RAINING_SEEDS ]
+It's Raining Seeds
+
+[INVISIGHOUL]
+Invisi-ghoul
+
+[DARK_STORMY_NIGHT]
+Dark and Stormy Night
+
+[AIR_RAID]
+Air Raid
+
+[COLUMN_AS_YOU_SEE_EM]
+Column Like You See 'Em
+
+[BUNGEE_BLITZ]
+Bungee Blitz
+
+[POGO_PARTY]
+Pogo Party
+
+[FINAL_BOSS]
+Dr. Zomboss's Revenge
+
+[LAST_STAND]
+Last Stand
+
+[ART_CHALLENGE_WALL_NUT]
+Wall-nut Art Challenge
+
+[SUNNY_DAY]
+Sunny Day
+
+[UNSODDED]
+Unsodded
+
+[BIG_TIME]
+Big Time
+
+[ART_CHALLENGE_SUNFLOWER]
+Sunflower Art Challenge
+
+[ZOMBIES_ON_SPEED]
+Zombies on Speed
+
+[ICE_LEVEL]
+Ice Level
+
+[ZEN_GARDEN]
+Zen Garden
+
+[HIGH_GRAVITY]
+High Gravity
+
+[WAR_AND_PEAS_2]
+ZomBotany 2
+
+[I_ZOMBIE_TOO]
+I, Zombie 2
+
+[WALL_NUT_BOWLING_EXTREME]
+Wall-nut Bowling 2
+
+[BEAT_GAME_MESSAGE1]
+You earned the Golden Sunflower Trophy!
+
+[BEAT_GAME_MESSAGE2]
+Whoa! You've collected every item! Time to take on the Endless Trial! Remember to stop by your Zen Garden now and then to water the plants and pull some weeds.
+
+[GOLD_SUNFLOWER_TROPHY]
+Golden Sunflower Trophy
+
+[SILVER_SUNFLOWER_TROPHY]
+Silver Sunflower Trophy
+
+[WIN_MESSAGE1]
+You defeated the Zombie King!
+
+[WIN_MESSAGE2]
+Congratulations! You held the line against the zombie horde. Your lawn is safe... for now!
+
+[GOT_TROPHY]
+You got a trophy!
+
+[TROPHY]
+Trophy
+
+[NOW_YOU_CAN_PLAY]
+Now you can play {MODE}!
+
+[CHALLENGE_UNLOCKED]
+You unlocked a new mini-game!
+
+[GET_MORE_TROPHIES]
+Keep playing to earn more trophies!
+
+[SUN]
+Sun
+
+[MATCHES]
+Matches
+
+[MODE_LOCKED]
+Locked!
+
+[SURVIVAL_LOCKED_MESSAGE]
+Play more Adventure to unlock Survival.
+
+[MINIGAME_LOCKED_MESSAGE]
+Play more Adventure to unlock Mini-Games.
+
+[PUZZLE_LOCKED_MESSAGE]
+Play more Adventure to unlock Puzzle mode.
+
+[CLICK_TO_START]
+Click to Start
+
+[LOADING]
+Loading...
+
+[CREDITS]
+Credits
+
+[BACK_TO_GAME]
+Back to Game
+
+[RESTART_LEVEL]
+Restart Level
+
+[ADVICE_ZEN_GARDEN_PICK_UP_WATER]
+Click the watering can to pick it up!
+
+[ADVICE_ZEN_GARDEN_WATER_PLANT]
+Click a sprout to water it!
+
+[ADVICE_ZEN_GARDEN_KEEP_WATERING]
+Keep watering your plants. Don't let them go thirsty!
+
+[ADVICE_ZEN_GARDEN_VISIT_STORE]
+Your plants need fertilizer to grow. Pick some up at the shop!
+
+[ADVICE_ZEN_GARDEN_FERTILIZE]
+Fertilize your plants and watch them grow!
+
+[ADVICE_ZEN_GARDEN_NEED_MORE_FERTILIZER]
+All your plants need fertilizer! While you're here, buy a few more plants!
+
+[ADVICE_ZEN_GARDEN_CONTINUE_ADVENTURE]
+That's it for now! Come back when your plants need more care.
+
+[CHOOSE_SEED_TO_COPY]
+Choose a seed packet to copy
+
+[NOT_ALLOWED_ON_THIS_LEVEL]
+Unavailable on this level
+
+[FULL_VERSION_ONLY]
+Full Version Only
+
+[GET_FULL_VERSION_BODY]
+Collect every item to get your hands on the toughest plants!
+
+[GET_FULL_VERSION_TITLE]
+Collection complete!
+
+[BUY_PVZ_TITLE]
+Collect every item!
+
+[BUY_PVZ_BODY]
+Would you like to buy the full version?
+
+[GET_FULL_VERSION_YES_BUTTON]
+Buy Full Version
+
+[GET_FULL_VERSION_NO_BUTTON]
+Maybe Later
+
+[FULL_VERSION_TO_BUY]
+Collect all the items to unlock this entry!
+
+[CRAZY_DAVE_WANTS]
+Crazy Dave's Picks
+
+[NOCTURNAL_WARNING]
+Nocturnal — sleeps during the day
+
+[NOT_RECOMMENDED_FOR_LEVEL]
+Poor fit for this level
+
+[CHOOSE_YOUR_PLANTS]
+Choose Your Plants
+
+[ADVICE_USE_SHOVEL_ON_POTS]
+Try using the shovel on the pots.
+
+[ADVICE_DESTROY_POTS_TO_FINISH_LEVEL]
+Clear out every zombie and smash every vase to finish the level!
+
+[SUBURBAN_ALMANAC_INDEX]
+Almanac — Index
+
+[SUBURBAN_ALMANAC_PLANTS]
+Almanac — Plants
+
+[SUBURBAN_ALMANAC_ZOMBIES]
+Almanac — Zombies
+
+[STORE_PAGE]
+Page {PAGE} of {NUM_PAGES}
+
+[STORE_UPGRADE_SLOTS]
+{SLOTS} Slots
+
+[ADVICE_I_ZOMBIE_EAT_ALL_BRAINS]
+Eat every brain to beat the level!
+
+[ADVICE_I_ZOMBIE_PLANTS_NOT_REAL]
+Don't panic! Those are just cardboard plants.
+
+[SQUIRRELS]
+Squirrels
+
+[ADVICE_SQUIRRELS_ONE_LEFT]
+{COUNT} squirrel to go!
+
+[ADVICE_SQUIRRELS_LEFT]
+{COUNT} squirrels to go!
+
+[ADVICE_SQUIRREL_ZOMBIE]
+Oh no! Find all the squirrels before the zombies get into your house!
+
+[BRAINS]
+Brains
+
+[COST]
+Cost
+
+[WAIT_TIME]
+Recharge
+
+[WAIT_TIME_SHORT]
+7.5s
+
+[WAIT_TIME_LONG]
+30s
+
+[WAIT_TIME_VERY_LONG]
+50s
+
+[ADVICE_PEASHOOTER_DIED]
+One of your Peashooters got eaten! Try planting them farther left.
+
+[ADVICE_FOUND_PLANT]
+You found a new plant for your Zen Garden!
+
+[ADVICE_FOUND_CHOCOLATE]
+You found chocolate! Feed it to Stinky for a burst of speed.
+
+[ADVICE_STINKY_SLEEPING]
+Stinky the Snail fell asleep! Click him to wake him up.
+
+[START_ONSLAUGHT]
+Start Onslaught
+
+[CONTINUE_ONSLAUGHT]
+Continue Onslaught
+
+[LAST_STAND_DEATH_MESSAGE]
+You held out for {FLAGS}!!
+
+[SUCCESSFULLY_DEFENDED]
+Successful defense! {FLAGS}
+
+[FLAGS_COMPLETED]
+{FLAGS} cleared
+
+[I_ZOMBIE_1]
+I, Zombie
+
+[I_ZOMBIE_2]
+I, Zombie Too
+
+[I_ZOMBIE_3]
+Can You Dig It?
+
+[I_ZOMBIE_4]
+Totally Nuts
+
+[I_ZOMBIE_5]
+Dead Zeppelin
+
+[I_ZOMBIE_6]
+Me Smash!
+
+[I_ZOMBIE_7]
+ZomBoogie
+
+[I_ZOMBIE_8]
+Three Hit Wonder
+
+[I_ZOMBIE_9]
+All Your Brainz R Belong to Us
+
+[I_ZOMBIE_ENDLESS]
+I, Zombie Endless
+
+[UNLOCKED_I_ZOMBIE_LEVEL]
+You unlocked a new I, Zombie level!
+
+[UNLOCKED_VASEBREAKER_LEVEL]
+You unlocked a new Vasebreaker level!
+
+[EARN_MORE_TROPHIES_FOR_ENDLESS_SURVIVAL]
+Earn more Survival trophies to unlock Survival: Endless.
+
+[YOU_UNLOCKED_A_SURVIVAL]
+You unlocked a new Survival level!
+
+[YOU_UNLOCKED_ENDLESS_SURVIVAL]
+You unlocked Survival: Endless!
+
+[NOT_ENCOUNTERED_YET]
+(Not seen yet)
+
+[CLICK_TO_CONTINUE]
+Click to Continue
+
+[SOLD_OUT]
+Sold Out
+
+[COMING_SOON]
+Coming Soon
+
+[ZEN_ONLY_AQUATIC_PLANTS]
+Aquatic plants only. This garden's underwater!
+
+[RESTART_LEVEL_HEADER]
+Restart this level?
+
+[RESTART_PUZZLE_HEADER]
+Restart this puzzle?
+
+[RESTART_CHALLENGE_HEADER]
+Restart this challenge?
+
+[RESTART_SURVIVAL_HEADER]
+Restart this Survival level?
+
+[RESTART_LEVEL_BODY]
+Do you want to try this level again?
+
+[RESTART_PUZZLE_BODY]
+Do you want to try this puzzle again?
+
+[RESTART_CHALLENGE_BODY]
+Do you want to try this challenge again?
+
+[RESTART_SURVIVAL_BODY]
+Start this Survival level over from the beginning?
+
+[SILVER_SUNFLOWER_TOOLTIP]
+Earn all the Mini-Game, Puzzle, and Survival trophies to get the Golden Sunflower!
+
+[GOLD_SUNFLOWER_TOOLTIP]
+You've completed Adventure once!
+
+[GOLD_SUNFLOWER_TOOLTIP_PLURAL]
+You've completed Adventure {COUNT} times!
+
+[TREE_OF_WISDOM_1]
+Thanks for the fertilizer! Keep feeding me
+and I'll have more wisdom for you!
+
+[TREE_OF_WISDOM_2]
+Chomper and Wall-nut make a great team.
+They were college roommates, after all.
+
+[TREE_OF_WISDOM_3]
+If you're listening, perk up those ears.
+Plant two columns of Sunflowers. I'm very,
+very serious!
+
+[TREE_OF_WISDOM_4]
+Snorkel Zombies getting on your nerves?
+Plant Wall-nuts on Lily Pads. That'll stop
+'em.
+
+[TREE_OF_WISDOM_5]
+Try typing “future” during a level. You
+might just meet zombies from the future!
+
+[TREE_OF_WISDOM_6]
+How many Cherry Bombs does it take to drop
+a Gargantuar? More than one, fewer than
+three. Okay, two.
+
+[TREE_OF_WISDOM_7]
+Want mushrooms for your Zen Garden? Try
+playing some night levels.
+
+[TREE_OF_WISDOM_8]
+Don't worry about Doom-shroom craters.
+Give the lawn time and it'll heal itself.
+
+[TREE_OF_WISDOM_9]
+Ever clicked the flowers on the main menu?
+Go on, try it. I'll be right here.
+
+[TREE_OF_WISDOM_10]
+Legend has it that chilled zombies chew
+more slowly. I think the legend's onto
+something.
+
+[TREE_OF_WISDOM_11]
+Heard of the elusive Zombie Yeti? Some say
+he likes hiding in the dark.
+
+[TREE_OF_WISDOM_12]
+What's cheaper than free? Nothing! That's
+why Puff-shrooms belong on every night
+level.
+
+[TREE_OF_WISDOM_13]
+Looking for aquatic plants for your Zen
+Garden? I'd bet my belly you'll find some
+on Pool levels.
+
+[TREE_OF_WISDOM_14]
+Ever notice Gargantuars sometimes use
+other zombies to whack your plants? Beats
+me, too.
+
+[TREE_OF_WISDOM_15]
+Stinky sure loves his chocolate. Maybe a
+little too much. One bite and he won't sit
+still for a second.
+
+[TREE_OF_WISDOM_16]
+Think Survival: Endless only drops aquatic
+plants? Think again! Every kind of plant
+can drop there.
+
+[TREE_OF_WISDOM_17]
+People ask where chocolate drops. Easier
+question: where doesn't it drop? You can
+find it in every mode!
+
+[TREE_OF_WISDOM_18]
+Taking Grave Buster? Make sure there are
+graves over on the right. That's what I'd
+do.
+
+[TREE_OF_WISDOM_19]
+I hear a bucket gives a zombie five times
+the toughness of a regular one.
+
+[TREE_OF_WISDOM_20]
+I hear typing “mustache” gives zombies
+quite the makeover!
+
+[TREE_OF_WISDOM_21]
+Do more Snow Peas make zombies even
+slower? The cold, hard truth: nope.
+
+[TREE_OF_WISDOM_22]
+You know zombies pop out of graves, right?
+What's stopping you from feeding those
+graves to a Grave Buster?
+
+[TREE_OF_WISDOM_23]
+Want to know how much of a level is left?
+Count the flags on the progress meter.
+That's what they're there for.
+
+[TREE_OF_WISDOM_24]
+Roof Cleaners. A classic. Highly
+recommended. Best part? They give you a
+second chance in Pogo Party.
+
+[TREE_OF_WISDOM_25]
+Feed a Dancing Zombie a Hypno-shroom and
+he'll summon Backup Dancers for you. Now
+that's teamwork!
+
+[TREE_OF_WISDOM_26]
+Want to get rich quick? Play Survival:
+Endless! And remember to send me your bank
+account number!
+
+[TREE_OF_WISDOM_27]
+Figured Torchwood would thaw Snow Peas?
+You're right. You're a sharp one, my
+friend.
+
+[TREE_OF_WISDOM_28]
+Those rotten ZomBotany zombies! Who do
+they think they are, shooting at your
+plants? A Wall-nut will make them cool it.
+
+[TREE_OF_WISDOM_29]
+Pogo Party and Bobsled Bonanza are very,
+very, very hard. Want to drop a “very”?
+Try Squash.
+
+[TREE_OF_WISDOM_30]
+Think Jalapeños are just for roasting
+zombies? Take it from the Tree: they clear
+ice trails, too. Fwoosh!
+
+[TREE_OF_WISDOM_31]
+Once you've bought Imitater, click the
+little icon in the upper-left corner of
+the Almanac to see its entry.
+
+[TREE_OF_WISDOM_32]
+In Wall-nut Bowling, the more zombies you
+knock down with one nut, the more coins
+you get.
+
+[TREE_OF_WISDOM_33]
+Don't tap the glass! Actually, go ahead.
+Right-click in the Aquarium Garden or
+Zombiquarium to give the swimmers a little
+jolt.
+
+[TREE_OF_WISDOM_34]
+When I was an acorn, Grandpa said, “Kid,
+Vasebreaker's a whole lot easier if you
+start on the right.”
+
+[TREE_OF_WISDOM_35]
+Dancing Zombies may seem pricey in I,
+Zombie, but when you need one, he's worth
+every bit of sun.
+
+[TREE_OF_WISDOM_36]
+I dreamed a Cattail popped a balloon with
+a spike and a zombie fell out of the sky.
+Wonder what that means.
+
+[TREE_OF_WISDOM_37]
+Growing aquatic plants in your Zen Garden
+without an Aquarium is going to be tricky.
+Just saying.
+
+[TREE_OF_WISDOM_38]
+Digger Zombies tunneling under the lawn?
+That's cheating, nature-wise. Use a
+Magnet-shroom to swipe their pickaxes.
+Fair's fair.
+
+[TREE_OF_WISDOM_39]
+Every day brings new challenges, new
+opportunities, and, oh yeah, new Marigolds
+in Crazy Dave's shop.
+
+[TREE_OF_WISDOM_40]
+The Mushroom Garden! What's it for?
+Growing mushrooms, obviously. That's it!
+
+[TREE_OF_WISDOM_41]
+Tired? Grumpy? Sick of ladders on your
+Tall-nuts? Magnet-shroom can make those
+ladders vanish in a jiffy!
+
+[TREE_OF_WISDOM_42]
+Tall-nuts get a lot of credit for their
+height. They're great at stopping Dolphin
+Rider and Pogo Zombies.
+
+[TREE_OF_WISDOM_43]
+Cherry Bombs and Jalapeños pack enough
+punch to knock ladders right off your
+Wall-nuts.
+
+[TREE_OF_WISDOM_44]
+Tempted to give Stinky all the chocolate?
+He does love the stuff. But the plants in
+your Zen Garden love it, too!
+
+[TREE_OF_WISDOM_45]
+Torchwood's fire burns hot, but screen
+doors, ladders, and catapult rigs can take
+the heat.
+
+[TREE_OF_WISDOM_46]
+Relying on upgrade plants in Survival? The
+more copies of an upgrade you have on the
+lawn, the more the next one costs.
+
+[TREE_OF_WISDOM_47]
+Imps look puny in I, Zombie. Clear the way
+and they'll sprint straight for those
+juicy brains.
+
+[TREE_OF_WISDOM_48]
+Type “trickedout” and don't be surprised
+if your lawn mowers get a little weird.
+
+[TREE_OF_WISDOM_49]
+Thanks for feeding me! I'm fresh out of
+wisdom for now. Grow me taller and I'll
+have more to share!
+ [TREE_OF_WISDOM_101] 
+Mmm. I'm pretty sure I just ate something
+delicious. A persimmon, maybe?
+
+[TREE_OF_WISDOM_102]
+I think I've seen a cloud before.
+
+[TREE_OF_WISDOM_103]
+Don't mind me. I'll just grow quietly over here.
+
+[TREE_OF_WISDOM_104]
+My metabolism is going wild!
+
+[TREE_OF_WISDOM_105]
+I'll never understand why you animals like
+wandering around all day.
+
+[TREE_OF_WISDOM_106]
+Time goes slower for me!
+
+[TREE_OF_WISDOM_107]
+I think I'm a perennial!
+
+[TREE_OF_WISDOM_108]
+My xylem's tingling!
+
+[TREE_OF_WISDOM_109]
+Just stand next to me and soak up all that
+wisdom.
+
+[TREE_OF_WISDOM_110]
+I've heard of this thing called “winter.”
+I have to say, I'm looking forward to it.
+
+[TREE_OF_WISDOM_201]
+Mmm... sunshine is delicious!
+
+[TREE_OF_WISDOM_202]
+Oh, excuse me... I just let out a little
+oxygen.
+
+[TREE_OF_WISDOM_203]
+Good grief, I'm sprouting leaves!
+
+[TREE_OF_WISDOM_204]
+I feel like I'm about to burst!
+
+[TREE_OF_WISDOM_205]
+I'm a little short on worldly wisdom right now!
+
+[TREE_OF_WISDOM_301]
+I really, really appreciate all the money
+you spend on fertilizer for me.
+
+[TREE_OF_WISDOM_302]
+That cloud looks like a giant raindrop!
+
+[TREE_OF_WISDOM_303]
+Met my cousin, the World Tree? Huge! Lives
+in Sweden. Tons of fans.
+
+[TREE_OF_WISDOM_304]
+I'm taking sociology at an online
+university. I've learned a lot, actually.
+
+[TREE_OF_WISDOM_305]
+After careful observation, I've concluded
+that Earth goes around the Sun. Could've
+sworn it was the other way around.
+
+[TREE_OF_WISDOM_401]
+When you've lived as long as I have, you
+sleep less and hallucinate more.
+
+[TREE_OF_WISDOM_402]
+Having trouble seeing the forest for the
+trees? Remember: a forest is a bunch of
+trees. Try making that work the other way
+around.
+
+[TREE_OF_WISDOM_403]
+History keeps repeating itself. It just
+changes a few details each time.
+
+[TREE_OF_WISDOM_404]
+If past, present, and future all exist in
+one big loop, is what we call “now” just
+an elaborate illusion?
+
+[TREE_OF_WISDOM_405]
+Courage comes easily. Dedication takes work.
+
+[TREE_OF_WISDOM_500]
+That's wisdom that's stood the test of time...
+
+[TREE_OF_WISDOM_600]
+Feed me, please!
+
+[TREE_OF_WISDOM_800]
+Hey, I'm 100 feet tall! Let's celebrate.
+Type “daisies” to make zombies leave
+daisies behind when they die.
+
+[TREE_OF_WISDOM_900]
+Aha! I'm 500 feet tall! Time to dance.
+Type “dance” to get those zombies
+grooving!
+
+[TREE_OF_WISDOM_1000]
+Whoa, I'm 1,000 feet tall! Type “pinata”
+and let's celebrate with candy spilling
+out of defeated zombies!
+
+[TREE_OF_WISDOM_1100]
+Thanks for taking care of me! You've heard
+all my wisdom, but you can still grow me
+taller!
+
+[TREE_OF_WISDOM_HIEGHT]
+{HEIGHT}
+
+[UNLOCKED_MINIGAMES]
+Mini-Games unlocked! Play them from the main menu.
+
+[UNLOCKED_PUZZLE_MODE]
+Puzzle mode unlocked! Play it from the main menu.
+
+[UNLOCKED_SURVIVAL_MODE]
+Survival mode unlocked! Play it from the main menu.
+
+[CREDITS_GAMENAME]
+Plants vs. Zombies
+
+[CREDITS_NAMES1]
+{CREDITS1}GEORGE FAN
+TOD SEMPLE
+RICH WERNER
+LAURA SHIGIHARA
+ENRIQUE CORTS
+MATT HOLMBERG
+STEPHEN NOTLEY
+
+[CREDITS_ROLES1]
+{CREDITS1}GAME DESIGN
+PROGRAMMING
+ART
+MUSIC & SOUND
+BACKGROUND ART
+UI ART
+WRITING
+ [CREDITS_NAMES2]
+{CREDITS2}SUKHBIR SIDHU
+MIKE RACIOPPI
+SHAWN CONARD, ED MILLER, ADAM MACDONNELL
+BRIAN FIETE, CHRIS HARGROVE, DAVID PARTON
+DAVID P. WYCLIFF
+JASON KAPALKA, JOHN VECHEY, DAVE HAAS,
+DAVE ROBERTS, ED BROWN, LINDSEY KURZ,
+JEFF GATES, MYSTICSAGE, DAVE ROHRL,
+POPCAP BETA TESTERS
+
+[CREDITS_ROLES2]
+{CREDITS2}STUDIO DIRECTOR
+QA LEAD
+QA TESTING
+POPCAP FRAMEWORK
+MARMOT
+SALESMAN
+SPECIAL THANKS
+
+[CREDITS_THANKS]
+Thanks for playing!
+
+[CREDITS_REPLAY_BUTTON]
+Replay
+
+[CREDITS_MAIN_MENU_BUTTON]
+Main Menu
+
+[VISIT_TREE_HEADER]
+Visit the Tree of Wisdom?
+
+[VISIT_TREE_BODY]
+Would you like to visit the Tree of Wisdom now?
+
+[CREDITS_PAUSE_HEADER]
+Credits Paused
+
+[CREDITS_PAUSE_BODY]
+Click to resume the credits.
+You can also watch them later from the Options menu.
+
+[CREDITS_RESUME_BUTTON]
+Resume Credits
+
+[GET_FULL_VERSION_BUTTON]
+Buy Full Version
+
+[UPSELL_PAUSE_HEADER]
+Paused
+
+[UPSELL_PAUSE_BODY]
+Click Back to continue playing.
+
+[UPSELL_RESUME_BUTTON]
+Back
+
+[INTRO_PRESENTS]
+PopCap Games presents
+
+[CANT_USE_CODE]
+Your Tree of Wisdom isn't tall enough yet!
+
+[ADVENTURE_COMPLETE_HEADER]
+Adventure Complete
+
+[ADVENTURE_COMPLETE_BODY]
+New Mini-Games, Puzzles, and Survival levels are unlocked! Crazy Dave has new stock, too. Go see what he's got!
+
+[ADVICE_NEED_WHEELBARROW]
+Buy a wheelbarrow at the shop to move plants between gardens!
+
+[AVAILABLE_IN_FULL_VERSION]
+This plant is only available in the full version!
+
+[REPLAY_LEVEL_HEADER]
+Replay this level?
+
+[REPLAY_LEVEL_BODY]
+Play level 3-4 again?
+
+[OPTIONS_MUSIC_LABEL]
+Music
+
+[OPTIONS_SOUNDFX]
+Sound Effects
+
+[OPTIONS_3D_ACCELERATION]
+Hardware Acceleration
+
+[OPTIONS_FULL_SCREEN]
+Fullscreen
+
+[STORE]
+Crazy Dave's Shop
+
+[NOT_ENOUGH_MONEY]
+Not Enough Coins
+
+[CANNOT_AFFORD_ITEM]
+You're short on coins for this item. Take out some zombies and scoop up more coins!
+
+[BUY_ITEM_HEADER]
+Confirm Purchase
+
+[BUY_ITEM]
+Buy this item?
+
+[NOW_YOU_CAN_CHOOSE_X_SEEDS]
+You can now take %d seed packets into each level!
+
+[MORE_SLOTS]
+More Seed Slots!
+
+[RESTART_LABEL]
+Restart
+
+[NOT_SUPPORTED]
+Feature Unavailable
+
+[HARDWARE_ACCELERATION_NOT_SUPPORTED]
+This device doesn't support hardware acceleration, so this option is unavailable.
+
+[SLOW_PERFORMANCE]
+Your graphics card may only partially support this feature. If the game runs slower with it on, turn hardware acceleration off.
+
+[NO_WINDOWED_MODE]
+Windowed Mode Unavailable
+
+[INVALID_WINDOWS_MODE]
+The current display mode doesn't support windowed play. Check your desktop display settings, then restart the game.
+
+[LEAVE_GAME_HEADER]
+Return to Main Menu?
+
+[LEAVE_GAME]
+Return to the main menu?
+Your progress will be saved.
+
+[CONTINUE_GAME_HEADER]
+Continue Game?
+
+[CONTINUE_GAME_OR_RESTART]
+Continue where you left off or restart this level?
+
+[CONTINUE_GAME]
+Continue where you left off or start a new game?
+
+[NEW_GAME_HEADER]
+Start a New Game?
+
+[NEW_GAME]
+Are you sure you want to start a new game?
+
+[GAME_PAUSED]
+Game Paused
+
+[CLICK_TO_RESUME]
+Click to Resume
+
+[RESUME_GAME]
+Resume Game
+
+[BUTTON_YES]
+Yes
+
+[BUTTON_NO]
+No
+
+[BUTTON_OK]
+OK
+
+[BUTTON_CANCEL]
+Cancel
+
+[ALMANAC_HEADER]
+Almanac
+
+[ACHIEVEMENTS_TITLE]
+Achievements
+
+[ACHIEVEMENT_UNLOCKED]
+Achievement unlocked: %s!
+
+[LIMBO_PAGE_BUTTON]
+Hidden Levels
+
+[ZOMBATAR_PAGE]
+Page %d of %d
+
+[RENAME_USER]
+Rename Player
+
+[NEW_USER]
+New Player
+
+[PLEASE_ENTER_NAME]
+Enter your name:
+
+[WHO_ARE_YOU]
+Select Player
+
+[RENAME_BUTTON]
+Rename
+
+[DELETE_BUTTON]
+Delete
+
+[CREATE_NEW_USER]
+(New Player)
+
+[ENTER_YOUR_NAME]
+Enter Your Name
+
+[USER_ERROR_MESSAGE]
+Enter a name to create a profile and save your scores and progress.
+
+[NAME_CONFLICT]
+Name Already Taken
+
+[ENTER_UNIQUE_PLAYER_NAME]
+Please choose a different player name.
+
+[ARE_YOU_SURE]
+Are You Sure?
+
+[DELETE_USER_WARNING]
+This permanently deletes “%s” and all of their game records!
+
+[OPEN_URL]
+Open this address in your browser:
+%s
+The address has been copied to your clipboard.
+
+[OPEN_BROWSER]
+Open Browser
+
+[OPENING_BROWSER]
+Opening Browser...
+
+[ZOMBATAR_DELETE]
+Delete?
+
+[ZOMBATAR_DELETE_HEADER]
+Delete Zombatar?
+
+[ZOMBATAR_DELETE_BODY]
+Delete this Zombatar for good?
+
+[ZOMBATAR_DELETE_BUTTON]
+Delete
+
+[ZOMBATAR_START_TEXT]
+Make your own zombie! Pick an accessory on the left, then choose a style and color.
+
+[ZOMBATAR_COLOR_ITEM_NOT_CHOSEN]
+Select an accessory first
+
+[ZOMBATAR_COLOR_NOT_APPLICABLE]
+This accessory can't change color
+
+[ZOMBATAR_FINISHED_WARNING_HEADER]
+Save Zombatar?
+
+[ZOMBATAR_FINISHED_WARNING_TEXT]
+Save this look? You can go back to keep editing.
+
+[ZOMBATAR_FINISHED_BUTTON_TEXT]
+Save
+
+[ZOMBATAR_BACK_BUTTON_TEXT]
+Back
+
+[OPTIONS_TITLE]
+Options
+
+[UNABLE_OPEN_PROPERTIES]
+Unable to open configuration file:
+
+[INVALID_COMMANDLINE_PARAM]
+Unrecognized launch argument:
+
+[ZOMBATAR_LIMIT_HEADER]
+Zombatar Limit Reached
+
+[ZOMBATAR_LIMIT_BODY]
+This player has reached the Zombatar limit. Delete an old Zombatar before making a new one.
+
+[Home Lawn Security]
+Home Lawn Security
+
+[Complete Adventure Mode.]
+Complete Adventure mode.
+
+[Nobel Peas Prize]
+Nobel Peas Prize
+
+[Get the golden sunflower trophy.]
+Earn the Golden Sunflower trophy.
+
+[Better Off Dead]
+Better Off Dead
+
+[Get to a streak of 10 in I, Zombie Endless]
+Beat 10 rounds in a row in I, Zombie Endless.
+
+[China Shop]
+China Shop
+
+[Get to a streak of 15 in Vasebreaker Endless]
+Beat 15 rounds in a row in Vasebreaker Endless.
+
+[SPUDOW!]
+SPUDOW!
+
+[Blow up a zombie using a Potato Mine.]
+Blow up a zombie with a Potato Mine.
+
+[Explodonator]
+Explodonator
+
+[Take out 10 full-sized zombies with a single Cherry Bomb.]
+Take out 10 full-sized zombies with one Cherry Bomb.
+
+[Morticulturalist]
+Morticulturalist
+
+[Collect all 49 plants (including plants from Crazy Dave's shop).]
+Collect all 49 plants, including the ones in Crazy Dave's shop.
+
+[Don't Pea in the Pool]
+Don't Pea in the Pool
+
+[Complete a daytime pool level without using pea shooters of any kind.]
+Beat a daytime Pool level without using any kind of Peashooter.
+
+[Roll Some Heads]
+Roll Some Heads
+
+[Bowl over 5 zombies with a single Wall-Nut.]
+Bowl over 5 zombies with one Wall-nut.
+
+[Grounded]
+Grounded
+
+[Defeat a normal roof level without using any catapult plants.]
+Beat a normal Roof level without using any catapult plants.
+
+[Zombologist]
+Zombologist
+
+[Discover the Yeti zombie.]
+Discover the Zombie Yeti.
+
+[Penny Pincher]
+Penny Pincher
+
+[Pick up 30 coins in a row on a single level without letting any disappear.]
+Pick up 30 coins in a row in one level before any can disappear.
+
+[Sunny Days]
+Sunny Days
+
+[Get 8000 sun during a single level.]
+Collect 8,000 sun in a single level.
+
+[Popcorn Party]
+Popcorn Party
+
+[Defeat 2 Gargantuars with Corn Cob missiles in a single level.]
+Defeat 2 Gargantuars with Cob Cannon shots in one level.
+
+[Good Morning]
+Good Morning
+
+[Complete a daytime level by planting only Mushrooms and Coffee Beans.]
+Beat a daytime level by planting only mushrooms and Coffee Beans.
+
+[No Fungus Among Us]
+No Fungus Among Us
+
+[Complete a nighttime level without planting any Mushrooms.]
+Beat a night level without planting any mushrooms.
+
+[Beyond the Grave]
+Beyond the Grave
+
+[Beat all 20 mini games.]
+Beat all 20 mini-games.
+
+[Immortal]
+Immortal
+
+[Survive 20 waves of pure zombie ferocity.]
+Survive 20 waves of ravenous zombies.
+
+[Towering Wisdom]
+Towering Wisdom
+
+[Grow the Tree of Wisdom to 100 feet.]
+Grow the Tree of Wisdom to 100 feet.
+
+[Mustache Mode]
+Mustache Mode
+
+[Enable Mustache Mode]
+Enable Mustache Mode.
+
+[UPDATE_CHECK_TITLE]
+Check for Updates
+
+[UPDATE_CHECK_BODY]
+Checking for updates...
+
+[UP_TO_DATE_TITLE]
+Up to Date
+
+[UP_TO_DATE_BODY]
+No updates are available right now.
+
+[NEW_VERSION_TITLE]
+Update Available
+
+[NEW_VERSION_BODY]
+An update is available. Open the website to download it?
+
+[SAVE_COMPATIBILITY_ERROR_HEADER]
+Couldn't Load Save
+
+[SAVE_COMPATIBILITY_ERROR_BODY]
+Your original save was kept. No new game was started.
+Try again with the matching game version or export the logs for troubleshooting.
+
+[ALMANAC_PREVIOUS_PAGE]
+Previous Page
+
+[ALMANAC_NEXT_PAGE]
+Next Page
+
+[BATTLE_GLOVE_TOOLTIP]
+Perfect Glove (E): Move a plant
+
+[BATTLE_GLOVE_COOLDOWN]
+Glove recharging. Please wait.
+
+[OPTIONS_FPS_60]
+60 FPS
+
+[OPTIONS_FPS_120]
+120 FPS
+
+[BATTLE_SPEED_DOUBLE]
+2x Speed
+
+[BATTLE_SPEED_NORMAL]
+Normal Speed
+
+[LIMBO_TREE_OF_WISDOM]
+Tree of Wisdom
+
+[LIMBO_UPSELL]
+Trial Preview
+
+[LIMBO_INTRO]
+Intro
+
+[SEED_CHOOSER_CLEAR]
+Clear Slots
+
+[SEED_CHOOSER_AUTO]
+Auto-Pick
+
+[LECTURER_ZOMBIE]
+Lecturer Zombie
+
+[LECTURER_ZOMBIE_DESCRIPTION]
+At the eighth tile, he gathers three zombies for a lecture. After 15 seconds, he leads them in an attack on offensive plants.
+
