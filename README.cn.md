@@ -20,15 +20,15 @@
 
 ---
 
-## 下载 APK (`v2026.10.30-B.0.7`)
+## 下载 APK (`v2026.10.30-B.0.8`)
 
-单包集成 **原版简体中文 (`CN`)**、**英语 (`EN`)** 与 **越南语 (`VI`)** 三种语言。进入游戏内 **选项 (Options)** 点击当前语言按钮，通过 **选择语言 -> 确认 / 取消** 两步弹窗即可无损切换语言（已移除角落悬浮切语按钮）。与 `B.0.2` 共享相同包名（`io.github.wszqkzqk.pvzportable.shenren`）、`versionCode`（`2026103001`）与统一发布签名，直接覆盖安装完整保留存档。
+单包集成 **原版简体中文 (`CN`)**、**英语 (`EN`)** 与 **越南语 (`VI`)** 三种语言。`B.0.8` 重构全部 20 套 PopCap 原生位图字体层（`BrianneTod*`、`DwarvenTodcraft*`、`HouseofTerror*`、`ContinuumBold14*` 等），彻底修复越南语重音字符基线错位、小型大写字母高度不一致及绿色/金色图层变白的问题。进入 **选项 (Options)** 点击当前语言按钮即可两步切换语言并完整保留存档。
 
 | 版本 | 语言 | 文件名 | 大小 | 下载 |
 | :--- | :--- | :--- | :---: | :---: |
-| **All-in-One 三语合一** · `B.0.7` | `简体中文` · `English` · `Tiếng Việt` | `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `83.74 MiB` (`87.8 MB`) | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 APK"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) |
+| **All-in-One 三语合一** · `B.0.8` | `简体中文` · `English` · `Tiếng Việt` | `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.8.apk` | `91.56 MiB` (`96.0 MB`) | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 APK"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.8/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.8.apk) |
 
-- **SHA-256:** `c17993dcf34bf07f1ed80b6581ecfb239af512d25bc2126a7d8a0af49e18f967` (`87,803,386` B)
+- **SHA-256:** `8e727acec2c9873dd40a4ad16e9eeb8f6d34e9dbcccf29c68b777d68146634a4` (`96,011,401` B)
 ---
 
 ## 原作者与版权声明

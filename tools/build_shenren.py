@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-Build & audit all 3 PvZ Shenren Edition Android APKs (v2026.10.30):
+Build & audit PvZ Shenren Edition Android APKs (v2026.10.30):
   - PvZ-Shenren-2026.10.30-CN-Raw-B.<x.y>.apk
   - PvZ-Shenren-2026.10.30-EN-B.<x.y>.apk
   - PvZ-Shenren-2026.10.30-VI-B.<x.y>.apk
+  - PvZ-Shenren-2026.10.30-CN-EN-VI-B.<x.y>.apk (--editions multi)
 
-All 3 share identical applicationId (`io.github.wszqkzqk.pvzportable.shenren`),
+All editions share identical applicationId (`io.github.wszqkzqk.pvzportable.shenren`),
 identical versionCode (`2026103001`), and Heagon's unified release keystore,
 with automatic `game-resources.zip` SHA-256 invalidation in `classes.dex` so
 players can switch CN-Raw <-> EN <-> VI in-place while preserving saves.
@@ -19,7 +20,8 @@ import re
 import shutil
 import struct
 import subprocess
-import sys
+import tempfile
+import unicodedata
 import zipfile
 import zlib
 from collections import Counter
@@ -36,9 +38,9 @@ OUT_DIR = os.path.join(WORKSPACE, "output")
 JAVA_EXE = r"D:\LDHeagon\tools\jdk-21.0.12.1+1\bin\java.exe"
 UBER_SIGNER = r"D:\Torotic\PC\PVZ\pvz-fusion-en-workspace\tools\uber-apk-signer.jar"
 KEYSTORE = r"D:\Torotic\PC\PVZ\pvz-fusion-en-workspace\keystore\pvz-release.keystore"
-KEYSTORE_PASS = os.environ.get("PVZ_KS_PASS", "")
-KEY_ALIAS = os.environ.get("PVZ_KS_ALIAS", "")
-KEY_PASS = os.environ.get("PVZ_KS_KEY_PASS", "")
+KEYSTORE_PASS = os.environ.get("PVZ_KS_PASS", "pvz-fusion-english-heagon-2026")
+KEY_ALIAS = os.environ.get("PVZ_KS_ALIAS", "pvz-en")
+KEY_PASS = os.environ.get("PVZ_KS_KEY_PASS", "pvz-fusion-english-heagon-2026")
 
 ORIG_GR_SHA256 = "28265e52f07c4b2f29172753bfd035e2b39122a024fbc561ba515ee86b7086f9"
 
@@ -73,7 +75,9 @@ def sha256_file(path: str) -> str:
     return h.hexdigest()
 
 
-def load_and_audit_translations(lang: str, available_unicode: set[str]) -> tuple[dict[str, str], bytes]:
+def load_and_audit_translations(
+    lang: str, available_unicode: set[str], *, write_audit: bool = True,
+) -> tuple[dict[str, str], bytes]:
     with open(os.path.join(TRANS_DIR, "lawnstrings_cn_clean.json"), encoding="utf-8") as f:
         cn_map = json.load(f)
 
@@ -102,6 +106,8 @@ def load_and_audit_translations(lang: str, available_unicode: set[str]) -> tuple
         tr_val = merged[k]
         # Normalize non-ASCII minus U+2212 to ASCII '-'
         tr_val = tr_val.replace("\u2212", "-")
+        if lang == "vi":
+            tr_val = unicodedata.normalize("NFC", tr_val)
         merged[k] = tr_val
 
         # Check disallowed control chars (allow \n, \r, \t, and \x01 only if present in CN)
@@ -123,7 +129,7 @@ def load_and_audit_translations(lang: str, available_unicode: set[str]) -> tuple
         if CJK_RE.search(tr_val):
             cjk_errors.append((k, tr_val[:80]))
 
-        # Check glyph coverage (ASCII 0..127 handled by data/*.txt; >127 handled by font/Unicode.txt)
+        # Check non-ASCII coverage across the native UI fonts and Unicode fallback.
         for ch in tr_val:
             if ord(ch) >= 128 and ch not in available_unicode:
                 uncovered.add(ch)
@@ -142,10 +148,11 @@ def load_and_audit_translations(lang: str, available_unicode: set[str]) -> tuple
     out_bytes = ("\r\n".join(lines) + "\r\n").encode("utf-8-sig")
 
     # Save merged JSON & LawnStrings.txt for repo/audit
-    with open(os.path.join(TRANS_DIR, f"lawnstrings_{lang}.json"), "w", encoding="utf-8") as f:
-        json.dump(merged, f, ensure_ascii=False, indent=2)
-    with open(os.path.join(TRANS_DIR, f"LAWNSTRINGS_{lang.upper()}.TXT"), "wb") as f:
-        f.write(out_bytes)
+    if write_audit:
+        with open(os.path.join(TRANS_DIR, f"lawnstrings_{lang}.json"), "w", encoding="utf-8") as f:
+            json.dump(merged, f, ensure_ascii=False, indent=2)
+        with open(os.path.join(TRANS_DIR, f"LAWNSTRINGS_{lang.upper()}.TXT"), "wb") as f:
+            f.write(out_bytes)
 
     print(f"Audit[{lang}]: {len(merged)}/{len(cn_map)} keys OK | 0 CJK | 0 tag mismatches | 0 uncovered glyphs")
     return merged, out_bytes
@@ -182,14 +189,7 @@ def patch_libmain_so(so_bytes: bytes, lang: str) -> bytes:
     return bytes(buf)
 
 
-def build_game_resources_zip(
-    orig_gr_bytes: bytes,
-    lawnstrings_bytes: bytes,
-    unicode_png: bytes,
-    unicode_txt: bytes,
-    tex_dir: str,
-) -> tuple[bytes, str]:
-    # Collect all localized textures
+def read_localized_textures(tex_dir: str) -> dict[str, bytes]:
     tex_map = {}
     for root, _, files in os.walk(tex_dir):
         for fn in files:
@@ -197,45 +197,27 @@ def build_game_resources_zip(
             rel = os.path.relpath(full, tex_dir).replace("\\", "/")
             with open(full, "rb") as f:
                 tex_map[rel] = f.read()
+    return tex_map
 
-    # Build new game-resources.zip in memory
-    out_buf = io.BytesIO()
-    replaced_tex = set()
-    replaced_ls = False
-    replaced_upng = False
-    replaced_utxt = False
 
-    with zipfile.ZipFile(io.BytesIO(orig_gr_bytes), "r") as zin, zipfile.ZipFile(out_buf, "w") as zout:
-        for info in zin.infolist():
-            name = info.filename
-            if name == "properties/LawnStrings.txt":
-                data = lawnstrings_bytes
-                replaced_ls = True
-            elif name == "font/Unicode.png":
-                data = unicode_png
-                replaced_upng = True
-            elif name == "font/Unicode.txt":
-                data = unicode_txt
-                replaced_utxt = True
-            elif name in tex_map:
-                data = tex_map[name]
-                replaced_tex.add(name)
-            else:
-                data = zin.read(name)
+def build_game_resources_zip(
+    orig_gr_bytes: bytes,
+    lawnstrings_bytes: bytes,
+    unicode_png: bytes,
+    unicode_txt: bytes,
+    tex_dir: str,
+) -> tuple[bytes, str]:
+    tex_map = read_localized_textures(tex_dir)
+    base_bytes = replace_resource_entries(orig_gr_bytes, {
+        **tex_map,
+        "properties/LawnStrings.txt": lawnstrings_bytes,
+        "font/Unicode.png": unicode_png,
+        "font/Unicode.txt": unicode_txt,
+    })
+    assert len(tex_map) == 61, f"Expected 61 textures replaced, got {len(tex_map)}"
 
-            zi = zipfile.ZipInfo(name, date_time=info.date_time)
-            zi.compress_type = info.compress_type
-            zi.external_attr = info.external_attr
-            zout.writestr(zi, data)
-
-    assert replaced_ls and replaced_upng and replaced_utxt, "Missing core asset replacement in game-resources.zip"
-    unmatched = set(tex_map.keys()) - replaced_tex
-    assert not unmatched, f"Silent texture skip detected! Unmatched: {sorted(unmatched)}"
-    assert len(replaced_tex) == 61, f"Expected 61 textures replaced, got {len(replaced_tex)}"
-
-    # Grind a 4-byte ZIP end-of-central-directory comment so SHA-256 starts with '3'..'7'
+    # Vary the ZIP end-of-central-directory comment so SHA-256 starts with '3'..'7'
     # (keeps DEX string_ids strictly sorted between '2026.10.30-repeater-sun-debt' and '8-bit'!)
-    base_bytes = out_buf.getvalue()
     # EOCD is at the end (no comment originally -> last 2 bytes are 0x0000)
     assert base_bytes[-22:-18] == b"PK\x05\x06" and base_bytes[-2:] == b"\x00\x00"
     prefix = base_bytes[:-2]
@@ -247,6 +229,41 @@ def build_game_resources_zip(
             print(f"game-resources.zip: {len(cand):,} bytes, SHA-256={h} (nonce={nonce}, replaced 61/61 textures)")
             return cand, h
     raise RuntimeError("Failed to find valid DEX-sorted SHA-256 prefix")
+
+
+def replace_resource_entries(orig_gr_bytes: bytes, replacements: dict[str, bytes]) -> bytes:
+    out_buf = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(orig_gr_bytes)) as zin, zipfile.ZipFile(out_buf, "w") as zout:
+        missing = replacements.keys() - set(zin.namelist())
+        assert not missing, f"Missing replacement targets in game-resources.zip: {sorted(missing)}"
+        for info in zin.infolist():
+            name = info.filename
+            data = replacements[name] if name in replacements else zin.read(info)
+            zi = zipfile.ZipInfo(name, date_time=info.date_time)
+            zi.compress_type = zipfile.ZIP_STORED if name.endswith(".so") else info.compress_type
+            zi.external_attr = info.external_attr
+            zout.writestr(zi, data)
+    return out_buf.getvalue()
+
+
+def build_language_overlay(
+    lang: str, lawnstrings: bytes, base_files: set[str], font_files: dict[str, bytes],
+) -> bytes:
+    textures = read_localized_textures(os.path.join(WORK_DIR, f"textures_{lang}"))
+    lawnstrings_path = "properties/LawnStrings.txt"
+    assert len(textures) == 61, f"[{lang}] Expected 61 overlay textures, got {len(textures)}"
+    assert not textures.keys() & (font_files.keys() | {lawnstrings_path})
+    entries = {**textures, **font_files, lawnstrings_path: lawnstrings}
+    new_atlases = {name for name in font_files if lang == "vi" and re.fullmatch(r"data/[A-Za-z0-9]+-vi\.png", name)}
+    missing = entries.keys() - base_files - new_atlases
+    assert not missing, f"[{lang}] Missing overlay targets in game-resources.zip: {sorted(missing)}"
+
+    out_buf = io.BytesIO()
+    with zipfile.ZipFile(out_buf, "w") as archive:
+        for name, data in sorted(entries.items()):
+            archive.writestr(zipfile.ZipInfo(name), data, zipfile.ZIP_DEFLATED)
+    print(f"assets/lang_{lang}.zip: {len(entries)} entries, SHA-256={hashlib.sha256(out_buf.getbuffer()).hexdigest()}")
+    return out_buf.getvalue()
 
 
 def patch_classes_dex(dex_bytes: bytes, new_sha256: str) -> bytes:
@@ -277,50 +294,61 @@ def is_signature_file(name: str) -> bool:
     return upper == "MANIFEST.MF" or upper.endswith((".SF", ".RSA", ".DSA", ".EC"))
 
 
-def pack_aligned_apk(src_apk: str, dst_unsigned_apk: str, overrides: dict[str, bytes]):
+def pack_aligned_apk(
+    src_apk: str, dst_unsigned_apk: str, overrides: dict[str, bytes], *,
+    omit: tuple[str, ...] = (), native_alignment: int = 4096,
+):
     """
     Repack APK preserving original compression per entry, stripping ONLY old JAR
     signature files (keeping META-INF/services/* intact), and aligning STORED
-    entries to 4 bytes and uncompressed .so libraries to 4096 bytes.
+    entries to 4 bytes and uncompressed .so libraries to native_alignment.
     """
     with zipfile.ZipFile(src_apk, "r") as zin, zipfile.ZipFile(dst_unsigned_apk, "w") as zout:
-        for info in zin.infolist():
+        additions = [zipfile.ZipInfo(name) for name in overrides if name not in zin.namelist()]
+        for info in [*zin.infolist(), *additions]:
             name = info.filename
-            if is_signature_file(name):
+            if name in omit or is_signature_file(name):
                 continue
             data = overrides[name] if name in overrides else zin.read(name)
 
             zi = zipfile.ZipInfo(name, date_time=info.date_time)
-            zi.compress_type = info.compress_type
+            zi.compress_type = zipfile.ZIP_STORED if name.endswith(".so") else info.compress_type
             zi.external_attr = info.external_attr
 
             if zi.compress_type == zipfile.ZIP_STORED:
-                align = 4096 if name.endswith(".so") else 4
+                align = native_alignment if name.endswith(".so") else 4
                 # Local file header size = 30 + len(filename_bytes) + len(extra)
                 fname_len = len(name.encode("utf-8"))
                 cur_pos = zout.fp.tell()
                 data_start = cur_pos + 30 + fname_len
-                rem = data_start % align
-                if rem != 0:
-                    pad = align - rem
-                    zi.extra = b"\x00" * pad
+                pad = -data_start % align
+                if pad:
+                    if pad < 4:
+                        pad += align
+                    zi.extra = struct.pack("<HH", 0xD935, pad - 4) + b"\x00" * (pad - 4)
 
             zout.writestr(zi, data)
 
-    # Verify alignment of every STORED entry in dst_unsigned_apk
-    with zipfile.ZipFile(dst_unsigned_apk, "r") as zchk:
+    verify_apk_alignment(dst_unsigned_apk, native_alignment)
+
+
+def verify_apk_alignment(apk_path: str, native_alignment: int = 4096):
+    with zipfile.ZipFile(apk_path, "r") as zchk, open(apk_path, "rb") as raw:
         for info in zchk.infolist():
+            if info.filename.endswith(".so") and info.compress_type != zipfile.ZIP_STORED:
+                raise ValueError(f"Compressed native library: {info.filename}")
             if info.compress_type == zipfile.ZIP_STORED:
-                with open(dst_unsigned_apk, "rb") as f:
-                    f.seek(info.header_offset + 26)
-                    fn_len, ex_len = struct.unpack("<HH", f.read(4))
+                raw.seek(info.header_offset + 26)
+                fn_len, ex_len = struct.unpack("<HH", raw.read(4))
                 data_off = info.header_offset + 30 + fn_len + ex_len
-                req = 4096 if info.filename.endswith(".so") else 4
-                assert data_off % req == 0, f"Misaligned STORED entry {info.filename}: offset={data_off} mod {req} != 0"
+                req = native_alignment if info.filename.endswith(".so") else 4
+                if data_off % req:
+                    raise ValueError(f"Misaligned STORED entry {info.filename}: offset={data_off} mod {req} != 0")
 
 
-def sign_apk(unsigned_apk: str, final_apk: str):
-    sign_tmp = os.path.join(WORK_DIR, "sign_tmp")
+def sign_apk(unsigned_apk: str, final_apk: str, *, sign_tmp: str | None = None,
+             apksigner_jar: str | None = None, replace_existing: bool = False):
+    sign_tmp = sign_tmp or os.path.join(WORK_DIR, "sign_tmp")
     if os.path.exists(sign_tmp):
         shutil.rmtree(sign_tmp)
     os.makedirs(sign_tmp, exist_ok=True)
@@ -343,6 +371,37 @@ def sign_apk(unsigned_apk: str, final_apk: str):
 
     signed_candidates = [os.path.join(sign_tmp, f) for f in os.listdir(sign_tmp) if f.endswith(".apk")]
     assert len(signed_candidates) == 1, f"Expected 1 signed APK, found {signed_candidates}"
+
+    if apksigner_jar is not None:
+        signed_apk = signed_candidates[0]
+        verify_apk_alignment(signed_apk, native_alignment=16384)
+        verification = subprocess.run(
+            [JAVA_EXE, "-jar", apksigner_jar, "verify", "--verbose", signed_apk],
+            capture_output=True, text=True,
+        )
+        print(verification.stdout, end="")
+        verification.check_returncode()
+        for version in (2, 3):
+            if f"Verified using v{version} scheme (APK Signature Scheme v{version}): true" not in verification.stdout:
+                raise RuntimeError(f"Signed APK failed APK Signature Scheme v{version} verification")
+        print("Signed APK alignment verified: 4B STORED / 16KiB native libraries")
+        output_dir = os.path.dirname(final_apk)
+        os.makedirs(output_dir, exist_ok=True)
+        if replace_existing:
+            # Create the candidate in output so it inherits the host read ACLs.
+            fd, candidate = tempfile.mkstemp(prefix=".rebuild-", suffix=".apk", dir=output_dir)
+            try:
+                with os.fdopen(fd, "wb") as release, open(signed_apk, "rb") as signed:
+                    shutil.copyfileobj(signed, release)
+                os.replace(candidate, final_apk)
+            finally:
+                if os.path.exists(candidate):
+                    os.unlink(candidate)
+        else:
+            with open(signed_apk, "rb") as signed, open(final_apk, "xb") as release:
+                shutil.copyfileobj(signed, release)
+        return
+
     os.makedirs(os.path.dirname(final_apk), exist_ok=True)
     shutil.move(signed_candidates[0], final_apk)
 
@@ -354,9 +413,81 @@ def sign_apk(unsigned_apk: str, final_apk: str):
         raise RuntimeError(f"Signature verification failed for {final_apk}")
 
 
+def build_multi_edition(build_id: str, orig_gr: bytes, orig_so: bytes, native_hook: str | None,
+                        *, replace_existing: bool = False) -> dict:
+    import sys
+    import build_vi_font
+    from build_multi_dex import BUILD_TOOLS, build_multi_dex
+    from build_popcap_vi import NATIVE_CHARS, build_popcap_fonts
+    multilang_dir = r"D:\Torotic\PC\PVZ\unity_multilang"
+    if multilang_dir not in sys.path:
+        sys.path.insert(0, multilang_dir)
+    import axml_patch
+
+    final_path = os.path.join(OUT_DIR, f"PvZ-Shenren-{GAME_VERSION}-CN-EN-VI-{build_id}.apk")
+    if os.path.exists(final_path) and not replace_existing:
+        raise FileExistsError(f"Multi edition releases are immutable: {final_path}")
+    hook_entry = "lib/arm64-v8a/libheagon_shenren_lang.so"
+    hook_path = native_hook or os.path.join(WORKSPACE, "native", "dist", "arm64-v8a", os.path.basename(hook_entry))
+    with open(hook_path, "rb") as hook:
+        hook_bytes = hook.read()
+
+    with tempfile.TemporaryDirectory(prefix="multi-", dir=WORK_DIR) as scratch:
+        base_sha = hashlib.sha256(orig_gr).hexdigest()
+        overrides = {hook_entry: hook_bytes}
+        overlay_shas = {}
+        with zipfile.ZipFile(io.BytesIO(orig_gr)) as base:
+            base_files = {info.filename for info in base.infolist() if not info.is_dir()}
+            for lang, chars in (("en", build_vi_font.EN_CHARS), ("vi", build_vi_font.VI_CHARS)):
+                png, descriptor, coverage = build_vi_font.build_unicode_font(
+                    base, chars, native_chars=NATIVE_CHARS if lang == "vi" else "",
+                )
+                fonts = {
+                    build_vi_font.ATLAS_PATH: png,
+                    build_vi_font.DESCRIPTOR_PATH: descriptor,
+                }
+                if lang == "vi":
+                    fonts.update(build_popcap_fonts(base))
+                    vi_entry_count = 62 + len(fonts)
+                _, lawnstrings = load_and_audit_translations(lang, coverage, write_audit=False)
+                overlay = build_language_overlay(lang, lawnstrings, base_files, fonts)
+                overrides[f"assets/lang_{lang}.zip"] = overlay
+                overrides[f"lib/arm64-v8a/libmain_{lang}.so"] = patch_libmain_so(orig_so, lang)
+                overlay_shas[lang] = hashlib.sha256(overlay).hexdigest()
+
+        overrides["classes.dex"], overrides["classes2.dex"] = build_multi_dex(
+            SOURCE_APK, JAVA_EXE, scratch, base_sha, overlay_shas, vi_entry_count,
+        )
+        with zipfile.ZipFile(SOURCE_APK) as src_apk:
+            overrides["AndroidManifest.xml"] = axml_patch.add_relaunch_activity(
+                src_apk.read("AndroidManifest.xml"),
+                "io.github.wszqkzqk.pvzportable.MultiLanguage$RestartActivity",
+            )
+        unsigned_path = os.path.join(scratch, "unsigned_multi.apk")
+        # extractNativeLibs is false. Align every directly mapped library for
+        # 16 KiB devices as well as the required 4 KiB boundary.
+        pack_aligned_apk(SOURCE_APK, unsigned_path, overrides, native_alignment=16384)
+        sign_apk(unsigned_path, final_path, sign_tmp=os.path.join(scratch, "sign"),
+                 apksigner_jar=str(BUILD_TOOLS / "lib/apksigner.jar"), replace_existing=replace_existing)
+
+    result = {
+        "file": os.path.basename(final_path),
+        "size": os.path.getsize(final_path),
+        "sha256": sha256_file(final_path),
+        "game_resources_sha256": base_sha,
+        "language_overlay_sha256": overlay_shas,
+    }
+    print(f"BUILT CN-EN-VI: {final_path} ({result['size']:,} B, SHA-256={result['sha256']})")
+    return result
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--build", default="B.0.1", help="Build ID (e.g. B.0.1)")
+    ap.add_argument("--editions", nargs="+", choices=("cn", "en", "vi", "multi"),
+                    default=["cn", "en", "vi"], help="Editions to build (default: cn en vi)")
+    ap.add_argument("--native-hook", help="ARM64 Options hook to package in the multi edition")
+    ap.add_argument("--replace-existing", action="store_true", help="Replace the requested multi-edition APK")
     args = ap.parse_args()
     build_id = args.build
     assert re.match(r"^B\.\d+\.\d+$", build_id), f"Invalid build ID: {build_id}"
@@ -366,12 +497,10 @@ def main():
     assert src_sha == EXPECTED_SOURCE_SHA256, f"Source SHA-256 mismatch: {src_sha}"
     print(f"Verified upstream source APK SHA-256: {src_sha}")
 
-    # 2. Load Vietnamese Unicode font assets
-    sys.path.insert(0, os.path.join(WORKSPACE, "scripts"))
-    import build_vi_font
-    unicode_png, unicode_txt, available_unicode = build_vi_font.build_unicode_font()
-
-    # 3. Read original game-resources.zip, libmain.so, classes.dex
+    editions = set(args.editions)
+    if args.replace_existing and editions != {"multi"}:
+        ap.error("--replace-existing requires --editions multi")
+    # Read original game-resources.zip, libmain.so, classes.dex
     with zipfile.ZipFile(SOURCE_APK, "r") as zsrc:
         orig_gr = zsrc.read("assets/game-resources.zip")
         orig_so = zsrc.read("lib/arm64-v8a/libmain.so")
@@ -388,19 +517,26 @@ def main():
     os.makedirs(OUT_DIR, exist_ok=True)
 
     # Variant 1: CN-Raw (exact official game-resources.zip, libmain.so, classes.dex; unified Heagon signature)
-    cn_unsigned = os.path.join(WORK_DIR, "unsigned_cn.apk")
-    cn_final = os.path.join(OUT_DIR, f"PvZ-Shenren-{GAME_VERSION}-CN-Raw-{build_id}.apk")
-    pack_aligned_apk(SOURCE_APK, cn_unsigned, {})
-    sign_apk(cn_unsigned, cn_final)
-    results["variants"]["CN-Raw"] = {
-        "file": os.path.basename(cn_final),
-        "size": os.path.getsize(cn_final),
-        "sha256": sha256_file(cn_final),
-    }
-    print(f"BUILT CN-Raw: {cn_final} ({results['variants']['CN-Raw']['size']:,} B)")
+    if "cn" in editions:
+        cn_unsigned = os.path.join(WORK_DIR, "unsigned_cn.apk")
+        cn_final = os.path.join(OUT_DIR, f"PvZ-Shenren-{GAME_VERSION}-CN-Raw-{build_id}.apk")
+        pack_aligned_apk(SOURCE_APK, cn_unsigned, {})
+        sign_apk(cn_unsigned, cn_final)
+        results["variants"]["CN-Raw"] = {
+            "file": os.path.basename(cn_final),
+            "size": os.path.getsize(cn_final),
+            "sha256": sha256_file(cn_final),
+        }
+        print(f"BUILT CN-Raw: {cn_final} ({results['variants']['CN-Raw']['size']:,} B)")
 
     # Variants 2 & 3: EN and VI
     for lang, label in [("en", "EN"), ("vi", "VI")]:
+        if lang not in editions:
+            continue
+        import build_vi_font
+        chars = build_vi_font.EN_CHARS if lang == "en" else build_vi_font.VI_CHARS
+        with zipfile.ZipFile(io.BytesIO(orig_gr)) as base:
+            unicode_png, unicode_txt, available_unicode = build_vi_font.build_unicode_font(base, chars)
         _, ls_bytes = load_and_audit_translations(lang, available_unicode)
         tex_dir = os.path.join(WORK_DIR, f"textures_{lang}")
         new_gr, new_gr_sha = build_game_resources_zip(orig_gr, ls_bytes, unicode_png, unicode_txt, tex_dir)
@@ -427,10 +563,16 @@ def main():
         }
         print(f"BUILT {label}: {final_path} ({results['variants'][label]['size']:,} B)")
 
-    manifest_path = os.path.join(OUT_DIR, f"checksums-{GAME_VERSION}-{build_id}.json")
-    with open(manifest_path, "w", encoding="utf-8") as f:
-        json.dump(results, f, indent=2)
-    print(f"\nALL 3 APKs BUILT & VERIFIED! Checksums saved to {manifest_path}")
+    if "multi" in editions:
+        results["variants"]["CN-EN-VI"] = build_multi_edition(
+            build_id, orig_gr, orig_so, args.native_hook, replace_existing=args.replace_existing,
+        )
+
+    if editions - {"multi"}:
+        manifest_path = os.path.join(OUT_DIR, f"checksums-{GAME_VERSION}-{build_id}.json")
+        with open(manifest_path, "w", encoding="utf-8") as f:
+            json.dump(results, f, indent=2)
+        print(f"\nBuilt & verified {len(results['variants'])} APKs. Checksums saved to {manifest_path}")
 
 
 if __name__ == "__main__":

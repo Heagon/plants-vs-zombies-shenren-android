@@ -1,5 +1,16 @@
 # Changelog / Lịch Sử Phát Hành
 
+## [`v2026.10.30-B.0.8`](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.8) (2026-12-05)
+
+- **Fixed All Vietnamese PopCap Bitmap Fonts (`tools/build_popcap_vi.py`, `tools/verify_vi_font.py`):**
+  - Replaced mixed fallback routing in `ImageFont::DrawStringEx` with native PopCap bitmap glyphs & matched multi-layer color/outline sets across all 20 UI fonts (`BrianneTod12/16/32*`, `DwarvenTodcraft12/15/18/24/36*`, `HouseofTerror16/20/28`, `ContinuumBold14*`, `Pico129`, `Pix118Bold`).
+  - Eliminated subscript-like baseline dropping in Almanac descriptions (`Độ bền`, `Sát thương`, `Đặc điểm`, `Chăm chỉ`), restored uniform gold/carved texture on `ĐẬU BẮN` and full green fill on Options stone buttons (`ĐỘI NGŨ`, `NGÔN NGỮ: TIẾNG VIỆT`), aligned small-caps height (`THIẾU XU`, `BẠN CHƯA ĐỦ XU...`), fixed `Menu chính` / `₫` / `ĩ` metrics, and eliminated `HouseofTerror28` vertical bleed.
+- **Hardware QA Verified (`TECNO LG8n`):** Save-safe update (`install -r`) verified live across Almanac Plants (`ĐẬU BẮN`), Options (`ĐỘI NGŨ`, `NGÔN NGỮ: TIẾNG VIỆT`), and Crazy Dave's Shop (`THIẾU XU`, `Menu chính`, `Hết hàng`). ([Release Notes](RELEASE_NOTES-2026.10.30-B.0.8.md))
+
+### Release Artifacts (`SHA-256`)
+
+- `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.8.apk` (`96,011,401` B) — `8e727acec2c9873dd40a4ad16e9eeb8f6d34e9dbcccf29c68b777d68146634a4`
+
 ## [`v2026.10.30-B.0.7`](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7) (2026-12-05)
 
 - **Unified All-in-One APK (`CN + EN + VI` in 1 APK):** Merged **简体中文**, **English**, and **Tiếng Việt** into [`PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk`](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) (`87,803,386` B / `83.74 MiB`), retaining all `1,003` localized strings, `61` localized UI textures/lang, and `+161` Vietnamese bitmap glyphs.
