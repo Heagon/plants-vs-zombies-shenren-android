@@ -17,8 +17,8 @@ Unofficial **Plants vs. Zombies: Shenren Edition** (`植物大战僵尸：神人
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.2"><img src="https://img.shields.io/badge/Game%20Version-v2026.10.30-2ea44f?style=flat-square" alt="v2026.10.30"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.2"><img src="https://img.shields.io/badge/Release-B.0.2-8957e5?style=flat-square" alt="Release B.0.2"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7"><img src="https://img.shields.io/badge/Game%20Version-v2026.10.30-2ea44f?style=flat-square" alt="v2026.10.30"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7"><img src="https://img.shields.io/badge/Release-B.0.7-8957e5?style=flat-square" alt="Release B.0.7"/></a>
   <img src="https://img.shields.io/badge/Strings-1,003%20Localized-d29922?style=flat-square" alt="1,003 Strings"/>
   <img src="https://img.shields.io/badge/UI%20Textures-61%20Patched-1f6feb?style=flat-square" alt="53 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64-6e7681?style=flat-square" alt="ARM64"/>
@@ -29,26 +29,22 @@ Unofficial **Plants vs. Zombies: Shenren Edition** (`植物大战僵尸：神人
 ---
 
 <a id="downloads"></a>
-## APK Downloads
+## APK Downloads (`v2026.10.30-B.0.7`)
 
-Release `v2026.10.30-B.0.2` provides all **three Android APKs (`EN`, `VI`, and `CN-Raw`)**. All three APKs share the same package ID (`io.github.wszqkzqk.pvzportable.shenren`), Android `versionCode` (`2026103001`), and Heagon's unified release signing certificate, with automatic `archive_sha256` resource re-extraction so you can **switch languages in-place (`CN-Raw` ↔ `EN` ↔ `VI`) while preserving your save data**. See the [installation & save-preservation guide](docs/INSTALL.md).
+One unified **All-in-One APK (`简体中文` · `English` · `Tiếng Việt`)** containing all three editions. Open **Options** in-game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (`Cancel` stays in-game; `Confirm` relaunches cleanly while keeping all save data). Same package ID (`io.github.wszqkzqk.pvzportable.shenren`), `versionCode` (`2026103001`), and unified signing certificate (`install -r` over `B.0.2` preserves saves).
 
 | Edition | Language | Package File | Size | Download |
 | :--- | :--- | :--- | :---: | :---: |
-| **English** · `B.0.2` | English (`EN`) | `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `56.97 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-EN-B.0.2.apk) |
-| **Vietnamese** · `B.0.2` | Tiếng Việt (`VI`) | `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `57.00 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-VI-B.0.2.apk) |
-| **Chinese Raw** · `B.0.2` | 简体中文 (`CN-Raw`) | `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `58.05 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk) |
+| **All-in-One** · `B.0.7` | `简体中文` · `English` · `Tiếng Việt` | `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `83.74 MiB` (`87.8 MB`) | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One APK"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
 | File | Exact Byte Size | SHA-256 Checksum |
 | :--- | :---: | :--- |
-| `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `59,735,408` | `3beee00045ac08372c146141c9e23c99887a0cda45c9ad9933f45f5c7c056fcc` |
-| `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `59,764,083` | `dc336b855d0f1ecc50637464b1d7c44ef238cee4207670d5346e55f3add8c7f0` |
-| `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `60,865,905` | `13b6b044e628e88acdf34be9175220321c5fbbb0b8d0a87e36307934d958f92e` |
+| `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `87,803,386` | `c17993dcf34bf07f1ed80b6581ecfb239af512d25bc2126a7d8a0af49e18f967` |
 
 - **Upstream Official Source (`v2026.10.30`):** `e47376eead7842a9f9630c7516ce384f08503e6c109599defda8eb17634780de` (`60,732,478` bytes)
-
+- **Signing Certificate SHA-256:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 ## Highlights & Engineering Coverage

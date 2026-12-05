@@ -17,8 +17,8 @@ Kho tải APK Android không chính thức cho **Plants vs. Zombies: Bản Thầ
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.2"><img src="https://img.shields.io/badge/Phiên%20bản%20game-v2026.10.30-2ea44f?style=flat-square" alt="v2026.10.30"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.2"><img src="https://img.shields.io/badge/Bản%20phát%20hành-B.0.2-8957e5?style=flat-square" alt="B.0.2"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7"><img src="https://img.shields.io/badge/Phiên%20bản%20game-v2026.10.30-2ea44f?style=flat-square" alt="v2026.10.30"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7"><img src="https://img.shields.io/badge/Bản%20phát%20hành-B.0.7-8957e5?style=flat-square" alt="B.0.7"/></a>
   <img src="https://img.shields.io/badge/Việt%20hóa-1,003%20chuỗi-d29922?style=flat-square" alt="1,003 chuỗi"/>
   <img src="https://img.shields.io/badge/Ảnh%20UI-61%20ảnh-1f6feb?style=flat-square" alt="53 ảnh"/>
   <img src="https://img.shields.io/badge/Kiến%20trúc-ARM64-6e7681?style=flat-square" alt="ARM64"/>
@@ -29,24 +29,21 @@ Kho tải APK Android không chính thức cho **Plants vs. Zombies: Bản Thầ
 ---
 
 <a id="tai-apk"></a>
-## Tải APK (`v2026.10.30-B.0.2`)
+## Tải APK (`v2026.10.30-B.0.7`)
 
-Cả **3 tệp APK (`VI`, `EN`, `CN-Raw`)** dùng chung package ID (`io.github.wszqkzqk.pvzportable.shenren`), chung `versionCode` (`2026103001`) và chung chứng chỉ ký phát hành của Heagon, đồng thời tự động cập nhật bộ nhớ đệm tài nguyên khi cài đè — cho phép **chuyển đổi qua lại trực tiếp `Tiếng Việt ↔ Tiếng Anh ↔ Tiếng Trung` mà vẫn giữ nguyên file lưu (save)**. Xem thêm [Hướng dẫn cài đặt & giữ save](docs/INSTALL.md).
+Gói **All-in-One duy nhất** tích hợp cả **Tiếng Việt (`VI`)**, **Tiếng Anh (`EN`)** và **Tiếng Trung gốc (`CN`)**. Vào **Cài đặt (Options)** ngay trong game và bấm nút hiển thị ngôn ngữ hiện tại để chọn ngôn ngữ qua popup **2 bước (Chọn ngôn ngữ -> Xác nhận / Hủy)**, không còn nút nổi vướng màn hình. Dùng chung mã gói (`io.github.wszqkzqk.pvzportable.shenren`), `versionCode` (`2026103001`) và chứng chỉ ký — cài đè giữ nguyên 100% file lưu (`save`).
 
 | Phiên bản | Ngôn ngữ | Tên tệp APK | Dung lượng | Tải về |
 | :--- | :--- | :--- | :---: | :---: |
-| **Tiếng Việt** · `B.0.2` | Tiếng Việt (`VI`) | `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `57.00 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải bản VI"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-VI-B.0.2.apk) |
-| **Tiếng Anh** · `B.0.2` | English (`EN`) | `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `56.97 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Tải bản EN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-EN-B.0.2.apk) |
-| **Tiếng Trung gốc** · `B.0.2` | 简体中文 (`CN-Raw`) | `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `58.05 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Tải bản CN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk) |
+| **All-in-One** · `B.0.7` | `Tiếng Việt` · `English` · `简体中文` | `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `83.74 MiB` (`87.8 MB`) | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) |
 
 ### Mã kiểm tra toàn vẹn (`SHA-256`)
 
 | Tệp | Kích thước (Byte) | SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `59,764,083` | `dc336b855d0f1ecc50637464b1d7c44ef238cee4207670d5346e55f3add8c7f0` |
-| `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `59,735,408` | `3beee00045ac08372c146141c9e23c99887a0cda45c9ad9933f45f5c7c056fcc` |
-| `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `60,865,905` | `13b6b044e628e88acdf34be9175220321c5fbbb0b8d0a87e36307934d958f92e` |
+| `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `87,803,386` | `c17993dcf34bf07f1ed80b6581ecfb239af512d25bc2126a7d8a0af49e18f967` |
 
+- **Chữ ký số phát hành (Cert SHA-256):** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 ## Điểm nổi bật & Kiểm thử thực tế

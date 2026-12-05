@@ -1,5 +1,15 @@
 # Changelog / Lịch Sử Phát Hành
 
+## [`v2026.10.30-B.0.7`](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/tag/v2026.10.30-B.0.7) (2026-12-05)
+
+- **Unified All-in-One APK (`CN + EN + VI` in 1 APK):** Merged **简体中文**, **English**, and **Tiếng Việt** into [`PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk`](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) (`87,803,386` B / `83.74 MiB`), retaining all `1,003` localized strings, `61` localized UI textures/lang, and `+161` Vietnamese bitmap glyphs.
+- **In-Game Options 2-Step Language Picker + Confirm/Cancel (`build_multi_dex.py`):** Replaced floating language buttons with an active-language button in Options opening Popup 1 (`✓` on active) -> Popup 2 (**Confirm / Cancel**), cleanly triggering `:relaunch` with `FLAG_ACTIVITY_MULTIPLE_TASK` (zero BAL abort) while keeping Cancel safe.
+- **Hardware QA Verified (`TECNO LG8n`):** Save `ShenrenFull!` preserved (`install -r`), Cancel returns to Options without restarting, Confirm relaunches cleanly into Vietnamese. ([Release Notes](RELEASE_NOTES-2026.10.30-B.0.7.md))
+
+### Release Artifacts (`SHA-256`)
+
+- `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` (`87,803,386` B) — `c17993dcf34bf07f1ed80b6581ecfb239af512d25bc2126a7d8a0af49e18f967`
+
 ## `v2026.10.30-B.0.2` (2026-12-03)
 
 - **UI Localization Polish (`61` textures per language, up from `53`):**

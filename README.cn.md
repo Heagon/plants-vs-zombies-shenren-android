@@ -20,16 +20,15 @@
 
 ---
 
-## 下载 APK (`v2026.10.30-B.0.2`)
+## 下载 APK (`v2026.10.30-B.0.7`)
 
-三个版本共享相同的包名（`io.github.wszqkzqk.pvzportable.shenren`）、版本号（`2026103001`）与统一发布签名，支持 **保留存档直接覆盖切换语言（`CN-Raw` ↔ `EN` ↔ `VI`）**。
+单包集成 **原版简体中文 (`CN`)**、**英语 (`EN`)** 与 **越南语 (`VI`)** 三种语言。进入游戏内 **选项 (Options)** 点击当前语言按钮，通过 **选择语言 -> 确认 / 取消** 两步弹窗即可无损切换语言（已移除角落悬浮切语按钮）。与 `B.0.2` 共享相同包名（`io.github.wszqkzqk.pvzportable.shenren`）、`versionCode`（`2026103001`）与统一发布签名，直接覆盖安装完整保留存档。
 
 | 版本 | 语言 | 文件名 | 大小 | 下载 |
 | :--- | :--- | :--- | :---: | :---: |
-| **原版中文** · `B.0.2` | 简体中文 (`CN-Raw`) | `PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk` | `58.05 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载 CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-CN-Raw-B.0.2.apk) |
-| **英语版** · `B.0.2` | English (`EN`) | `PvZ-Shenren-2026.10.30-EN-B.0.2.apk` | `56.97 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="下载 EN"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-EN-B.0.2.apk) |
-| **越南语版** · `B.0.2` | Tiếng Việt (`VI`) | `PvZ-Shenren-2026.10.30-VI-B.0.2.apk` | `57.00 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="下载 VI"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.2/PvZ-Shenren-2026.10.30-VI-B.0.2.apk) |
+| **All-in-One 三语合一** · `B.0.7` | `简体中文` · `English` · `Tiếng Việt` | `PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk` | `83.74 MiB` (`87.8 MB`) | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 APK"/>](https://github.com/Heagon/plants-vs-zombies-shenren-android/releases/download/v2026.10.30-B.0.7/PvZ-Shenren-2026.10.30-CN-EN-VI-B.0.7.apk) |
 
+- **SHA-256:** `c17993dcf34bf07f1ed80b6581ecfb239af512d25bc2126a7d8a0af49e18f967` (`87,803,386` B)
 ---
 
 ## 原作者与版权声明
